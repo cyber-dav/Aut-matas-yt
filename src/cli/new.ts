@@ -11,20 +11,21 @@ const program = new Command()
   .argument("<tema>", "tema del episodio")
   .option("--slug <slug>", "nombre de carpeta (por defecto, derivado del tema)")
   .option("--angle <texto>", "ángulo editorial sugerido")
+  .option("--channel <canal>", "canal del episodio: config/channels/<canal>.json (por defecto, config/channel.json)")
   .option("--force", "rehacer fases aunque existan sus salidas")
   .parse();
 
 main(async () => {
   const [topic] = program.args;
-  const opts = program.opts<{ slug?: string; angle?: string; force?: boolean }>();
+  const opts = program.opts<{ slug?: string; angle?: string; channel?: string; force?: boolean }>();
   const slug = opts.slug ?? slugify(topic);
   const paths = episodePaths(slug);
   if (!existsSync(paths.brief) || opts.force) {
-    writeJson(paths.brief, { topic, slug, angle: opts.angle, createdAt: new Date().toISOString() });
+    writeJson(paths.brief, { topic, slug, angle: opts.angle, channel: opts.channel, createdAt: new Date().toISOString() });
     log.ok(`Episodio creado: episodes/${slug}/`);
   } else log.info(`El episodio episodes/${slug}/ ya existe; continúo donde se quedó.`);
 
-  requireKeys(keysFor(WRITING.map((s) => s.name)));
+  requireKeys(keysFor(WRITING.map((s) => s.name), slug));
   const ctx = makeCtx(slug, { force: opts.force });
   for (const stage of WRITING) await runStage(stage, ctx);
 

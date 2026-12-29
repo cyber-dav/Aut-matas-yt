@@ -1,11 +1,18 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
-import type { TimelineCue } from "../types";
+import type { Theme, TimelineCue } from "../types";
 
 export const SERIF = "'Cormorant Garamond', Georgia, serif";
 export const SANS = "'Source Sans 3', 'Helvetica Neue', Arial, sans-serif";
-export const ACCENT = "#9e1b1b";
-export const PAPER = "#efe4cf";
+// Colores del canal: los fija themeVars() en la raíz de cada composición; los valores de aquí son los de Folio enterrado.
+export const ACCENT = "var(--accent, #9e1b1b)";
+export const PAPER = "var(--paper, #efe4cf)";
+export const MUTED = "var(--muted, #c9b99a)";
+export const BACKGROUND = "var(--background, #0b0806)";
+export const HIGHLIGHT = "var(--highlight, #e33b2e)";
+
+export const themeVars = (t?: Theme) =>
+  (t ? { "--accent": t.accent, "--paper": t.paper, "--muted": t.muted, "--background": t.background, "--highlight": t.highlight } : {}) as React.CSSProperties;
 
 /** Subtítulos quemados: máx. 2 líneas, sombra marcada. `vertical` = estilo Shorts (grande y centrado). */
 export const Subtitles: React.FC<{ cues: TimelineCue[]; vertical?: boolean }> = ({ cues, vertical = false }) => {

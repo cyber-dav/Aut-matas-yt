@@ -4,6 +4,8 @@ export const Brief = z.object({
   topic: z.string(),
   slug: z.string(),
   angle: z.string().optional(),
+  /** Canal del episodio: config/channels/<canal>.json. Sin indicar, el de config/channel.json. */
+  channel: z.string().optional(),
   createdAt: z.string(),
 });
 export type Brief = z.infer<typeof Brief>;

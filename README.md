@@ -97,6 +97,8 @@ Con `voice.provider: "qwen3"`, `images.provider: "local"` y `music.provider: "sy
 
 ## Configuración (`config/channel.json`)
 
+**Varios canales.** `config/channel.json` es el de Folio enterrado y la base de los demás. Cada canal nuevo tiene un `config/channels/<canal>.json` solo con lo que cambia (nombre, voz, estilo de imagen, colores en `theme`…). El episodio indica su canal en `channel` dentro de `00-brief.json`, o al crearlo: `npm run new -- "tema" --channel mental-growth`. Voz del canal: `npm run voice:design -- --channel mental-growth --seed 7`.
+
 Nombre del canal, voz (`voiceId`, modelo, estabilidad, velocidad), biblia de estilo visual, prompt base de la música, duración objetivo, rango de palabras, tipografías y colores (en `remotion/components/Text.tsx`) y precios para la estimación de costes.
 
 > Canal: **Folio enterrado**. Voz: narrador masculino mayor, muy grave y cálido, diseñado con Qwen3-TTS (`voice.qwen3.voiceDescription`, referencia en `assets/voice/narrador.wav`).

@@ -2,6 +2,16 @@
 
 export type Camera = "zoom-in" | "zoom-out" | "pan-left" | "pan-right";
 
+/** Colores del canal; los componentes los leen como variables CSS (ver components/Text.tsx). */
+export interface Theme {
+  background: string;
+  paper: string;
+  muted: string;
+  accent: string;
+  highlight: string;
+  outroText: string;
+}
+
 export interface TimelineScene {
   id: number;
   /** Ruta relativa a la carpeta public del render (staticFile). */
@@ -27,6 +37,7 @@ export interface TimelineCue {
 export interface EpisodeProps {
   [key: string]: unknown;
   channelName: string;
+  theme?: Theme;
   tagline: string;
   title: string;
   fps: number;
@@ -46,6 +57,7 @@ export interface EpisodeProps {
 export interface ShortProps {
   [key: string]: unknown;
   channelName: string;
+  theme?: Theme;
   fps: number;
   totalSeconds: number;
   audio: string;
@@ -61,6 +73,7 @@ export interface ThumbnailProps {
   image: string;
   text: string;
   channelName: string;
+  theme?: Theme;
   /** Posición del texto. */
   align: "left" | "right";
 }

@@ -1,0 +1,18 @@
+{
+  "channel": {
+    "name": "Mental Growth",
+    "tagline": "Psicología, poder y persuasión, puestos a prueba",
+    "audience": "adultos de 20 a 50 años interesados en psicología, poder y desarrollo personal",
+    "tone": "cercano, inteligente y directo; muestra cómo funcionan el poder y la manipulación para entenderlos y protegerse, nunca para dañar a nadie",
+    "topic": "psicología, mentalidad, leyes del poder y persuasión"
+  },
+  "theme": {
+    "outroText": "Sigue poniendo a prueba las leyes del poder"
+  },
+  "voice": {
+    "qwen3": {
+      "refAudio": "assets/voice/mental-growth.wav",
+      "voiceDescription": "Male narrator, around 40 years old, from Spain (Castilian accent). Warm, deep and confident voice, close to the microphone, intelligent and slightly intriguing. Steady conversational pace, crisp pronunciation, natural intonation, very clear and easy to understand."
+    }
+  }
+}

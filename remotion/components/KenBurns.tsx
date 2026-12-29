@@ -1,5 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { BACKGROUND } from "./Text";
 import type { Camera } from "../types";
 
 /**
@@ -43,7 +44,7 @@ export const KenBurns: React.FC<{
   );
 
   return (
-    <AbsoluteFill style={{ opacity, overflow: "hidden", backgroundColor: "#0b0806" }}>
+    <AbsoluteFill style={{ opacity, overflow: "hidden", backgroundColor: BACKGROUND }}>
       <AbsoluteFill style={{ scale: String(scale), translate: `${x}% 0%` }}>
         <Img src={staticFile(src)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover" }} />
         {video ? (

@@ -3,16 +3,22 @@ import { existsSync } from "node:fs";
 import { loadConfig } from "../core/config.js";
 import { CostTracker } from "../core/cost.js";
 import { episodePaths } from "../core/paths.js";
-import { ScenesFile } from "../core/types.js";
+import { Brief, ScenesFile } from "../core/types.js";
 import { readJson } from "../core/util.js";
 import { clipScenes } from "../stages/s5b-clips.js";
 import { join } from "node:path";
 import type { StageCtx } from "../stages/types.js";
 
+/** Canal al que pertenece un episodio (00-brief.json). */
+function channelOf(slug?: string): string | undefined {
+  const brief = slug ? episodePaths(slug).brief : "";
+  return brief && existsSync(brief) ? Brief.parse(readJson(brief)).channel : undefined;
+}
+
 export function makeCtx(slug: string, opts: { force?: boolean; scene?: number } = {}): StageCtx {
   const paths = episodePaths(slug);
   if (!existsSync(paths.dir)) throw new Error(`No existe el episodio episodes/${slug}/`);
-  return { paths, cfg: loadConfig(), cost: new CostTracker(paths), force: !!opts.force, scene: opts.scene };
+  return { paths, cfg: loadConfig(channelOf(slug)), cost: new CostTracker(paths), force: !!opts.force, scene: opts.scene };
 }
 
 /** Comprueba que las claves necesarias están definidas antes de empezar a gastar. */
@@ -22,7 +28,7 @@ export function requireKeys(keys: string[]) {
 }
 
 export function keysFor(stageNames: string[], slug?: string): string[] {
-  const cfg = loadConfig();
+  const cfg = loadConfig(channelOf(slug));
   const keys = new Set<string>();
   const mock = process.env.PIPELINE_MOCK === "1";
   for (const s of stageNames) {

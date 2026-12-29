@@ -70,7 +70,7 @@ export const thumbnailsStage: Stage = {
     const serveUrl = await bundleWith(join(paths.cacheDir, "public-thumbs"), files);
     for (const [i, o] of plan.options.slice(0, 3).entries()) {
       const out = join(paths.thumbsDir, `thumb-${i + 1}.jpg`);
-      await renderThumb({ serveUrl, out, props: { image: `thumb/bg-${i + 1}.png`, text: o.text, channelName: cfg.channel.name, align: o.align } });
+      await renderThumb({ serveUrl, out, props: { image: `thumb/bg-${i + 1}.png`, text: o.text, channelName: cfg.channel.name, theme: cfg.theme, align: o.align } });
     }
     writeJson(join(paths.thumbsDir, "thumbnails.json"), plan);
     log.ok(`3 miniaturas en 07-thumbnail/: ${plan.options.map((o) => `«${o.text}»`).join(", ")}`);
@@ -271,6 +271,7 @@ export const shortsStage: Stage = {
 
       const props: ShortProps = {
         channelName: cfg.channel.name,
+        theme: cfg.theme,
         fps: cfg.video.fps,
         totalSeconds: total,
         audio: "short.wav",

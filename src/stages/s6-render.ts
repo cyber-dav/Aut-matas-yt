@@ -31,6 +31,7 @@ export async function buildTimeline(ctx: StageCtx): Promise<{ props: EpisodeProp
   const totalSeconds = intro + ts.totalSeconds + cfg.video.outroSeconds;
   const props: EpisodeProps = {
     channelName: cfg.channel.name,
+    theme: cfg.theme,
     tagline: cfg.channel.tagline,
     title: file.title,
     fps: cfg.video.fps,

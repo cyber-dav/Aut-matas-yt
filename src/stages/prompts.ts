@@ -3,7 +3,7 @@ import type { ChannelConfig } from "../core/config.js";
 /** Instrucciones de sistema compartidas: identidad del canal y reglas editoriales. */
 export function channelSystem(cfg: ChannelConfig): string {
   const c = cfg.channel;
-  return `Trabajas para «${c.name}», un canal de YouTube de historia oscura y misterios históricos en español de España (${c.language}).
+  return `Trabajas para «${c.name}», un canal de YouTube de ${c.topic} en español de España (${c.language}).
 Público: ${c.audience}. Tono: ${c.tone}.
 
 Principios editoriales (obligatorios):
