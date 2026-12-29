@@ -340,6 +340,86 @@
         "unit": "imagen",
         "usd": 0,
         "at": "2026-12-29T13:10:02.132Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 40",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:10:35.619Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 41",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:11:08.730Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 43",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:11:41.754Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 44",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:12:14.418Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 45",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:12:47.539Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 46",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:13:20.610Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 47",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:13:53.067Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 48",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:14:25.841Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 49",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:14:58.345Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 50",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:15:31.318Z"
       }
     ]
   },
