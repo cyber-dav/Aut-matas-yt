@@ -18,6 +18,8 @@ export const Scene = z.object({
   imagePrompt: z.string(),
   /** Movimiento de la escena (en inglés). Si se indica, la escena lleva un clip de vídeo generado a partir de su imagen. */
   videoPrompt: z.string().nullable().optional(),
+  /** Orden en que conviene generar los clips cuando no da tiempo a hacerlos todos (1 = primero). */
+  clipPriority: z.number().int().positive().nullable().optional(),
   /** Si se indica, reutiliza la imagen de esa escena (ahorro de coste) en vez de generar una nueva. */
   reuseImageOf: z.number().int().positive().nullable().optional(),
   onScreenText: z.string().nullable().optional(),

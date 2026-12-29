@@ -63,15 +63,6 @@ const ChannelConfig = z.object({
   }),
   clips: z.object({
     provider: z.enum(["local", "fal", "mock"]),
-    local: z.object({
-      python: z.string(),
-      model: z.string(),
-      width: z.number().int().multipleOf(32),
-      height: z.number().int().multipleOf(32),
-      steps: z.number().int().positive(),
-      maxSegments: z.number().int().positive(),
-      offload: z.enum(["model", "sequential", "none"]),
-    }),
     model: z.string(),
     resolution: z.enum(["480P", "768P", "1080P"]),
     usdPerSecond: z.number().positive(),

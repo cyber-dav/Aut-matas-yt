@@ -1,9 +1,0 @@
-# Clips en local con Wan 2.2. Antes, instala PyTorch con CUDA para tu tarjeta: https://pytorch.org/get-started/locally/
-diffusers>=0.35
-transformers
-accelerate
-ftfy
-sentencepiece
-safetensors
-numpy
-pillow

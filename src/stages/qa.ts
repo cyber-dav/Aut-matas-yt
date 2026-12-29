@@ -63,7 +63,7 @@ export const qaStage: Stage = {
     const clips = clipScenes(file);
     if (clips.length) {
       const noClip = clips.filter((s) => !existsSync(paths.clip(s.id))).map((s) => s.id);
-      checks.push({ name: "Escenas sin clip", ok: noClip.length === 0, detail: noClip.length ? noClip.join(", ") : `ninguna (${clips.length} clips)` });
+      checks.push({ name: "Escenas sin clip", ok: noClip.length === 0, warnOnly: cfg.clips.provider === "local", detail: noClip.length ? noClip.join(", ") : `ninguna (${clips.length} clips)` });
     }
 
     // Desfase voz/subtítulos: la última palabra de cada escena debe acabar con su audio.

@@ -22,9 +22,9 @@ export async function buildTimeline(ctx: StageCtx): Promise<{ props: EpisodeProp
     const img = imageForScene(paths, s);
     const rel = `images/${basename(img)}`;
     files[rel] = img;
-    const clip = await clipForScene(paths, s, t.end - t.start + cfg.video.crossfadeSeconds);
+    const clip = await clipForScene(ctx, s, t.end - t.start + cfg.video.crossfadeSeconds);
     if (clip) files[`clips/${basename(clip.file)}`] = clip.file;
-    return { id: s.id, image: rel, ...(clip ? { video: `clips/${basename(clip.file)}`, videoRate: clip.rate } : {}), camera: s.camera, start: intro + t.start, end: intro + t.end, onScreenText: s.onScreenText ?? null };
+    return { id: s.id, image: rel, ...(clip ? { video: `clips/${basename(clip.file)}`, videoRate: clip.rate, videoFrom: clip.still } : {}), camera: s.camera, start: intro + t.start, end: intro + t.end, onScreenText: s.onScreenText ?? null };
   }));
   const words = ts.scenes.flatMap((s) => s.words);
   const cues = buildCues(words, intro, cfg.video.subtitleMaxCharsPerLine);

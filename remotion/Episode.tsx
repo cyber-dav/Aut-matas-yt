@@ -21,7 +21,7 @@ export const Episode: React.FC<EpisodeProps> = (p) => {
         const dur = Math.max(1, to - from);
         return (
           <Sequence key={s.id} from={from} durationInFrames={dur} name={`Escena ${s.id}`}>
-            <KenBurns src={s.image} video={s.video} videoRate={s.videoRate} camera={s.camera} durationInFrames={dur} fade={fade} />
+            <KenBurns src={s.image} video={s.video} videoRate={s.videoRate} videoFrom={s.videoFrom} camera={s.camera} durationInFrames={dur} fade={fade} />
             {s.onScreenText ? (
               <Sequence from={Math.round(fade / 2)} durationInFrames={dur} layout="none">
                 <Lower text={s.onScreenText} durationInFrames={dur} />

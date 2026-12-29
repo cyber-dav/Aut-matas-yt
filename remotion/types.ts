@@ -6,9 +6,11 @@ export interface TimelineScene {
   id: number;
   /** Ruta relativa a la carpeta public del render (staticFile). */
   image: string;
-  /** Clip de vídeo (ruta relativa) que sustituye a la imagen, y su velocidad de reproducción. */
+  /** Clip de vídeo (ruta relativa) que da vida a la imagen, y su velocidad de reproducción. */
   video?: string;
   videoRate?: number;
+  /** Segundos de ilustración antes de que empiece el clip. */
+  videoFrom?: number;
   camera: Camera;
   /** Segundos absolutos en el vídeo final. */
   start: number;

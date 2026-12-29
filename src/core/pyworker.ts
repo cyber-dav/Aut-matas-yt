@@ -9,7 +9,6 @@ import { ROOT } from "./paths.js";
  */
 export class PyWorker<Reply extends { ok: boolean; error?: string }> {
   private proc?: ChildProcessWithoutNullStreams;
-  private static running = new Set<PyWorker<never>>();
   private queue: ((r: Reply) => void)[] = [];
   private ready?: Promise<Record<string, unknown>>;
   private chain: Promise<unknown> = Promise.resolve();
@@ -18,20 +17,7 @@ export class PyWorker<Reply extends { ok: boolean; error?: string }> {
   constructor(
     private opts: { label: string; python: string; script: string; env?: Record<string, string>; installHint: string },
   ) {
-    PyWorker.running.add(this as unknown as PyWorker<never>);
     process.once("exit", () => this.proc?.kill());
-  }
-
-  /** Cierra el proceso y libera su memoria; la siguiente petición lo vuelve a arrancar. */
-  stop() {
-    this.proc?.kill();
-    this.proc = undefined;
-    this.ready = undefined;
-  }
-
-  /** Cierra todos los procesos (voz, imágenes…) para dejar libre la tarjeta gráfica. */
-  static stopAll() {
-    for (const w of PyWorker.running) w.stop();
   }
 
   private start(): Promise<Record<string, unknown>> {

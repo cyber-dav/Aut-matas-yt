@@ -67,17 +67,8 @@
     "thumbnailBoost": "higher contrast, bold silhouette, strong rim light, dramatic composition, single clear focal subject, readable at small size"
   },
   "clips": {
-    "_nota": "Solo se usa en escenas con videoPrompt. provider local: Wan 2.2 en tu tarjeta NVIDIA, gratis. model, resolution y usdPerSecond son de provider fal. Precio de H3 Max Turbo a 768p según fal.ai (0,08 a 1080p); revísalo antes de producir",
+    "_nota": "Solo se usa en escenas con videoPrompt. provider local: clips hechos gratis en el PC con sd-cli (Wan 2.2), que se importan de 05-clips/NNN.webm. model, resolution y usdPerSecond son de provider fal. Precio de H3 Max Turbo a 768p según fal.ai (0,08 a 1080p); revísalo antes de producir",
     "provider": "local",
-    "local": {
-      "python": "~/.venvs/wan/bin/python",
-      "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
-      "width": 1280,
-      "height": 704,
-      "steps": 50,
-      "maxSegments": 2,
-      "offload": "model"
-    },
     "model": "minimax/h3-max-turbo/image-to-video",
     "resolution": "768P",
     "usdPerSecond": 0.04,

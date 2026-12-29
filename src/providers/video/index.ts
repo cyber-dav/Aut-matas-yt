@@ -1,9 +1,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
-import { homedir } from "node:os";
 import { fal } from "@fal-ai/client";
 import type { ChannelConfig } from "../../core/config.js";
 import { ffmpeg } from "../../core/ffmpeg.js";
-import { PyWorker } from "../../core/pyworker.js";
 import { retry } from "../../core/util.js";
 
 /** Interfaz común: anima una imagen fija y devuelve un clip de vídeo. */
@@ -19,8 +17,6 @@ export interface ClipRequest {
 export interface VideoProvider {
   readonly name: string;
   generate(req: ClipRequest, outPath: string): Promise<void>;
-  /** Libera recursos al terminar la fase. */
-  close?(): void;
 }
 
 /** Duraciones que admite cada familia de modelos y cómo se piden. */
@@ -54,16 +50,8 @@ export function modelSpec(model: string): ModelSpec {
   throw new Error(`Modelo de clips no admitido: ${model}. Añádelo en src/providers/video/index.ts`);
 }
 
-/** Wan 2.2 genera tramos de 5 s; se encadenan los justos para no ralentizar por debajo de MIN_RATE (salvo maxSegments). */
-const WAN_SEGMENT = 5;
-const MIN_RATE = 0.65;
-
-/** Segundos que se generarán para cubrir `needed` segundos de escena. */
-export function clipSeconds(cfg: ChannelConfig, needed: number): number {
-  if (cfg.clips.provider !== "local") return modelSpec(cfg.clips.model).seconds(needed);
-  const segments = Math.ceil((needed * MIN_RATE) / WAN_SEGMENT);
-  return WAN_SEGMENT * Math.min(cfg.clips.local.maxSegments, Math.max(1, segments));
-}
+/** Segundos que se pedirán (y pagarán) para cubrir `needed` segundos de escena. */
+export const clipSeconds = (cfg: ChannelConfig, needed: number) => modelSpec(cfg.clips.model).seconds(needed);
 
 class FalVideoProvider implements VideoProvider {
   readonly name = "fal";
@@ -88,29 +76,6 @@ class FalVideoProvider implements VideoProvider {
   }
 }
 
-/** Wan 2.2 TI2V-5B en la tarjeta gráfica (Apache 2.0). Gratis, pero lento: minutos por cada tramo de 5 s. */
-class LocalWanProvider implements VideoProvider {
-  readonly name = "local-wan";
-  private worker: PyWorker<{ ok: boolean; error?: string; seconds: number }>;
-  constructor(cfg: ChannelConfig) {
-    PyWorker.stopAll(); // la voz y las imágenes locales también ocupan la gráfica
-    const l = cfg.clips.local;
-    this.worker = new PyWorker({
-      label: "Wan 2.2 local",
-      python: (process.env.VIDEO_PYTHON || l.python).replace(/^~/, homedir()),
-      script: "wan_worker.py",
-      env: { WAN_MODEL: l.model, WAN_WIDTH: String(l.width), WAN_HEIGHT: String(l.height), WAN_STEPS: String(l.steps), WAN_OFFLOAD: l.offload, PYTHONUTF8: "1" },
-      installHint: "Instala PyTorch con CUDA y scripts/requirements-wan.txt, e indica su Python en VIDEO_PYTHON.",
-    });
-  }
-  async generate(req: ClipRequest, outPath: string) {
-    await this.worker.request({ image: req.imagePath, prompt: req.prompt, segments: Math.round(req.seconds / WAN_SEGMENT), seed: req.seed ?? 0, out: outPath });
-  }
-  close() {
-    this.worker.stop();
-  }
-}
-
 /** Clip de prueba sin coste: acerca la imagen y le superpone un contador en movimiento. */
 class MockVideoProvider implements VideoProvider {
   readonly name = "mock";
@@ -125,12 +90,5 @@ class MockVideoProvider implements VideoProvider {
 }
 
 export function getVideoProvider(cfg: ChannelConfig): VideoProvider {
-  switch (cfg.clips.provider) {
-    case "mock":
-      return new MockVideoProvider();
-    case "local":
-      return new LocalWanProvider(cfg);
-    case "fal":
-      return new FalVideoProvider(cfg);
-  }
+  return cfg.clips.provider === "mock" ? new MockVideoProvider() : new FalVideoProvider(cfg);
 }

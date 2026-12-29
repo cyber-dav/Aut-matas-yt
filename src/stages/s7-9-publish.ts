@@ -248,9 +248,9 @@ export const shortsStage: Stage = {
         files[rel] = img;
         const end = i === b ? total : t.end - startT;
         // 0,6 s: fundidos de entrada y salida del Short.
-        const clip = await clipForScene(paths, s, end - (t.start - startT) + 0.6);
+        const clip = await clipForScene(ctx, s, end - (t.start - startT) + 0.6);
         if (clip) files[`clips/${basename(clip.file)}`] = clip.file;
-        scenes.push({ id: s.id, image: rel, ...(clip ? { video: `clips/${basename(clip.file)}`, videoRate: clip.rate } : {}), camera: s.camera, start: t.start - startT, end });
+        scenes.push({ id: s.id, image: rel, ...(clip ? { video: `clips/${basename(clip.file)}`, videoRate: clip.rate, videoFrom: clip.still } : {}), camera: s.camera, start: t.start - startT, end });
       }
       const words = ts.scenes.filter((s) => s.id >= ids[a] && s.id <= ids[b]).flatMap((s) => s.words);
       const cues = buildCues(words, -startT, 22, 2).filter((c) => c.start < voiceSecs + 0.5);
