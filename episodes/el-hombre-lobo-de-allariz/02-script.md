@@ -21,6 +21,7 @@ De adulto era bajo, delgado y de manos finas. Sabía leer y escribir, algo poco 
 Se casó joven, pero su esposa murió pocos años después, a principios de los años treinta. Entonces Manuel dejó la aldea y se echó al camino.
 Trabajó como sastre y, sobre todo, como buhonero: un vendedor ambulante que iba de feria en feria con telas, hilos y pequeñas mercancías.
 Conocía cada sendero de la sierra. Y por eso empezó a ofrecer otro servicio: guiar a quienes querían cruzar los montes para buscar trabajo lejos de casa.
+La pobreza empujaba a muchos a marcharse. Y quien conocía los caminos tenía en sus manos algo muy valioso: la confianza de los que se iban.
 
 ## Acto 1
 
@@ -32,6 +33,7 @@ Romasanta, en cambio, regresó solo. Y traía buenas noticias: decía que estaba
 Incluso entregaba cartas que, supuestamente, ellas mismas habían escrito. Cartas tranquilizadoras. Cartas que, como se supo después, escribía él.
 Así convenció a Benita, la hermana de Manuela, para que hiciera el mismo viaje con su hijo Francisco. Tampoco ellos volvieron.
 Durante años, el patrón se repitió. Mujeres solas, a veces con sus hijos, que se marchaban con el buhonero y desaparecían en los montes.
+Y durante mucho tiempo nadie sospechó. Era un hombre conocido en las ferias, amable y de trato fácil. Precisamente esa confianza era su mejor herramienta.
 Pero una aldea pequeña no olvida. [pausa] Las familias empezaron a notar algo extraño: las noticias solo llegaban a través de Romasanta. Nunca por correo.
 Y entonces alguien reconoció una prenda. Ropa de una de las desaparecidas, que el buhonero había vendido.
 En la comarca empezó a correr un rumor terrible. Uno que convertiría a Romasanta en leyenda durante más de siglo y medio.
@@ -42,6 +44,7 @@ Se decía que el buhonero no solo vendía telas. Que vendía unto, grasa humana,
 Romasanta sintió que el cerco se cerraba. Y huyó lejos de Galicia, hacia el centro de la península.
 En septiembre de mil ochocientos cincuenta y dos lo detuvieron en Nombela, un pueblo de Toledo. Allí vivía como uno más, lejos de quienes lo conocían.
 Lo llevaron a Allariz. Y allí empezó la causa número mil setecientos setenta y ocho. Un expediente con un título inolvidable: la causa contra el hombre lobo.
+Aquel expediente se ha conservado. En dos mil quince, el Arquivo do Reino de Galicia publicó una edición facsímil. Por eso hoy podemos leer, casi palabra por palabra, lo que se dijo en aquella sala.
 En sus declaraciones, Romasanta reconoció los crímenes con una frialdad desconcertante. Dio detalles, lugares y fechas.
 Pero insistía en que no era culpable. Contó que, por una maldición, se convertía en lobo. Que se desnudaba, se revolcaba en el suelo y, al levantarse, ya era una bestia.
 Y no estaba solo. Aseguró que otros dos hombres sufrían la misma maldición, y que los tres atacaban juntos en el monte.
@@ -54,6 +57,7 @@ El juez hizo algo muy moderno para su época. Ordenó que varios médicos y ciru
 Su conclusión fue tajante. Escribieron que Manuel Blanco no era idiota, ni loco, ni monomaníaco, ni imbécil. [pausa] Sabía perfectamente lo que hacía.
 Para ellos, la historia de la maldición no era un síntoma. Era una coartada. Un relato fabricado para esquivar la condena.
 El seis de abril de mil ochocientos cincuenta y tres llegó la sentencia: pena de muerte. Además, mil reales de indemnización por cada víctima.
+La sentencia solo recogía los nueve crímenes que se pudieron probar. El resto de sus confesiones, sin pruebas que las sostuvieran, no bastaba para condenarlo.
 Parecía el final. Pero entonces la historia dio un giro que nadie esperaba. [pausa] Y llegó desde fuera de España.
 Un hipnotizador francés, conocido como mister Phillips, había seguido el caso en la prensa. Y escribió al ministro de Justicia.
 Su argumento: Romasanta no era un monstruo, sino un enfermo. Padecía una monomanía llamada licantropía y no era responsable de sus actos. Él decía poder curarlo con hipnosis.
@@ -69,7 +73,9 @@ Manuel Blanco Romasanta murió en Ceuta el catorce de diciembre de mil ochocient
 Ahora sí, separemos el mito de la realidad. Empezando por lo que está documentado.
 Es real que hubo un juicio en Allariz y que el expediente se conserva. Es real que confesó trece asesinatos. Pero el tribunal solo pudo probar nueve.
 Algunas fuentes elevan la cifra a diecisiete, o incluso a más de veinte. Son sospechas, no pruebas. Y conviene recordarlo cada vez que se cuenta esta historia.
+Ni siquiera todas las fechas están claras. Las fuentes no se ponen de acuerdo sobre cuándo revisó la Audiencia de A Coruña aquella primera condena.
 Es real que alegó ser un lobo. Pero ni los médicos ni los jueces lo creyeron. La licantropía no lo salvó en el juicio. Lo salvó, después, la intervención de la reina.
+Y del propio Phillips apenas sabemos nada. Las fuentes no coinciden ni siquiera en desde qué ciudad escribió su carta. Es casi un fantasma dentro de esta historia.
 Y el famoso unto, la grasa humana que supuestamente vendía en Portugal, no está probado. Es un rumor que se mezcló con la vieja leyenda gallega del sacaúntos.
 Ese rumor dice mucho del miedo de la época. Pero la leyenda no debe confundirse con el expediente.
 Su posible condición intersexual es otra pieza abierta. Algunos investigadores la defienden y otros piden prudencia. Hoy no hay pruebas suficientes para darla por cierta.

@@ -19,7 +19,11 @@ export const voiceStage: Stage = {
   name: "voice",
   label: "Fase 4 — Voz",
   requiresApproval: true,
-  outputs: (c) => [c.paths.narration, c.paths.timestamps],
+  outputs: (c) => {
+    // Hecha solo si existen la narración completa y el audio de TODAS las escenas actuales.
+    const file = ScenesFile.parse(readJson(c.paths.scenes));
+    return [c.paths.narration, c.paths.timestamps, ...file.scenes.flatMap((s) => [c.paths.audioScene(s.id), c.paths.audioSceneTs(s.id)])];
+  },
   async run(ctx) {
     const { paths, cfg, cost } = ctx;
     const file = ScenesFile.parse(readJson(paths.scenes));

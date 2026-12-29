@@ -197,6 +197,17 @@
       "sfx": null
     },
     {
+      "id": 62,
+      "chapter": "Un niño llamado Manuela",
+      "narration": "La pobreza empujaba a muchos a marcharse. Y quien conocía los caminos tenía en sus manos algo muy valioso: la confianza de los que se iban.",
+      "imagePrompt": "A crowded village crossroads at dawn where emigrants with bundles gather around a guide who points toward the mountains",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
       "id": 16,
       "chapter": "El guía de la sierra",
       "narration": "En aquella Galicia pobre, muchas mujeres emigraban para servir en casas acomodadas. Romasanta les prometía un buen puesto como criadas en Santander.",
@@ -216,7 +227,7 @@
       "onScreenText": "Sierra de San Mamede",
       "camera": "zoom-in",
       "estSeconds": 10.4,
-      "sfx": null
+      "sfx": "mountain wind through fog"
     },
     {
       "id": 18,
@@ -227,7 +238,7 @@
       "onScreenText": null,
       "camera": "pan-right",
       "estSeconds": 12.8,
-      "sfx": "mountain wind through fog"
+      "sfx": null
     },
     {
       "id": 19,
@@ -282,6 +293,17 @@
       "onScreenText": null,
       "camera": "zoom-out",
       "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 63,
+      "chapter": "El guía de la sierra",
+      "narration": "Y durante mucho tiempo nadie sospechó. Era un hombre conocido en las ferias, amable y de trato fácil. Precisamente esa confianza era su mejor herramienta.",
+      "imagePrompt": "The peddler laughing and sharing wine with villagers at a lively village fair, nobody suspecting anything, warm lantern light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.8,
       "sfx": null
     },
     {
@@ -362,6 +384,17 @@
       "sfx": null
     },
     {
+      "id": 64,
+      "chapter": "La causa contra el hombre lobo",
+      "narration": "Aquel expediente se ha conservado. En dos mil quince, el Arquivo do Reino de Galicia publicó una edición facsímil. Por eso hoy podemos leer, casi palabra por palabra, lo que se dijo en aquella sala.",
+      "imagePrompt": "A modern archivist in white gloves turning the fragile pages of a nineteenth-century court file under a soft lamp, illustrated",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 16.5,
+      "sfx": null
+    },
+    {
       "id": 31,
       "chapter": "La causa contra el hombre lobo",
       "narration": "En sus declaraciones, Romasanta reconoció los crímenes con una frialdad desconcertante. Dio detalles, lugares y fechas.",
@@ -414,7 +447,7 @@
       "onScreenText": null,
       "camera": "zoom-out",
       "estSeconds": 10.9,
-      "sfx": null
+      "sfx": "horse hooves and carriage wheels on cobblestones"
     },
     {
       "id": 36,
@@ -447,7 +480,7 @@
       "onScreenText": null,
       "camera": "pan-right",
       "estSeconds": 9.9,
-      "sfx": "horse hooves and carriage wheels on cobblestones"
+      "sfx": null
     },
     {
       "id": 39,
@@ -458,6 +491,17 @@
       "onScreenText": "6 de abril de 1853",
       "camera": "zoom-out",
       "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 65,
+      "chapter": "Los médicos y la reina",
+      "narration": "La sentencia solo recogía los nueve crímenes que se pudieron probar. El resto de sus confesiones, sin pruebas que las sostuvieran, no bastaba para condenarlo.",
+      "imagePrompt": "A solemn judge standing and reading a sentence from a document in a candlelit courtroom, the accused standing below",
+      "reuseImageOf": 39,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.8,
       "sfx": null
     },
     {
@@ -593,6 +637,17 @@
       "sfx": null
     },
     {
+      "id": 66,
+      "chapter": "Mito frente a realidad",
+      "narration": "Ni siquiera todas las fechas están claras. Las fuentes no se ponen de acuerdo sobre cuándo revisó la Audiencia de A Coruña aquella primera condena.",
+      "imagePrompt": "An old calendar page and a court seal on a desk, scattered documents with different dates, candlelight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
       "id": 52,
       "chapter": "Mito frente a realidad",
       "narration": "Es real que alegó ser un lobo. Pero ni los médicos ni los jueces lo creyeron. La licantropía no lo salvó en el juicio. Lo salvó, después, la intervención de la reina.",
@@ -601,6 +656,17 @@
       "onScreenText": null,
       "camera": "zoom-in",
       "estSeconds": 15.1,
+      "sfx": "distant wolf howl at night"
+    },
+    {
+      "id": 67,
+      "chapter": "Mito frente a realidad",
+      "narration": "Y del propio Phillips apenas sabemos nada. Las fuentes no coinciden ni siquiera en desde qué ciudad escribió su carta. Es casi un fantasma dentro de esta historia.",
+      "imagePrompt": "A faded portrait of a Victorian gentleman fading into fog, an unsigned letter floating in the mist, mysterious",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 13.2,
       "sfx": null
     },
     {
@@ -656,7 +722,7 @@
       "onScreenText": null,
       "camera": "zoom-out",
       "estSeconds": 10.4,
-      "sfx": "distant wolf howl at night"
+      "sfx": null
     },
     {
       "id": 58,

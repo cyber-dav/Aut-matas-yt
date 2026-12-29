@@ -25,10 +25,16 @@ STEPS = int(os.environ.get("SDXL_STEPS", "4"))
 torch.set_num_threads(int(os.environ.get("SDXL_THREADS", str(os.cpu_count() or 4))))
 
 device = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
-dtype = torch.float16 if device == "cuda" else torch.float32
+# En CPU, bfloat16 deja el modelo en ~7 GB (en float32 no cabe en 16 GB de RAM).
+dtype = torch.float16 if device == "cuda" else (torch.float32 if os.environ.get("SDXL_FP32") == "1" else torch.bfloat16)
 
-unet = UNet2DConditionModel.from_config(BASE, subfolder="unet")
-unet.load_state_dict(load_file(hf_hub_download(LIGHTNING_REPO, LIGHTNING_FILE), device="cpu"))
+from accelerate import init_empty_weights
+
+with init_empty_weights():  # sin reservar memoria para pesos que se van a sustituir
+    unet = UNet2DConditionModel.from_config(UNet2DConditionModel.load_config(BASE, subfolder="unet"))
+state = load_file(hf_hub_download(LIGHTNING_REPO, LIGHTNING_FILE), device="cpu")
+unet.load_state_dict({k: v.to(dtype) for k, v in state.items()}, assign=True)
+del state
 pipe = StableDiffusionXLPipeline.from_pretrained(BASE, unet=unet, torch_dtype=dtype, variant="fp16")
 pipe.scheduler = EulerDiscreteScheduler.from_config(pipe.scheduler.config, timestep_spacing="trailing")
 pipe = pipe.to(device, dtype)
