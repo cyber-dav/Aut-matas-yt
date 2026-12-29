@@ -1,0 +1,17 @@
+{
+  "currency": "USD",
+  "note": "Estimación a partir de config/channel.json → pricing",
+  "stages": {
+    "voice": [
+      {
+        "provider": "qwen3",
+        "description": "TTS qwen3 (clon de assets/voice/narrador.wav) (66 escenas)",
+        "quantity": 8667,
+        "unit": "caracteres",
+        "usd": 0,
+        "at": "2026-12-29T19:41:03.203Z"
+      }
+    ]
+  },
+  "totalUsd": 0
+}
