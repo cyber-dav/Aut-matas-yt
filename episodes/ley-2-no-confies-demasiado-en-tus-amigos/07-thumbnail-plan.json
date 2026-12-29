@@ -1,0 +1,19 @@
+{
+  "options": [
+    {
+      "text": "ERA SU AMIGO",
+      "imagePrompt": "A young Byzantine emperor in golden robes smiling at the viewer, behind him the huge black shadow of a strong bearded man, subject on the right side of the frame, empty dark space on the left",
+      "align": "left"
+    },
+    {
+      "text": "¿AMIGO O RIVAL?",
+      "imagePrompt": "Two men shaking hands, close-up, one of them hides a white theatre mask behind his back, subject on the left side of the frame, empty dark space on the right",
+      "align": "right"
+    },
+    {
+      "text": "NADIE LE AVISÓ",
+      "imagePrompt": "A lonely young emperor on a big golden throne in an empty dark hall, one door open behind him with yellow light, subject on the right side of the frame, empty dark space on the left",
+      "align": "left"
+    }
+  ]
+}
