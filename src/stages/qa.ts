@@ -61,10 +61,17 @@ export const qaStage: Stage = {
 
     // Desfase voz/subtítulos: la última palabra de cada escena debe acabar con su audio.
     if (ts) {
-      const drifts = ts.scenes.map((s) => {
-        const last = s.words[s.words.length - 1];
-        return { id: s.id, drift: last ? Math.abs(s.start + s.audioSeconds - last.end) : Infinity };
-      });
+      // Desfase = distancia entre la última palabra subtitulada y el FINAL DEL HABLA (no del archivo):
+      // el silencio que queda al final de una escena no es un desfase.
+      const drifts = await Promise.all(
+        ts.scenes.map(async (s) => {
+          const last = s.words[s.words.length - 1];
+          if (!last) return { id: s.id, drift: Infinity };
+          const tail = s.start + s.audioSeconds - last.end;
+          const drift = tail > 0.6 ? Math.abs(tail - (await trailingSilence(paths.audioScene(s.id), s.audioSeconds))) : Math.abs(tail);
+          return { id: s.id, drift };
+        }),
+      );
       const bad = drifts.filter((d) => d.drift > 0.6);
       const max = Math.max(...drifts.map((d) => (Number.isFinite(d.drift) ? d.drift : 0)));
       checks.push({
@@ -128,6 +135,14 @@ _Generado el ${new Date().toISOString()}_
     if (failed.length) throw new Error(`QA: ${failed.length} comprobaciones fallidas. Revisa QA.md`);
   },
 };
+
+/** Segundos de silencio (< −40 dBFS) al final de un audio. */
+async function trailingSilence(file: string, duration: number): Promise<number> {
+  const { stderr } = await run("ffmpeg", ["-hide_banner", "-nostats", "-i", file, "-af", "silencedetect=n=-40dB:d=0.2", "-f", "null", "-"]);
+  const starts = [...stderr.matchAll(/silence_start: ([\d.]+)/g)].map((m) => parseFloat(m[1]));
+  const last = starts[starts.length - 1];
+  return last !== undefined && last < duration ? duration - last : 0;
+}
 
 const STOP = new Set(
   "El La Los Las Un Una Unos Unas Y O Pero Porque Que Qué Quién Quien Cómo Como Cuando Cuándo Donde Dónde Por Para Con Sin En De Del Al Es Era Fue Hay Ya No Sí Si Se Su Sus Lo Le Les Esa Ese Eso Esta Este Esto Aquella Aquel Hoy Ayer Entonces Durante Después Antes Allí Aquí Nadie Todo Todos Toda Nada Algo Alguien Mucho Muchos Nunca Siempre Tal Tras Sobre Bajo Entre Hasta Desde Pues Mientras Aunque Incluso Además Así Ni Él Ella Ellos Nosotros Vosotros Yo Tú Mi Tu Nuestro Nuestra Cada Otro Otra Otros Ahora Pero Hace Hacia Según Al Pausa Gancho Contexto Acto Mito Realidad Cierre Dejadnos Suscríbete Suscribíos Comentarios".split(" "),
