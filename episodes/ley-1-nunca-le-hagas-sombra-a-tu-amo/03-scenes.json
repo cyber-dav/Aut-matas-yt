@@ -254,12 +254,12 @@
     {
       "id": 21,
       "chapter": "El hombre que quiso deslumbrar",
-      "narration": "El abate de Choisy cuenta en sus memorias que tanto lujo molestó a Luis catorce. Y que le dijo a su madre que haría devolver el dinero a toda aquella gente.",
+      "narration": "El abate de Choisy cuenta en sus memorias que tanto lujo molestó a Luis catorce. Y que allí mismo habló de hacer devolver el dinero a toda aquella gente.",
       "imagePrompt": "A young king whispering coldly to an older queen in dark dress, golden decorated ceiling above them",
       "reuseImageOf": null,
       "onScreenText": null,
       "camera": "zoom-in",
-      "estSeconds": 14.6,
+      "estSeconds": 13.7,
       "sfx": null
     },
     {

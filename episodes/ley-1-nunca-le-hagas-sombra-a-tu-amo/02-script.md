@@ -29,7 +29,7 @@ Era una señal clarísima. El rey ya no buscaba a alguien que brillara en su lug
 El diecisiete de agosto abre las puertas de Vaux para el rey y su corte. Quiere halagarlo con una noche que nadie pueda olvidar.
 Hay paseo por los jardines, un banquete espléndido y una comedia que Molière estrena esa misma noche. Después, el cielo se llena de fuegos artificiales.
 Todo es perfecto. Y ese es justo el problema. [pausa] Porque el protagonista de la noche no es el rey.
-El abate de Choisy cuenta en sus memorias que tanto lujo molestó a Luis catorce. Y que le dijo a su madre que haría devolver el dinero a toda aquella gente.
+El abate de Choisy cuenta en sus memorias que tanto lujo molestó a Luis catorce. Y que allí mismo habló de hacer devolver el dinero a toda aquella gente.
 
 ## Acto 2
 
