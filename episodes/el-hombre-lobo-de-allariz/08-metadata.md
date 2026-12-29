@@ -17,11 +17,11 @@ En la Galicia del siglo XIX, un buhonero amable y educado se ofrecía a guiar po
 CAPÍTULOS
 0:00 La confesión imposible
 1:00 Un niño llamado Manuela
-3:07 El guía de la sierra
-5:01 La causa contra el hombre lobo
-6:54 Los médicos y la reina
-8:52 Mito frente a realidad
-11:20 ¿Monstruo o enfermo?
+3:06 El guía de la sierra
+5:00 La causa contra el hombre lobo
+6:53 Los médicos y la reina
+8:50 Mito frente a realidad
+11:17 ¿Monstruo o enfermo?
 
 FUENTES
 • https://en.wikipedia.org/wiki/Manuel_Blanco_Romasanta
