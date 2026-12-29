@@ -1,0 +1,772 @@
+{
+  "title": "El hombre del saco existió: el crimen de Gádor",
+  "chapters": [
+    {
+      "title": "El cuento que se hizo real",
+      "firstSceneId": 1
+    },
+    {
+      "title": "La Almería de 1910",
+      "firstSceneId": 7
+    },
+    {
+      "title": "El remedio",
+      "firstSceneId": 19
+    },
+    {
+      "title": "El hallazgo",
+      "firstSceneId": 27
+    },
+    {
+      "title": "La justicia",
+      "firstSceneId": 44
+    },
+    {
+      "title": "Mito frente a realidad",
+      "firstSceneId": 52
+    },
+    {
+      "title": "¿Quién era el monstruo?",
+      "firstSceneId": 63
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "El cuento que se hizo real",
+      "narration": "Durante generaciones, en España, a los niños que no querían dormir se les decía lo mismo: pórtate bien, o vendrá el hombre del saco.",
+      "imagePrompt": "A grandmother telling a story to children by the light of an oil lamp in a humble Andalusian farmhouse, their faces half in shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "El cuento que se hizo real",
+      "narration": "Un viejo que recorre los caminos con un saco al hombro y se lleva a los niños que se portan mal. Un cuento. Una forma de meter miedo.",
+      "imagePrompt": "The silhouette of an old man walking along a dusty country road at dusk with a large empty sack over his shoulder, long shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.4,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "El cuento que se hizo real",
+      "narration": "Pero en el verano de mil novecientos diez, en un pueblo de Almería, ese cuento dejó de serlo. [pausa] El hombre del saco existió.",
+      "imagePrompt": "An empty burlap sack lying on the dry earth of a mountain path under a harsh summer sun, cicadas, silence",
+      "reuseImageOf": null,
+      "onScreenText": "Gádor (Almería), 1910",
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "El cuento que se hizo real",
+      "narration": "Un niño desapareció de un camino de tierra. Y el pueblo entero descubrió que el monstruo no venía de lejos: vivía puerta con puerta.",
+      "imagePrompt": "An empty burlap sack lying on the dry earth of a mountain path under a harsh summer sun, cicadas, silence",
+      "reuseImageOf": 3,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "El cuento que se hizo real",
+      "narration": "Detrás no había un monstruo de leyenda, sino algo más inquietante: un enfermo desesperado, un curandero y una superstición que prometía lo imposible.",
+      "imagePrompt": "Three shadowy figures conferring around a candle in a dark farmhouse room, faces unseen, conspiratorial",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "El cuento que se hizo real",
+      "narration": "Esta es la historia del crimen de Gádor. Una historia dura, que contaremos con respeto. Y que explica por qué un cuento infantil nos sigue dando miedo.",
+      "imagePrompt": "The dry hills of the Sierra de Gádor at dawn, a small whitewashed village in the valley, mist",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "La Almería de 1910",
+      "narration": "Almería, principios del siglo veinte. Una de las provincias más pobres de España, de tierra seca, minas agotadas y familias que emigraban para sobrevivir.",
+      "imagePrompt": "Poor Andalusian peasants working dry terraced fields under a blazing sun, abandoned mine buildings on the hillside, early 1900s",
+      "reuseImageOf": null,
+      "onScreenText": "Almería, 1910",
+      "camera": "zoom-out",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "La Almería de 1910",
+      "narration": "La sierra de Gádor, con sus barrancos, sus ramblas y sus cortijos aislados, era un paisaje donde resultaba muy fácil desaparecer.",
+      "imagePrompt": "Deep ravines and dry riverbeds of the Sierra de Gádor, a lonely farmhouse far below, vast and silent landscape",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "La Almería de 1910",
+      "narration": "En los pueblos, el médico quedaba lejos y costaba dinero. Para casi todo se acudía a otra figura: el curandero.",
+      "imagePrompt": "A rural healer's room with bunches of dried herbs hanging from the beams, clay pots and a rosary on a wooden table",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "La Almería de 1910",
+      "narration": "Hierbas, rezos, ungüentos. La medicina popular era parte de la vida diaria. A veces aliviaba. Otras, prometía curas que no existían.",
+      "imagePrompt": "Close view of weathered hands grinding herbs in a stone mortar by candlelight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "La Almería de 1910",
+      "narration": "En muchos pueblos andaluces eran sobre todo mujeres quienes curaban con hierbas y oraciones. Eran respetadas. Y, a veces, también temidas.",
+      "imagePrompt": "An old woman in black gathering wild herbs on a hillside at sunrise, a basket on her arm, Andalusian landscape",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "La Almería de 1910",
+      "narration": "Y había una enfermedad que aterrorizaba a todo el mundo, ricos y pobres: la tuberculosis. La llamaban la tisis, o la peste blanca.",
+      "imagePrompt": "A gaunt man coughing into a handkerchief, sitting on a bench in a whitewashed courtyard, pale light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "La Almería de 1910",
+      "narration": "No había cura. Los antibióticos que la vencerían aún tardarían décadas en llegar. Y los sanatorios eran cosa de quien podía pagarlos.",
+      "imagePrompt": "An elegant early twentieth-century sanatorium on a mountainside with long verandas, seen from far away by a poor man on a path",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "La Almería de 1910",
+      "narration": "En aquellos años, muchas familias perdían a algún hijo por enfermedades que hoy se curan con facilidad. La muerte formaba parte de la vida diaria.",
+      "imagePrompt": "A humble family gathered around a small bed in a dim whitewashed room, a candle, grief, early 1900s",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "La Almería de 1910",
+      "narration": "Para un enfermo pobre, el diagnóstico era casi una condena. Y la desesperación abre la puerta a cualquier promesa.",
+      "imagePrompt": "A lonely man sitting at the doorway of a humble cottage at night, staring into the darkness, a single lamp behind him",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "La Almería de 1910",
+      "narration": "Entre esas promesas circulaba una creencia antigua y terrible: que la sangre y la grasa humanas tenían poderes curativos.",
+      "imagePrompt": "An old folk-medicine book open beside a candle and small glass vials, mysterious, no readable text",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "La Almería de 1910",
+      "narration": "De esa creencia nació, en el siglo diecinueve, la figura del sacamantecas: alguien que robaba a la gente su grasa, su manteca, para vender remedios.",
+      "imagePrompt": "A shadowy hooded figure at a crossroads at night with a large sack, nineteenth-century Spanish folk legend, stone cross",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "La Almería de 1910",
+      "narration": "Así que, cuando llegó el verano de mil novecientos diez, el hombre del saco ya existía en los cuentos. [pausa] Solo le faltaba un rostro.",
+      "imagePrompt": "A shadowy hooded figure at a crossroads at night with a large sack, nineteenth-century Spanish folk legend, stone cross",
+      "reuseImageOf": 17,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "El remedio",
+      "narration": "En Gádor vivía un hombre de unos cincuenta y cinco años, Francisco Ortega, al que todos conocían como el Moruno. Estaba enfermo de tuberculosis.",
+      "imagePrompt": "A gaunt middle-aged Andalusian man with a thin moustache sitting wrapped in a blanket in a dim room, illustrated portrait",
+      "reuseImageOf": null,
+      "onScreenText": "Francisco Ortega, «el Moruno»",
+      "camera": "zoom-in",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "El remedio",
+      "narration": "Sentía que se moría. Y buscó ayuda donde la buscaba casi todo el mundo en su pueblo: en una curandera.",
+      "imagePrompt": "A sick man knocking at the door of a small whitewashed house at dusk, an old woman opening it, lamplight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "El remedio",
+      "narration": "Se llamaba Agustina Rodríguez. Y ella le habló de alguien que, según decía, podía curarlo: un barbero y curandero llamado Francisco Leona.",
+      "imagePrompt": "An old woman in black whispering to a sick man in a dark kitchen, a faint portrait of a barber in the shadows behind",
+      "reuseImageOf": null,
+      "onScreenText": "Agustina Rodríguez",
+      "camera": "zoom-in",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "El remedio",
+      "narration": "Leona tenía fama de saber cosas que los médicos no sabían. Y lo que le propuso al Moruno no tenía nada de medicina.",
+      "imagePrompt": "A barber's shop in a village, a razor and a strop on the counter, a man in a waistcoat seen from behind, ominous shadows",
+      "reuseImageOf": null,
+      "onScreenText": "Francisco Leona",
+      "camera": "pan-left",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "El remedio",
+      "narration": "Le aseguró que existía un remedio infalible contra la tisis. Uno que solo podía obtenerse de un niño. [pausa] El Moruno aceptó.",
+      "imagePrompt": "Two men shaking hands across a table in candlelight, their faces hidden in shadow, a small purse of coins between them",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "El remedio",
+      "narration": "El Moruno no era un hombre rico. Pero estaba dispuesto a pagar lo que fuera por seguir viviendo.",
+      "imagePrompt": "Two men shaking hands across a table in candlelight, their faces hidden in shadow, a small purse of coins between them",
+      "reuseImageOf": 23,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "El remedio",
+      "narration": "El precio fue de tres mil reales. Una fortuna para aquella gente. Leona contó con ayuda: Julio, uno de los hijos de Agustina, conocido en el pueblo como el Tonto.",
+      "imagePrompt": "Coins spilling from a small leather purse onto a rough wooden table, candle flame",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 13.3,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "El remedio",
+      "narration": "Ninguno de ellos era un desconocido. Eran vecinos. Gente con la que la víctima se cruzaba cada día por los caminos.",
+      "imagePrompt": "A village street in Andalusia with whitewashed houses, neighbours greeting each other, an ordinary sunny day, unsettling calm",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "El hallazgo",
+      "narration": "El veintiocho de junio de mil novecientos diez, en Rioja, una pedanía junto a Gádor, desapareció un niño de siete años. Se llamaba Bernardo González Parra.",
+      "imagePrompt": "A small country lane between fig trees and dry stone walls in the Andalusian countryside, empty, afternoon light",
+      "reuseImageOf": null,
+      "onScreenText": "28 de junio de 1910",
+      "camera": "zoom-in",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "El hallazgo",
+      "narration": "Lo que ocurrió después no lo vamos a detallar. Basta saber que se lo llevaron en un saco, a escondidas, hasta un cortijo apartado.",
+      "imagePrompt": "An isolated farmhouse cortijo in the dry hills at dusk, a single window lit, long shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "El hallazgo",
+      "narration": "Allí los esperaba Agustina, en el cortijo de San Patricio. Y allí, aquella noche, la superstición se convirtió en un crimen.",
+      "imagePrompt": "An isolated farmhouse cortijo in the dry hills at dusk, a single window lit, long shadows",
+      "reuseImageOf": 28,
+      "onScreenText": "Cortijo de San Patricio",
+      "camera": "zoom-in",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "El hallazgo",
+      "narration": "Mientras tanto, en Rioja, su familia lo buscaba desesperada. Los vecinos recorrían los caminos y las ramblas gritando su nombre.",
+      "imagePrompt": "Villagers with lanterns searching a dry riverbed rambla at night, calling out, worried faces",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "El hallazgo",
+      "narration": "En aquel campo, un niño perdido podía haber caído en un barranco o en un pozo. Esa era la primera angustia. Nadie se atrevía a imaginar algo peor.",
+      "imagePrompt": "Villagers with lanterns searching a dry riverbed rambla at night, calling out, worried faces",
+      "reuseImageOf": 30,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.4,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "El hallazgo",
+      "narration": "El niño no volvió. [pausa] Y entonces, de forma inesperada, alguien se presentó en el cuartel de la Guardia Civil.",
+      "imagePrompt": "The entrance of a small rural Guardia Civil barracks at sunset, a lamp above the door, a figure approaching",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "El hallazgo",
+      "narration": "Las horas pasaban. Cayó la noche sobre la sierra, y con ella el miedo de que Bernardo no apareciera nunca.",
+      "imagePrompt": "Night falling over the Sierra de Gádor, distant lanterns moving along a hillside, deep blue darkness",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "El hallazgo",
+      "narration": "Era Julio, el hijo de Agustina. Dijo que estaba siguiendo a un pollo de perdiz por el monte... y que había encontrado el cuerpo de un niño.",
+      "imagePrompt": "A young partridge running through dry scrub on a hillside, a man's boots in the foreground, harsh light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "El hallazgo",
+      "narration": "A los guardias aquella historia les pareció demasiado oportuna. ¿Por qué precisamente él? ¿Por qué tan rápido?",
+      "imagePrompt": "Two Spanish civil guards in tricorn hats looking at each other with suspicion in a whitewashed office",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 7.6,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "El hallazgo",
+      "narration": "Las sospechas recayeron enseguida sobre el propio Julio. Y él, acorralado, empezó a hablar.",
+      "imagePrompt": "A nervous man sitting on a wooden bench in a bare room, a civil guard standing in front of him, lamplight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 6.2,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "El hallazgo",
+      "narration": "Primero culpó a Leona. Leona lo culpó a él. Las acusaciones se cruzaban, y en cada versión aparecía un nombre nuevo.",
+      "imagePrompt": "Two men in separate dark rooms pointing accusingly toward each other, split composition, chiaroscuro",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "El hallazgo",
+      "narration": "Había un detalle que lo explicaba todo: el dinero. Según las fuentes, Leona había intentado quedarse con la parte de Julio. [pausa] Y Julio no estaba dispuesto a callar.",
+      "imagePrompt": "Two men in separate dark rooms pointing accusingly toward each other, split composition, chiaroscuro",
+      "reuseImageOf": 37,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.4,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "El hallazgo",
+      "narration": "Al final confesaron. Y la historia que contaron dejó helada a toda la provincia.",
+      "imagePrompt": "A court clerk writing a confession by candlelight while a civil guard stands by, papers piling up",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 6.2,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "El hallazgo",
+      "narration": "Las declaraciones fueron señalando a uno tras otro: el curandero, la curandera, el enfermo y varios de sus hijos. Casi una familia entera en el banquillo.",
+      "imagePrompt": "A row of accused men and women sitting on a long wooden bench in a dim courtroom, seen from behind, civil guards at the sides",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "El hallazgo",
+      "narration": "Un niño había muerto porque un enfermo creyó que su sangre le devolvería la salud. Y porque un curandero le vendió esa mentira.",
+      "imagePrompt": "A single candle burning out on a windowsill at night, the dark hills of Gádor beyond, mournful",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "El hallazgo",
+      "narration": "La noticia llegó a la prensa y conmocionó a toda la provincia. El crimen de Gádor se convirtió en el ejemplo más brutal de adónde podía llevar la superstición.",
+      "imagePrompt": "Newspaper boys selling papers in a busy Spanish city street in 1910, crowds reading, illegible headlines",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "El hallazgo",
+      "narration": "En septiembre, el juez llevó a varios de los acusados a los lugares del crimen para reconstruir lo que había pasado, paso a paso.",
+      "imagePrompt": "A judge in a dark suit and civil guards leading handcuffed men along a dry mountain path, a clerk taking notes",
+      "reuseImageOf": null,
+      "onScreenText": "Septiembre de 1910",
+      "camera": "zoom-out",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "La justicia",
+      "narration": "Francisco Leona, el curandero, no llegó a ver el final del proceso. A principios de mil novecientos once murió en la cárcel.",
+      "imagePrompt": "A dark prison cell with a narrow cot and a small high window, an empty tin cup on the floor, cold light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "La justicia",
+      "narration": "Se ha repetido que lo envenenaron en la cárcel. No hay pruebas de ello. Es una de las muchas historias que crecieron alrededor del caso.",
+      "imagePrompt": "A dark prison cell with a narrow cot and a small high window, an empty tin cup on the floor, cold light",
+      "reuseImageOf": 44,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "La justicia",
+      "narration": "Para los demás llegó la sentencia. La acusación pidió varias penas de muerte. Y el tribunal condenó a garrote al Moruno, a Agustina y a Julio.",
+      "imagePrompt": "A solemn provincial courtroom in early twentieth-century Spain, judges in black robes, the accused standing below",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "La justicia",
+      "narration": "Julio, sin embargo, no fue ejecutado: lo declararon demente. Las fuentes no se ponen de acuerdo sobre si llegó a ser indultado o si nunca cumplió condena.",
+      "imagePrompt": "A man sitting alone in an asylum corridor of the early 1900s, staring at the floor, pale light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "La justicia",
+      "narration": "Su caso deja una pregunta abierta. ¿Hasta qué punto entendía Julio lo que hacía? ¿O fue utilizado por quienes lo rodeaban?",
+      "imagePrompt": "A man sitting alone in an asylum corridor of the early 1900s, staring at the floor, pale light",
+      "reuseImageOf": 47,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "La justicia",
+      "narration": "José, otro de los hijos de Agustina, fue condenado a diecisiete años de cárcel. Otros dos acusados quedaron libres.",
+      "imagePrompt": "A heavy prison door closing in a stone corridor, a key in the lock, lamplight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "La justicia",
+      "narration": "Según algunas fuentes, solo se cumplieron dos de las penas de muerte, las de Agustina y el Moruno, en mil novecientos trece. Es un dato que no hemos podido contrastar.",
+      "imagePrompt": "A grey prison courtyard at dawn, high walls, a single bare tree, silence",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 13.3,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "La justicia",
+      "narration": "El enfermo que quiso comprarse la vida con la de un niño terminó perdiéndola en manos de la justicia. [pausa] Y la tuberculosis nunca se curó con sangre.",
+      "imagePrompt": "A grey prison courtyard at dawn, high walls, a single bare tree, silence",
+      "reuseImageOf": 50,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Mito frente a realidad",
+      "narration": "Ahora, separemos lo que sabemos de lo que se cuenta. Porque alrededor de este crimen se han tejido muchas versiones.",
+      "imagePrompt": "Old scales of justice on a desk with scattered newspapers and court papers, candlelight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Mito frente a realidad",
+      "narration": "Y empecemos por recordar a quien casi siempre se olvida en estas historias: Bernardo. Un niño de siete años que no tuvo la culpa de nada.",
+      "imagePrompt": "A single small wildflower growing between stones on a dry Andalusian path, soft evening light, gentle and mournful",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Mito frente a realidad",
+      "narration": "Es real que Bernardo González Parra fue asesinado en junio de mil novecientos diez por una superstición sobre la tuberculosis. Lo recogen todas las fuentes.",
+      "imagePrompt": "A modest whitewashed village cemetery in Almería at dusk, simple iron crosses, wildflowers",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Mito frente a realidad",
+      "narration": "Es real que se lo llevaron en un saco y que el caso se destapó por uno de los propios implicados.",
+      "imagePrompt": "A modest whitewashed village cemetery in Almería at dusk, simple iron crosses, wildflowers",
+      "reuseImageOf": 54,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Mito frente a realidad",
+      "narration": "Lo que no es cierto es que el crimen de Gádor inventara al hombre del saco. Esa figura ya circulaba en el siglo diecinueve.",
+      "imagePrompt": "A nineteenth-century broadside print with a woodcut of a sinister man carrying a sack, aged paper, no readable letters",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "Mito frente a realidad",
+      "narration": "Ya entonces se hablaba de sacamantecas. Al propio Manuel Blanco Romasanta, el hombre lobo de Allariz, también se le conoció con esos apodos.",
+      "imagePrompt": "A nineteenth-century broadside print with a woodcut of a sinister man carrying a sack, aged paper, no readable letters",
+      "reuseImageOf": 56,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "Mito frente a realidad",
+      "narration": "Lo que hizo Gádor fue algo distinto: darle al cuento un rostro real. Desde entonces, en muchas casas, el hombre del saco ya no era una fantasía.",
+      "imagePrompt": "A mother anxiously holding her child's hand while walking past a dark doorway in a village street at dusk",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "Mito frente a realidad",
+      "narration": "Tampoco están claras algunas fechas: el día exacto del secuestro, cuándo fue el juicio o qué pasó con cada condenado. Las fuentes no siempre coinciden.",
+      "imagePrompt": "Scattered calendar pages and court documents with different dates on an old desk, candlelight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "Mito frente a realidad",
+      "narration": "Y hay algo que conviene decir con claridad: ni la sangre ni la grasa humanas curan nada. La tuberculosis solo se venció con antibióticos, décadas después.",
+      "imagePrompt": "An early twentieth-century laboratory with a microscope and glass flasks, a beam of morning light, hopeful",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 61,
+      "chapter": "Mito frente a realidad",
+      "narration": "El verdadero monstruo de esta historia no fue un hombre con un saco. Fue la ignorancia, unida a la desesperación y a la codicia.",
+      "imagePrompt": "A dark hooded shadow dissolving into fog over a village at night, symbolic, chiaroscuro",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 62,
+      "chapter": "Mito frente a realidad",
+      "narration": "Y hay otra lección incómoda: el crimen no lo cometieron extraños. Lo planearon personas conocidas, que se aprovecharon de la confianza de todo un pueblo.",
+      "imagePrompt": "A dark hooded shadow dissolving into fog over a village at night, symbolic, chiaroscuro",
+      "reuseImageOf": 61,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 63,
+      "chapter": "¿Quién era el monstruo?",
+      "narration": "Hoy Gádor es un pueblo tranquilo al pie de su sierra. Pero el nombre de su crimen sigue apareciendo cada vez que alguien busca el origen del hombre del saco.",
+      "imagePrompt": "The whitewashed village of Gádor at the foot of its sierra on a clear evening, orange sky, peaceful",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 13.3,
+      "sfx": null
+    },
+    {
+      "id": 64,
+      "chapter": "¿Quién era el monstruo?",
+      "narration": "El crimen se ha contado después en libros, programas de radio y artículos. Casi siempre, como el origen del hombre del saco.",
+      "imagePrompt": "An old wooden radio glowing in a dark living room, a family silhouette listening, nostalgic",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 65,
+      "chapter": "¿Quién era el monstruo?",
+      "narration": "Quizá por eso el cuento sobrevive. [pausa] Porque, alguna vez, fue verdad.",
+      "imagePrompt": "An old wooden radio glowing in a dark living room, a family silhouette listening, nostalgic",
+      "reuseImageOf": 64,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 4.9,
+      "sfx": null
+    },
+    {
+      "id": 66,
+      "chapter": "¿Quién era el monstruo?",
+      "narration": "¿Tú también creciste con el miedo al hombre del saco? ¿Te lo contaban en tu casa? Te leo en los comentarios.",
+      "imagePrompt": "An oil lamp glowing on a windowsill of a farmhouse at night, a child's small shoes by the door",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 67,
+      "chapter": "¿Quién era el monstruo?",
+      "narration": "Y si te gustan estas historias contadas con rigor, suscríbete a Folio enterrado. Seguiremos desenterrando los expedientes que la historia quiso olvidar.",
+      "imagePrompt": "An oil lamp glowing on a windowsill of a farmhouse at night, a child's small shoes by the door",
+      "reuseImageOf": 66,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.8,
+      "sfx": null
+    }
+  ]
+}
