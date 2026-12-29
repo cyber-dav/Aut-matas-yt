@@ -15,7 +15,8 @@
     "setup:voice": "bash scripts/setup-kokoro.sh",
     "voice:design": "tsx src/cli/voice-design.ts",
     "setup:voice:qwen3": "bash scripts/setup-qwen3.sh",
-    "setup:images:local": "bash scripts/setup-sdxl.sh"
+    "setup:images:local": "bash scripts/setup-sdxl.sh",
+    "channel-art": "tsx src/cli/channel-art.ts"
   },
   "engines": {
     "node": ">=20"

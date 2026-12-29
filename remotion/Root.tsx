@@ -9,6 +9,7 @@ import "@fontsource/source-sans-3/900.css";
 import { Episode } from "./Episode";
 import { Short } from "./Short";
 import { Thumbnail } from "./Thumbnail";
+import { Avatar, Banner } from "./ChannelArt";
 import type { EpisodeProps, ShortProps, ThumbnailProps } from "./types";
 
 const demoEpisode: EpisodeProps = {
@@ -73,5 +74,7 @@ export const Root: React.FC = () => (
       })}
     />
     <Still id="Thumbnail" component={Thumbnail} defaultProps={demoThumb} width={1280} height={720} />
+    <Still id="Avatar" component={Avatar} defaultProps={{ image: "", monogram: "" }} width={800} height={800} />
+    <Still id="Banner" component={Banner} defaultProps={{ image: "", name: "Canal", tagline: "" }} width={2560} height={1440} />
   </>
 );

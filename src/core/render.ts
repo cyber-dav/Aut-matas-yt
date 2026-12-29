@@ -68,7 +68,7 @@ export async function renderVideo(opts: {
   });
 }
 
-export async function renderThumb(opts: { serveUrl: string; props: Record<string, unknown>; out: string }) {
-  const composition = await selectComposition({ serveUrl: opts.serveUrl, id: "Thumbnail", inputProps: opts.props, browserExecutable });
-  await renderStill({ composition, serveUrl: opts.serveUrl, output: opts.out, inputProps: opts.props, browserExecutable, imageFormat: "jpeg", jpegQuality: 92 });
+export async function renderThumb(opts: { serveUrl: string; props: Record<string, unknown>; out: string; id?: "Thumbnail" | "Avatar" | "Banner"; format?: "jpeg" | "png" }) {
+  const composition = await selectComposition({ serveUrl: opts.serveUrl, id: opts.id ?? "Thumbnail", inputProps: opts.props, browserExecutable });
+  await renderStill({ composition, serveUrl: opts.serveUrl, output: opts.out, inputProps: opts.props, browserExecutable, imageFormat: opts.format ?? "jpeg", ...((opts.format ?? "jpeg") === "jpeg" ? { jpegQuality: 92 } : {}) });
 }

@@ -97,7 +97,7 @@ Con `voice.provider: "qwen3"`, `images.provider: "local"` y `music.provider: "sy
 
 Nombre del canal, voz (`voiceId`, modelo, estabilidad, velocidad), biblia de estilo visual, prompt base de la música, duración objetivo, rango de palabras, tipografías y colores (en `remotion/components/Text.tsx`) y precios para la estimación de costes.
 
-> ⚠ El nombre del canal («Crónicas Oscuras») es **provisional**. Voz: narrador masculino mayor, muy grave y cálido, diseñado con Qwen3-TTS (`voice.qwen3.voiceDescription`, referencia en `assets/voice/narrador.wav`).
+> Canal: **Folio enterrado**. Voz: narrador masculino mayor, muy grave y cálido, diseñado con Qwen3-TTS (`voice.qwen3.voiceDescription`, referencia en `assets/voice/narrador.wav`).
 
 **Música y monetización**: `music.commercialUseConfirmed` está en `false`. Antes de monetizar, comprueba en las condiciones de ElevenLabs que tu plan permite el uso comercial de la música generada y cámbialo a `true`. Mientras siga en `false`, el pipeline te avisa en cada episodio.
 
