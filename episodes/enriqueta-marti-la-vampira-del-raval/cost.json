@@ -486,7 +486,35 @@
         "at": "2026-12-29T20:15:30.917Z"
       }
     ],
-    "music": []
+    "music": [],
+    "thumbnails": [
+      {
+        "provider": "local-sdxl",
+        "description": "fondo miniatura 1",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T20:41:26.756Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "fondo miniatura 2",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T20:41:54.973Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "fondo miniatura 3",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T20:42:23.618Z"
+      }
+    ],
+    "metadata": [],
+    "shorts": []
   },
   "totalUsd": 0
 }
