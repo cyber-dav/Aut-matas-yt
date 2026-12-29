@@ -79,6 +79,12 @@ export const qaStage: Stage = {
         ok: bad.length === 0,
         detail: bad.length ? `escenas con > 0,6 s: ${bad.map((b) => b.id).join(", ")}` : `máx. ${max.toFixed(2)} s de cola tras la última palabra`,
       });
+      const lastEnd = ts.scenes[ts.scenes.length - 1]?.end ?? 0;
+      checks.push({
+        name: "Línea de tiempo = duración de la voz",
+        ok: Math.abs(lastEnd - ts.totalSeconds) < 0.1,
+        detail: `fin de la última escena ${lastEnd.toFixed(2)} s, narration.wav ${ts.totalSeconds.toFixed(2)} s`,
+      });
       const outOfRange = ts.scenes.filter((s) => s.audioSeconds < cfg.target.sceneSecondsMin * 0.6 || s.audioSeconds > cfg.target.sceneSecondsMax * 1.4);
       checks.push({
         name: "Escenas con duración atípica",

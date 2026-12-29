@@ -137,30 +137,40 @@ export function alignmentToWords(a: Alignment, offset = 0): WordTiming[] {
 
 /** Une las escenas en narration.wav (con una pausa corta entre escenas) y escribe timestamps.json. */
 export async function buildNarration({ paths, cfg }: StageCtx, file: ScenesFile) {
-  const gap = join(paths.cacheDir, "scene-gap.wav");
-  ensureDir(paths.cacheDir);
-  await ffmpeg(["-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", String(cfg.voice.sceneGapSeconds), gap]);
+  // Todo se decodifica a WAV PCM idéntico (44,1 kHz, mono, 16 bits) antes de unir: el demuxer «concat»
+  // de ffmpeg descarta en silencio los trozos de otro formato (antes se perdían las pausas entre escenas).
+  const tmp = ensureDir(join(paths.cacheDir, "narration"));
+  const SR = 44100;
+  const gapSamples = Math.round(cfg.voice.sceneGapSeconds * SR);
+  const gap = join(tmp, "gap.wav");
+  await ffmpeg(["-f", "lavfi", "-i", `anullsrc=r=${SR}:cl=mono`, "-t", String(gapSamples / SR), "-c:a", "pcm_s16le", gap]);
   const pieces: string[] = [];
   const scenes: SceneTiming[] = [];
   let t = 0;
   for (const s of file.scenes) {
     if (!existsSync(paths.audioSceneTs(s.id))) throw new Error(`Falta el audio de la escena ${s.id}`);
     const meta = readJson<SceneAudioMeta>(paths.audioSceneTs(s.id));
-    const dur = meta.seconds + cfg.voice.sceneGapSeconds;
+    const wav = join(tmp, `${pad(s.id)}.wav`);
+    await ffmpeg(["-i", paths.audioScene(s.id), "-ar", String(SR), "-ac", "1", "-c:a", "pcm_s16le", wav]);
+    const audioSeconds = await durationOf(wav); // duración real decodificada
+    const dur = audioSeconds + gapSamples / SR;
     scenes.push({
       id: s.id,
       start: t,
       end: t + dur,
-      audioSeconds: meta.seconds,
+      audioSeconds,
       words: meta.words.map((w) => ({ text: w.text, start: w.start + t, end: w.end + t })),
     });
-    pieces.push(paths.audioScene(s.id), gap);
+    pieces.push(wav, gap);
     t += dur;
   }
-  const list = join(paths.cacheDir, "narration-list.txt");
+  const list = join(tmp, "list.txt");
   writeFileSync(list, pieces.map((p) => `file '${p}'`).join("\n"));
-  await ffmpeg(["-f", "concat", "-safe", "0", "-i", list, "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", paths.narration]);
+  await ffmpeg(["-f", "concat", "-safe", "0", "-i", list, "-c:a", "pcm_s16le", paths.narration]);
   const total = await durationOf(paths.narration);
+  if (Math.abs(total - t) > 0.1) {
+    throw new Error(`narration.wav dura ${total.toFixed(2)} s pero la suma de escenas es ${t.toFixed(2)} s: la línea de tiempo no cuadraría con la voz.`);
+  }
   const ts: TimestampsFile = { totalSeconds: total, scenes };
   writeJson(paths.timestamps, ts);
 
