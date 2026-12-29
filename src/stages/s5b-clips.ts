@@ -42,12 +42,14 @@ export const clipsStage: Stage = {
     const ts = existsSync(paths.timestamps) ? readJson<TimestampsFile>(paths.timestamps) : null;
     const jobs = todo.map((s) => ({ scene: s, seconds: requestedSeconds(cfg, s, ts) }));
     const seconds = jobs.reduce((a, j) => a + j.seconds, 0);
-    const perSecond = cfg.clips.provider === "mock" ? 0 : cfg.clips.usdPerSecond;
+    const perSecond = cfg.clips.provider === "fal" ? cfg.clips.usdPerSecond : 0;
     // Los clips repetidos también se pagan: el gasto previo no se borra y cuenta para el límite.
     const spent = cost.byStage().clips ?? 0;
     const estimate = seconds * perSecond;
-    log.info(`${jobs.length} clips, ${seconds} s (${cfg.clips.model}, ${cfg.clips.resolution}): ~${estimate.toFixed(2)} USD; ya gastados ${spent.toFixed(2)} USD`);
-    if (spent + estimate > cfg.clips.maxUsdPerEpisode) {
+    const source = cfg.clips.provider === "fal" ? `${cfg.clips.model}, ${cfg.clips.resolution}` : cfg.clips.provider === "local" ? `${cfg.clips.local.model} en tu tarjeta gráfica` : "simulados";
+    log.info(`${jobs.length} clips, ${seconds} s (${source}): ~${estimate.toFixed(2)} USD; ya gastados ${spent.toFixed(2)} USD`);
+    if (cfg.clips.provider === "local") log.info("Tarda minutos por clip. Puedes parar cuando quieras: al relanzar la fase sigue por los que faltan.");
+    if (estimate > 0 && spent + estimate > cfg.clips.maxUsdPerEpisode) {
       throw new Error(`Los clips llegarían a ${(spent + estimate).toFixed(2)} USD y el límite es ${cfg.clips.maxUsdPerEpisode} USD (clips.maxUsdPerEpisode en config/channel.json). No se ha generado nada.`);
     }
 
@@ -56,6 +58,7 @@ export const clipsStage: Stage = {
     const limit = pLimit(cfg.clips.concurrency);
     const failed: number[] = [];
     let done = 0;
+    const t0 = Date.now();
     await Promise.all(
       jobs.map(({ scene: s, seconds: secs }) =>
         limit(async () => {
@@ -73,7 +76,9 @@ export const clipsStage: Stage = {
             cost.add("clips", { provider: provider.name, description: `escena ${s.id}`, quantity: secs, unit: "s", usd: secs * perSecond });
             await durationOf(tmp); // un archivo dañado no llega a sustituir al bueno
             renameSync(tmp, paths.clip(s.id));
-            log.info(`  [${++done}/${jobs.length}] escena ${s.id}: ${secs} s`);
+            done++;
+            const left = (((Date.now() - t0) / done) * (jobs.length - done)) / 60000;
+            log.info(`  [${done}/${jobs.length}] escena ${s.id}: ${secs} s${left >= 1 ? ` (quedan ~${Math.round(left)} min)` : ""}`);
           } catch (err) {
             failed.push(s.id);
             log.warn(`Escena ${s.id}: ${(err as Error).message}`);
@@ -81,6 +86,7 @@ export const clipsStage: Stage = {
         }),
       ),
     );
+    provider.close?.();
     if (failed.length) throw new Error(`Fallaron ${failed.length} clips (escenas ${failed.join(", ")}). Vuelve a lanzar la fase: solo rehará los que faltan.`);
     log.ok(`${jobs.length} clips listos en 05-clips/`);
   },

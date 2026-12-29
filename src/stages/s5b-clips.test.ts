@@ -6,7 +6,7 @@ import { clipSeconds } from "../providers/video/index.js";
 import { clipRate, requestedSeconds } from "./s5b-clips.js";
 
 const cfg = loadConfig();
-const withModel = (model: string) => ({ ...cfg, clips: { ...cfg.clips, model } });
+const withModel = (model: string) => ({ ...cfg, clips: { ...cfg.clips, provider: "fal" as const, model } });
 
 test("H3 Max: segundos enteros entre 5 y 15", () => {
   const c = withModel("minimax/h3-max-turbo/image-to-video");
@@ -19,6 +19,13 @@ test("Kling 2.5: solo 5 o 10 segundos", () => {
   const c = withModel("fal-ai/kling-video/v2.5-turbo/standard/image-to-video");
   assert.equal(clipSeconds(c, 5.5), 5);
   assert.equal(clipSeconds(c, 12), 10);
+});
+
+test("Wan local: tramos de 5 s, sin pasar de maxSegments", () => {
+  const c = { ...cfg, clips: { ...cfg.clips, provider: "local" as const, local: { ...cfg.clips.local, maxSegments: 2 } } };
+  assert.equal(clipSeconds(c, 6), 5);
+  assert.equal(clipSeconds(c, 12.2), 10);
+  assert.equal(clipSeconds(c, 30), 10);
 });
 
 test("modelo desconocido: error claro antes de gastar", () => {
