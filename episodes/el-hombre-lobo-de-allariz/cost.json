@@ -460,8 +460,57 @@
         "unit": "imagen",
         "usd": 0,
         "at": "2026-12-29T13:18:17.675Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 56",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:18:50.859Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 57",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:19:23.819Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 58",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:19:56.295Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 59",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:20:28.711Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 60",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:21:01.968Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 58",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-29T13:23:15.456Z"
       }
-    ]
+    ],
+    "music": []
   },
   "totalUsd": 0
 }
