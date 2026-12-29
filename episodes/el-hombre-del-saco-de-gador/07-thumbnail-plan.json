@@ -1,0 +1,19 @@
+{
+  "options": [
+    {
+      "text": "EXISTIÓ DE VERDAD",
+      "imagePrompt": "The tall dark silhouette of a man carrying a large sack on his shoulder walking along a dusty mountain road at dusk, long shadow, strong rim light, subject on the right side of the frame",
+      "align": "left"
+    },
+    {
+      "text": "UN REMEDIO MALDITO",
+      "imagePrompt": "A sinister rural healer's hands holding a small glass vial over a candle in a dark farmhouse, herbs hanging from the beams, subject on the left side of the frame",
+      "align": "right"
+    },
+    {
+      "text": "GÁDOR, 1910",
+      "imagePrompt": "An empty burlap sack lying on a dry mountain path in front of an isolated Andalusian farmhouse at dusk, ominous red sky, subject on the right side of the frame",
+      "align": "left"
+    }
+  ]
+}
