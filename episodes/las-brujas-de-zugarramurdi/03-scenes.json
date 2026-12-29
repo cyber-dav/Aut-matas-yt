@@ -1,0 +1,783 @@
+{
+  "title": "Las brujas de Zugarramurdi: el inquisidor que no creyó en ellas",
+  "chapters": [
+    {
+      "title": "El pueblo de las brujas",
+      "firstSceneId": 1
+    },
+    {
+      "title": "Una frontera con miedo",
+      "firstSceneId": 6
+    },
+    {
+      "title": "La primera confesión",
+      "firstSceneId": 13
+    },
+    {
+      "title": "Logroño, 1610",
+      "firstSceneId": 21
+    },
+    {
+      "title": "El inquisidor que dudó",
+      "firstSceneId": 33
+    },
+    {
+      "title": "Mito frente a realidad",
+      "firstSceneId": 52
+    },
+    {
+      "title": "¿Quién creó a las brujas?",
+      "firstSceneId": 62
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "El pueblo de las brujas",
+      "narration": "Logroño, noviembre de mil seiscientos diez. Miles de personas abarrotan la ciudad para ver el mayor espectáculo de su tiempo: un auto de fe contra brujas.",
+      "imagePrompt": "A huge crowd in a seventeenth-century Spanish city square, wooden stands draped with dark cloth, banners, an air of solemn spectacle",
+      "reuseImageOf": null,
+      "onScreenText": "Logroño, 1610",
+      "camera": "zoom-out",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "El pueblo de las brujas",
+      "narration": "Las acusadas vienen de un pequeño pueblo de Navarra, junto a la frontera con Francia. Dicen que volaban de noche, que adoraban al demonio en una cueva, que hacían enfermar a sus vecinos.",
+      "imagePrompt": "A small Basque mountain village of stone houses with wooden balconies in a green misty valley, a dark cave mouth in the hillside",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 14.7,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "El pueblo de las brujas",
+      "narration": "Al final de aquellos dos días, once personas habrán sido condenadas a la hoguera. [pausa] Y sin embargo, todo aquello era falso.",
+      "imagePrompt": "Distant smoke rising into a grey sky above the rooftops of an old Spanish city, seen from far away, ominous and sad",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "El pueblo de las brujas",
+      "narration": "Lo más sorprendente de esta historia no es quién acusó. Es quién se atrevió a dudar: uno de los propios inquisidores.",
+      "imagePrompt": "A seventeenth-century inquisitor in dark robes sitting alone at a desk by candlelight, thoughtful, reading a pile of documents",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "El pueblo de las brujas",
+      "narration": "Esta es la historia de las brujas de Zugarramurdi. Y del hombre que demostró que nunca habían existido.",
+      "imagePrompt": "The village of Zugarramurdi at dusk among green hills, a church tower, fog rising from the valley",
+      "reuseImageOf": null,
+      "onScreenText": "Zugarramurdi (Navarra)",
+      "camera": "pan-right",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "Una frontera con miedo",
+      "narration": "Principios del siglo diecisiete. A ambos lados de los Pirineos, el País Vasco es una tierra de pastores, de caseríos dispersos y de pueblos muy pequeños.",
+      "imagePrompt": "Shepherds with sheep on green Pyrenean slopes in the early seventeenth century, scattered stone farmhouses, low clouds",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "Una frontera con miedo",
+      "narration": "Es una tierra donde la frontera apenas significa nada. Las familias, el idioma y las costumbres pasan de un lado a otro sin pedir permiso.",
+      "imagePrompt": "A mountain path crossing a ridge between two valleys, travellers with mules walking across, no border markers",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "Una frontera con miedo",
+      "narration": "Y también el miedo. Porque, al otro lado, en el Labourd francés, acababa de empezar una auténtica caza de brujas.",
+      "imagePrompt": "A dark French Basque coastal village under storm clouds, people gathered nervously in a square, early 1600s",
+      "reuseImageOf": null,
+      "onScreenText": "Labourd (Francia)",
+      "camera": "zoom-in",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "Una frontera con miedo",
+      "narration": "A finales de mil seiscientos ocho, el rey Enrique cuarto de Francia encargó al juez Pierre de Lancre investigar la brujería en la región.",
+      "imagePrompt": "A French magistrate of the early 1600s in a black robe and ruff writing at a desk with a quill, severe expression",
+      "reuseImageOf": null,
+      "onScreenText": "Pierre de Lancre",
+      "camera": "pan-right",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "Una frontera con miedo",
+      "narration": "De Lancre hizo cientos de interrogatorios. Y en mil seiscientos nueve llevó a la hoguera a más de ochenta personas.",
+      "imagePrompt": "A French magistrate of the early 1600s in a black robe and ruff writing at a desk with a quill, severe expression",
+      "reuseImageOf": 9,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "Una frontera con miedo",
+      "narration": "Las noticias cruzaban la frontera con los pastores. Y con ellas llegaban las palabras, las historias y las sospechas.",
+      "imagePrompt": "A group of shepherds talking around a fire at night in the mountains, faces lit from below, whispering",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "Una frontera con miedo",
+      "narration": "En aquellos valles, como en casi toda Europa, la gente creía en las brujas. El vecino que enfermaba, la cosecha que se perdía, el ganado que moría: todo podía tener esa explicación.",
+      "imagePrompt": "A dead sheep in a field and a worried farmer looking toward a neighbour's house, grey sky, seventeenth century",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "La primera confesión",
+      "narration": "En diciembre de mil seiscientos ocho, una joven regresó a Zugarramurdi después de pasar años al otro lado de la frontera. Se llamaba María de Ximildegui.",
+      "imagePrompt": "A young Basque woman in a shawl walking into a mountain village in winter, villagers turning to look, snow on the hills",
+      "reuseImageOf": null,
+      "onScreenText": "María de Ximildegui",
+      "camera": "zoom-in",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "La primera confesión",
+      "narration": "Y traía una confesión inesperada: en Francia, decía, la habían iniciado en la brujería. Y había participado en aquelarres, también en su propio pueblo.",
+      "imagePrompt": "A young woman whispering a confession to a shocked group of village women around a hearth, firelight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "La primera confesión",
+      "narration": "Luego empezó a dar nombres. El primero fue el de una vecina, María de Jureteguía. [pausa] Después vendrían muchos más.",
+      "imagePrompt": "A young woman whispering a confession to a shocked group of village women around a hearth, firelight",
+      "reuseImageOf": 14,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "La primera confesión",
+      "narration": "María de Jureteguía lo negó todo. Pero la presión de la familia y de los vecinos fue tan grande que acabó confesando.",
+      "imagePrompt": "A young woman surrounded by accusing relatives in a dark farmhouse kitchen, pointing fingers, oppressive shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "La primera confesión",
+      "narration": "Y entonces ocurrió algo que lo cambió todo. En apenas cuatro semanas, al menos diez vecinos confesaron ser brujos en la iglesia del pueblo, delante de todos.",
+      "imagePrompt": "Villagers kneeling in a small stone church interior, a priest at the altar, candles, tension and fear",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "La primera confesión",
+      "narration": "Contaban que volaban de noche hasta un prado junto a la cueva. Que allí se reunían con el demonio. Que preparaban ungüentos y venenos.",
+      "imagePrompt": "A dark cave mouth in a green hillside at night under a full moon, mist drifting, no figures visible",
+      "reuseImageOf": null,
+      "onScreenText": "La cueva de Zugarramurdi",
+      "camera": "zoom-in",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "La primera confesión",
+      "narration": "Aquel lugar tenía un nombre: el aquelarre, que se interpretó como el prado del macho cabrío. Una palabra vasca que acabaría en todos los diccionarios.",
+      "imagePrompt": "A dark cave mouth in a green hillside at night under a full moon, mist drifting, no figures visible",
+      "reuseImageOf": 18,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "La primera confesión",
+      "narration": "Para muchos, las confesiones eran la prueba definitiva. [pausa] ¿Por qué iba alguien a acusarse de algo tan terrible si no fuera verdad?",
+      "imagePrompt": "A village elder holding a lantern in the doorway of a church at night, looking out with fear and certainty",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "Logroño, 1610",
+      "narration": "La noticia llegó al tribunal de la Inquisición de Logroño, responsable de aquella zona. Y la Inquisición decidió intervenir.",
+      "imagePrompt": "The facade of an imposing seventeenth-century tribunal building in Logroño, heavy doors, a coat of arms, grey sky",
+      "reuseImageOf": null,
+      "onScreenText": "Tribunal de la Inquisición de Logroño",
+      "camera": "zoom-in",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "Logroño, 1610",
+      "narration": "Allí había tres inquisidores: Alonso Becerra Holguín, Juan del Valle Alvarado y Alonso de Salazar Frías.",
+      "imagePrompt": "Three inquisitors in dark robes seated behind a long table covered with documents, candles, a crucifix on the wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 7.1,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "Logroño, 1610",
+      "narration": "Valle Alvarado viajó a la zona para investigar. Y lo que hizo fue reunir declaraciones, cada vez más numerosas y más fantásticas.",
+      "imagePrompt": "An inquisitor on a mule riding with attendants along a mountain road toward a Basque village, early 1600s",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "Logroño, 1610",
+      "narration": "Varios acusados fueron trasladados a las cárceles de la Inquisición en Logroño. Algunos de ellos no saldrían vivos: murieron en prisión, esperando el juicio.",
+      "imagePrompt": "A dark vaulted prison cell with straw on the stone floor, a small high barred window, a single beam of light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "Logroño, 1610",
+      "narration": "Mientras, en los pueblos, el miedo se extendía. Cuanto más se hablaba de brujas, más acusaciones surgían, y más vecinos decían haber estado en el aquelarre.",
+      "imagePrompt": "Frightened children huddled together in a farmhouse at night as adults whisper by the door, lamplight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "Logroño, 1610",
+      "narration": "El siete y el ocho de noviembre de mil seiscientos diez llegó el gran día. Logroño celebró uno de los autos de fe más multitudinarios de su historia.",
+      "imagePrompt": "A grand procession through a Spanish city street with banners, clergy and penitents in tall hats, crowds on balconies",
+      "reuseImageOf": null,
+      "onScreenText": "7 y 8 de noviembre de 1610",
+      "camera": "zoom-out",
+      "estSeconds": 12.4,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "Logroño, 1610",
+      "narration": "Se calcula que asistieron hasta treinta mil personas, llegadas de toda la región.",
+      "imagePrompt": "A vast crowd filling a city square and the surrounding streets, people standing on rooftops to watch, seventeenth century",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 5.8,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "Logroño, 1610",
+      "narration": "Desfilaron cincuenta y tres reos por distintos delitos. Unos treinta, de la zona de Zugarramurdi, acusados de brujería.",
+      "imagePrompt": "A vast crowd filling a city square and the surrounding streets, people standing on rooftops to watch, seventeenth century",
+      "reuseImageOf": 27,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "Logroño, 1610",
+      "narration": "Dieciocho fueron reconciliados: se arrepintieron y salvaron la vida. Seis fueron quemados vivos: cuatro mujeres y dos hombres.",
+      "imagePrompt": "Penitents in long robes kneeling before a tribunal platform, candles in their hands, solemn atmosphere",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "Logroño, 1610",
+      "narration": "Y otros cinco, los que habían muerto en la cárcel, fueron quemados en efigie: muñecos con su nombre. [pausa] Ni siquiera la muerte los libró de la condena.",
+      "imagePrompt": "Smoke rising from distant pyres beyond the city walls at dusk, seen from a hilltop, no people visible in the flames",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "Logroño, 1610",
+      "narration": "Entre los que salvaron la vida estaba María de Ximildegui, la joven con la que había empezado todo. Confesó, se arrepintió y no fue ejecutada.",
+      "imagePrompt": "Smoke rising from distant pyres beyond the city walls at dusk, seen from a hilltop, no people visible in the flames",
+      "reuseImageOf": 30,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "Logroño, 1610",
+      "narration": "Poco después se imprimió una relación de lo que se había juzgado en el auto. Un relato que daba por ciertos los vuelos, los aquelarres y los pactos con el demonio.",
+      "imagePrompt": "A printer in a seventeenth-century workshop pulling a freshly printed sheet from a wooden press, no readable letters",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 13.8,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Pero uno de los tres jueces no estaba tranquilo. Alonso de Salazar Frías había leído todas las declaraciones. Y algo no encajaba.",
+      "imagePrompt": "The young inquisitor Salazar reading confessions late at night by candlelight, frowning, papers piled around him",
+      "reuseImageOf": null,
+      "onScreenText": "Alonso de Salazar Frías",
+      "camera": "zoom-in",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Las historias se contradecían. Lugares imposibles, horarios imposibles, testigos que decían haber visto a gente que estaba en otra parte.",
+      "imagePrompt": "The young inquisitor Salazar reading confessions late at night by candlelight, frowning, papers piled around him",
+      "reuseImageOf": 33,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "El inquisidor que dudó",
+      "narration": "En marzo de mil seiscientos once, el inquisidor general le encargó una nueva visita a la zona. Esta vez, solo. Sin sus dos compañeros.",
+      "imagePrompt": "A messenger handing a sealed letter to the inquisitor in a cloister, spring light, seventeenth century",
+      "reuseImageOf": null,
+      "onScreenText": "Marzo de 1611",
+      "camera": "zoom-out",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "El inquisidor que dudó",
+      "narration": "En mayo, Salazar partió hacia las montañas. Su viaje duraría casi ocho meses, de pueblo en pueblo, de caserío en caserío.",
+      "imagePrompt": "An inquisitor on a mule followed by a secretary riding through green Pyrenean valleys, mist, a long winding road",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Llevaba un edicto de gracia: quien confesara voluntariamente sería perdonado. Cerca de dos mil personas se presentaron ante él.",
+      "imagePrompt": "A long queue of villagers waiting outside a stone church to speak with an inquisitor seated at a table in the doorway",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Pero Salazar no se limitó a escuchar. Hizo algo poco común para su tiempo: buscó pruebas.",
+      "imagePrompt": "The inquisitor examining small clay pots and jars on a table with a magnifying lens, a secretary taking notes",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 7.1,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Comparó las declaraciones una por una. Estudió las contradicciones. Y escuchó a quienes, ahora, se retractaban de lo que habían confesado.",
+      "imagePrompt": "The inquisitor examining small clay pots and jars on a table with a magnifying lens, a secretary taking notes",
+      "reuseImageOf": 38,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Su informe fue largo y minucioso. Desmontaba, caso por caso, las supuestas pruebas que habían llevado a tanta gente ante el tribunal.",
+      "imagePrompt": "The inquisitor examining small clay pots and jars on a table with a magnifying lens, a secretary taking notes",
+      "reuseImageOf": 38,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "El inquisidor que dudó",
+      "narration": "El resultado fue demoledor. No encontró ni una sola prueba material de brujería. Ni vuelos, ni venenos, ni reuniones con el demonio.",
+      "imagePrompt": "An empty green meadow beside the cave at dawn, peaceful, dew on the grass, nothing there",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Lo que sí encontró fueron rencillas entre vecinos, envidias y familias enfrentadas. Y miedo, mucho miedo.",
+      "imagePrompt": "Two neighbouring families glaring at each other across a stone wall in a village, tense, seventeenth century",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 7.1,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Una acusación nacía de una pelea por unas lindes, de una herencia, de un viejo rencor. Y en un pueblo tan pequeño, todos se conocían.",
+      "imagePrompt": "Two neighbouring families glaring at each other across a stone wall in a village, tense, seventeenth century",
+      "reuseImageOf": 42,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Y descubrió algo más: los brotes de brujería aparecían justo allí donde se empezaba a predicar y a hablar de brujas.",
+      "imagePrompt": "A preacher speaking from a pulpit to a frightened congregation in a dark church, raised finger",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Ojo: Salazar no era un escéptico moderno. Nunca dudó de que el diablo existiera. Lo que dudaba era que actuara a través de aquellas mujeres y hombres.",
+      "imagePrompt": "A preacher speaking from a pulpit to a frightened congregation in a dark church, raised finger",
+      "reuseImageOf": 44,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Su conclusión, la más citada de todo el caso, fue esta: no hubo brujas ni embrujados en el lugar hasta que se comenzó a tratar y escribir de ellos.",
+      "imagePrompt": "The inquisitor writing a long report at his desk by candlelight, a stack of finished pages beside him",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Pero cuando sus informes llegaron a Madrid, las sentencias de Logroño ya se habían ejecutado. [pausa] Para los quemados en mil seiscientos diez, era demasiado tarde.",
+      "imagePrompt": "A rider galloping along a dusty road toward Madrid at dusk carrying a leather satchel of documents",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Sus compañeros, Becerra y Valle, se indignaron. Para ellos, dudar de las confesiones era poner en duda a la propia Inquisición.",
+      "imagePrompt": "Two angry inquisitors arguing with a third across a table covered with documents, candlelight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "El inquisidor que dudó",
+      "narration": "El debate llegó hasta el Consejo de la Suprema Inquisición, en Madrid. [pausa] Y la Suprema le dio la razón a Salazar.",
+      "imagePrompt": "A solemn council chamber in Madrid with senior churchmen around a long table reading a report, tapestries on the walls",
+      "reuseImageOf": null,
+      "onScreenText": "La Suprema, Madrid",
+      "camera": "zoom-out",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "El inquisidor que dudó",
+      "narration": "En agosto de mil seiscientos catorce se suspendieron los procesos pendientes, se dictaron nuevas instrucciones y se impuso silencio sobre el asunto.",
+      "imagePrompt": "A wax seal being pressed onto an official document, a quill and inkwell beside it",
+      "reuseImageOf": null,
+      "onScreenText": "Agosto de 1614",
+      "camera": "zoom-in",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "El inquisidor que dudó",
+      "narration": "Desde entonces, las ejecuciones por brujería se volvieron excepcionales en España. Mucho antes que en buena parte de Europa.",
+      "imagePrompt": "A quiet Basque village at sunrise, smoke rising peacefully from chimneys, people going about their lives",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Mito frente a realidad",
+      "narration": "Ahora, separemos lo que sabemos de lo que se cuenta. Porque Zugarramurdi es hoy, sobre todo, una leyenda.",
+      "imagePrompt": "Old scales of justice beside an inquisition document and a dried herb bundle on a desk, candlelight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Mito frente a realidad",
+      "narration": "Es real que hubo un auto de fe en Logroño en noviembre de mil seiscientos diez, y que once personas fueron condenadas a la hoguera, seis de ellas en persona.",
+      "imagePrompt": "Old scales of justice beside an inquisition document and a dried herb bundle on a desk, candlelight",
+      "reuseImageOf": 52,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 13.3,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Mito frente a realidad",
+      "narration": "Es real que las acusaciones empezaron con la confesión de una joven del pueblo y se multiplicaron entre los propios vecinos.",
+      "imagePrompt": "A circle of village women in shawls talking intensely in a doorway, one pointing at a house down the street",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Mito frente a realidad",
+      "narration": "Lo que nunca existió fueron los vuelos, los pactos con el demonio ni los aquelarres. Ninguna prueba los sostuvo cuando alguien se molestó en buscarla.",
+      "imagePrompt": "A dark night sky over the mountains with only stars and clouds, an empty sky, no figures",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Mito frente a realidad",
+      "narration": "Lo que sí sobrevivió fue una palabra. Aquelarre entró en el español para nombrar cualquier reunión de brujas. Y con ella, la leyenda.",
+      "imagePrompt": "An old dictionary open on a lectern beside a candle, the pages too faded to read, a dried sprig of herbs between them",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "Mito frente a realidad",
+      "narration": "Las cifras siguen siendo motivo de debate. Según la fuente, el proceso afectó a entre tres mil setecientas y siete mil personas. Algunas hablan de siete quemados en persona, no seis.",
+      "imagePrompt": "Stacks of old tied bundles of inquisition files in an archive, dust in a beam of light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 13.8,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "Mito frente a realidad",
+      "narration": "Y hay un mito más extendido todavía: que la Inquisición española quemó a miles de brujas. En el mayor proceso de brujería de España hubo once condenas a muerte.",
+      "imagePrompt": "Stacks of old tied bundles of inquisition files in an archive, dust in a beam of light",
+      "reuseImageOf": 57,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "Mito frente a realidad",
+      "narration": "Once son muchísimas, y cada una fue una injusticia. Pero al otro lado de la frontera, en un solo año, Pierre de Lancre envió a la hoguera a más de ochenta.",
+      "imagePrompt": "A French Basque landscape at dusk with dark smoke on the horizon, seen from a mountain pass, sorrowful",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 13.8,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "Mito frente a realidad",
+      "narration": "El historiador danés Gustav Henningsen, que estudió el caso a fondo, llamó a Salazar el abogado de las brujas. Un juez que, desde dentro, frenó una locura colectiva.",
+      "imagePrompt": "A modern historian reading old manuscripts in a library archive under a lamp, quiet and focused",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.4,
+      "sfx": null
+    },
+    {
+      "id": 61,
+      "chapter": "Mito frente a realidad",
+      "narration": "Henningsen empezó a publicar sobre Zugarramurdi en mil novecientos sesenta y nueve. Y su trabajo convirtió a Salazar en una referencia sobre el final de la caza de brujas en Occidente.",
+      "imagePrompt": "A modern historian reading old manuscripts in a library archive under a lamp, quiet and focused",
+      "reuseImageOf": 60,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 13.8,
+      "sfx": null
+    },
+    {
+      "id": 62,
+      "chapter": "¿Quién creó a las brujas?",
+      "narration": "Hoy, Zugarramurdi vive de su leyenda. Su cueva recibe visitantes de todo el mundo y el pueblo tiene un museo dedicado a las brujas.",
+      "imagePrompt": "The village of Zugarramurdi today among green hills on a sunny day, visitors walking toward a cave entrance",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 63,
+      "chapter": "¿Quién creó a las brujas?",
+      "narration": "El museo ocupa un antiguo hospital del siglo diecisiete. Y explica, precisamente, el proceso inquisitorial y las creencias de la época.",
+      "imagePrompt": "A seventeenth-century stone building with wooden beams in a Basque village, converted into a small museum, soft daylight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 64,
+      "chapter": "¿Quién creó a las brujas?",
+      "narration": "Pero detrás de la leyenda hubo vecinos reales, que perdieron la vida por un miedo que se contagió de casa en casa.",
+      "imagePrompt": "A simple stone memorial among wildflowers on a hillside in the Basque mountains, soft evening light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 65,
+      "chapter": "¿Quién creó a las brujas?",
+      "narration": "En dos mil diez, al cumplirse cuatrocientos años del auto de fe, Logroño dedicó una exposición a aquellas brujas que nunca lo fueron.",
+      "imagePrompt": "An exhibition hall with old documents in glass cases and soft spotlights, visitors looking quietly",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 66,
+      "chapter": "¿Quién creó a las brujas?",
+      "narration": "Quizá la gran lección de Zugarramurdi sea la de Salazar. [pausa] Cuando todos creen algo, la pregunta más valiente sigue siendo la misma: ¿dónde están las pruebas?",
+      "imagePrompt": "An exhibition hall with old documents in glass cases and soft spotlights, visitors looking quietly",
+      "reuseImageOf": 65,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 67,
+      "chapter": "¿Quién creó a las brujas?",
+      "narration": "¿Tú qué crees? ¿Qué hace que una comunidad entera acabe creyendo lo imposible? Te leo en los comentarios.",
+      "imagePrompt": "A full moon over the misty hills of Zugarramurdi, the dark mouth of the cave below, silent",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 68,
+      "chapter": "¿Quién creó a las brujas?",
+      "narration": "Y si te gustan estas historias contadas con rigor, suscríbete a Folio enterrado. Seguiremos desenterrando los expedientes que la historia quiso olvidar.",
+      "imagePrompt": "A full moon over the misty hills of Zugarramurdi, the dark mouth of the cave below, silent",
+      "reuseImageOf": 67,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.8,
+      "sfx": null
+    }
+  ]
+}
