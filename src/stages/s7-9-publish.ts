@@ -174,6 +174,7 @@ ${tooLong.length ? `- [ ] ⚠ Acorta los títulos de más de 60 caracteres.\n` :
 function readMusicNote(ctx: StageCtx): string {
   if (!existsSync(ctx.paths.musicMeta)) return "es de uso libre";
   const m = readJson<{ source: string; detail: string }>(ctx.paths.musicMeta);
+  if (m.source === "synth") return "es una pieza ambiental original creada por síntesis para este vídeo";
   return m.source === "elevenlabs" ? "se ha generado con ElevenLabs Music" : `procede de la Biblioteca de audio de YouTube (${m.detail})`;
 }
 

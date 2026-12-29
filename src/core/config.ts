@@ -20,6 +20,8 @@ const ChannelConfig = z.object({
     accent: z.string(),
     highlight: z.string(),
     outroText: z.string(),
+    /** Rótulos de fecha y lugar: texto fino o cartucho de cómic. */
+    labelStyle: z.enum(["line", "caption"]).default("line"),
   }),
   target: z.object({
     minutes: z.number(),

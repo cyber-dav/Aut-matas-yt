@@ -12,7 +12,8 @@
     "muted": "#B9C6DE",
     "accent": "#1F4FA8",
     "highlight": "#F2C230",
-    "outroText": "Sigue poniendo a prueba las leyes del poder"
+    "outroText": "Sigue poniendo a prueba las leyes del poder",
+    "labelStyle": "caption"
   },
   "voice": {
     "qwen3": {

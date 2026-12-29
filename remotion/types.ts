@@ -10,6 +10,7 @@ export interface Theme {
   accent: string;
   highlight: string;
   outroText: string;
+  labelStyle?: "line" | "caption";
 }
 
 export interface TimelineScene {

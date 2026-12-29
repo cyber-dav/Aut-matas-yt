@@ -55,7 +55,7 @@ export const Subtitles: React.FC<{ cues: TimelineCue[]; vertical?: boolean }> = 
 };
 
 /** Rótulo elegante (fecha/lugar) en la esquina superior izquierda. */
-export const Lower: React.FC<{ text: string; durationInFrames: number }> = ({ text, durationInFrames }) => {
+export const Lower: React.FC<{ text: string; durationInFrames: number; caption?: boolean }> = ({ text, durationInFrames, caption = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const visible = Math.min(durationInFrames, 5 * fps);
@@ -64,6 +64,26 @@ export const Lower: React.FC<{ text: string; durationInFrames: number }> = ({ te
     extrapolateRight: "clamp",
   });
   const lineW = interpolate(frame, [0, 20], [0, 120], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  if (caption) {
+    return (
+      <AbsoluteFill style={{ padding: "64px 80px", opacity, alignItems: "flex-start" }}>
+        <div
+          style={{
+            fontFamily: SANS,
+            fontWeight: 800,
+            fontSize: 42,
+            color: "#111",
+            backgroundColor: HIGHLIGHT,
+            border: "5px solid #111",
+            boxShadow: "8px 8px 0 #111",
+            padding: "8px 24px 10px",
+          }}
+        >
+          {text}
+        </div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{ padding: "70px 90px", opacity }}>
       <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>

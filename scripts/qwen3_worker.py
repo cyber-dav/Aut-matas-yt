@@ -28,7 +28,12 @@ if torch.cuda.is_available():
 elif torch.backends.mps.is_available():
     device, dtype = "mps", torch.float32
 else:
-    device, dtype = "cpu", torch.float32
+    # Con AMX, bfloat16 va unas 3 veces más rápido que float32 y ocupa la mitad.
+    try:
+        amx = "amx_bf16" in open("/proc/cpuinfo").read()
+    except OSError:
+        amx = False
+    device, dtype = "cpu", torch.bfloat16 if amx else torch.float32
 
 model = Qwen3TTSModel.from_pretrained(model_id, device_map=device, dtype=dtype)
 prompt = model.create_voice_clone_prompt(ref_audio=ref_audio, ref_text=ref_text)
