@@ -1,0 +1,706 @@
+{
+  "title": "El hombre lobo de Allariz: el asesino que juró ser una bestia",
+  "chapters": [
+    {
+      "title": "La confesión imposible",
+      "firstSceneId": 1
+    },
+    {
+      "title": "Un niño llamado Manuela",
+      "firstSceneId": 6
+    },
+    {
+      "title": "El guía de la sierra",
+      "firstSceneId": 16
+    },
+    {
+      "title": "La causa contra el hombre lobo",
+      "firstSceneId": 27
+    },
+    {
+      "title": "Los médicos y la reina",
+      "firstSceneId": 36
+    },
+    {
+      "title": "Mito frente a realidad",
+      "firstSceneId": 46
+    },
+    {
+      "title": "¿Monstruo o enfermo?",
+      "firstSceneId": 57
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "La confesión imposible",
+      "narration": "Primavera de mil ochocientos cincuenta y tres. En un juzgado de Allariz, en Ourense, un hombre pequeño, de voz suave y modales educados, escucha a los testigos sin pestañear.",
+      "imagePrompt": "A small nineteenth-century provincial courtroom in Galicia, rough stone walls, candlelight, a short neat man in a dark worn coat seated alone before a magistrate's high wooden bench, clerks with quills in the shadows",
+      "reuseImageOf": null,
+      "onScreenText": "Allariz (Ourense), 1853",
+      "camera": "zoom-in",
+      "estSeconds": 13.7,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "La confesión imposible",
+      "narration": "Cuando le toca hablar, no niega nada. [pausa] Al contrario. Confiesa haber matado a trece personas. Pero añade algo que deja helada la sala.",
+      "imagePrompt": "Close view of a court clerk's hand writing with a quill on an old document by a single candle, deep shadows, tension",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "La confesión imposible",
+      "narration": "Dice que no fue él. Que lo hizo convertido en lobo. Que una maldición lo obligaba a vagar por los montes, a cuatro patas, durante años.",
+      "imagePrompt": "The huge shadow of a wolf cast across the stone wall of a prison cell, cold moonlight through a small barred window, an empty wooden stool",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.3,
+      "sfx": "distant wolf howl, light wind"
+    },
+    {
+      "id": 4,
+      "chapter": "La confesión imposible",
+      "narration": "Se llamaba Manuel Blanco Romasanta. Y su proceso está considerado el único juicio por licantropía de la historia de España.",
+      "imagePrompt": "Antique engraved portrait of a slender, modest nineteenth-century Galician peddler with a calm, unreadable face, three-quarter view, dark background, oval frame",
+      "reuseImageOf": null,
+      "onScreenText": "Manuel Blanco Romasanta",
+      "camera": "zoom-in",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "La confesión imposible",
+      "narration": "¿Era un monstruo, un enfermo... o un asesino muy listo que supo jugar con los miedos de su tiempo? [pausa] Esta es su historia. Y lo que de verdad sabemos de ella.",
+      "imagePrompt": "Misty Galician mountains at night under a full moon, a single narrow path winding into a dark forest",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 14.6,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "Un niño llamado Manuela",
+      "narration": "Para entender a Romasanta hay que viajar a la Galicia interior de principios del siglo diecinueve. Aldeas de piedra, caminos de barro y montes donde el lobo era una amenaza real.",
+      "imagePrompt": "A hamlet of granite houses with slate roofs in inland Galicia in the early 1800s, muddy paths, wooded hills, low grey sky, smoke from chimneys",
+      "reuseImageOf": null,
+      "onScreenText": "Galicia, siglo XIX",
+      "camera": "zoom-out",
+      "estSeconds": 14.6,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "Un niño llamado Manuela",
+      "narration": "Allí, el miedo al lobo convivía con otros miedos más antiguos: las meigas, la Santa Compaña y el lobishome, el hombre que de noche se convierte en bestia.",
+      "imagePrompt": "A ghostly night procession of hooded figures carrying candles through an old oak forest in Galicia, mist on the ground, folk-legend atmosphere",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 13.2,
+      "sfx": "night forest wind, faint distant bells"
+    },
+    {
+      "id": 8,
+      "chapter": "Un niño llamado Manuela",
+      "narration": "En aquellos montes, cuando alguien desaparecía, casi siempre se culpaba al lobo. Y esa costumbre de mirar a la bestia, y no al vecino, tendrá mucho que ver con esta historia.",
+      "imagePrompt": "A grey wolf watching from the edge of a dark Galician forest, a stone village far below in the valley, dusk",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 14.6,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "Un niño llamado Manuela",
+      "narration": "Manuel nació en mil ochocientos nueve, en Regueiro, una aldea del municipio de Esgos. Y aquí aparece el primer misterio de su vida.",
+      "imagePrompt": "A small rural granite parish church with a bell gable in Galicia, early morning fog, a muddy lane leading to it",
+      "reuseImageOf": null,
+      "onScreenText": "Regueiro (Esgos), 1809",
+      "camera": "zoom-in",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "Un niño llamado Manuela",
+      "narration": "Según los registros que citan varios investigadores, fue inscrito al nacer como Manuela. Como una niña. Años después, la familia pasó a llamarlo Manuel.",
+      "imagePrompt": "An old parish register book lying open on a wooden table, faded handwriting too small to read, a candle and an inkwell beside it",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "Un niño llamado Manuela",
+      "narration": "Algunos estudiosos creen que pudo ser una persona intersexual. Es una hipótesis, no un hecho probado. Pero explica por qué su vida empieza ya envuelta en rumores.",
+      "imagePrompt": "An old parish register book lying open on a wooden table, faded handwriting too small to read, a candle and an inkwell beside it",
+      "reuseImageOf": 10,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "Un niño llamado Manuela",
+      "narration": "De adulto era bajo, delgado y de manos finas. Sabía leer y escribir, algo poco habitual entre los campesinos de su comarca. Y eso, más adelante, sería importante.",
+      "imagePrompt": "A slender short man with delicate hands writing a letter by candlelight in a humble rural kitchen, engraving style",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "Un niño llamado Manuela",
+      "narration": "Se casó joven, pero su esposa murió pocos años después, a principios de los años treinta. Entonces Manuel dejó la aldea y se echó al camino.",
+      "imagePrompt": "A lonely man walking away from a stone village along a country road at dusk, carrying a bundle on his shoulder, long shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "Un niño llamado Manuela",
+      "narration": "Trabajó como sastre y, sobre todo, como buhonero: un vendedor ambulante que iba de feria en feria con telas, hilos y pequeñas mercancías.",
+      "imagePrompt": "A travelling peddler at a nineteenth-century Galician village fair showing bolts of cloth and ribbons to curious villagers, wooden stalls, livestock in the background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "Un niño llamado Manuela",
+      "narration": "Conocía cada sendero de la sierra. Y por eso empezó a ofrecer otro servicio: guiar a quienes querían cruzar los montes para buscar trabajo lejos de casa.",
+      "imagePrompt": "A man guiding a small group of travellers, women with children, along a narrow mountain trail, mist rolling over the ridges",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "El guía de la sierra",
+      "narration": "En aquella Galicia pobre, muchas mujeres emigraban para servir en casas acomodadas. Romasanta les prometía un buen puesto como criadas en Santander.",
+      "imagePrompt": "Poor Galician women with cloth bundles saying goodbye at the doorway of a stone house, children holding their skirts, early morning",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "El guía de la sierra",
+      "narration": "Para pagar el viaje, ellas vendían lo poco que tenían. Y partían con él, a pie, hacia la sierra de San Mamede.",
+      "imagePrompt": "A worried peasant woman selling her few belongings, a copper pot and a blanket, at a village market, the peddler waiting nearby",
+      "reuseImageOf": null,
+      "onScreenText": "Sierra de San Mamede",
+      "camera": "zoom-in",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "El guía de la sierra",
+      "narration": "Una de las primeras fue Manuela García Blanco, que se marchó con su hija Petra. Se despidieron de su familia con la esperanza de una vida mejor.",
+      "imagePrompt": "A mother and her daughter walking behind a peddler up into the mountains, seen from behind, autumn trees, a distant village below",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.8,
+      "sfx": "mountain wind through fog"
+    },
+    {
+      "id": 19,
+      "chapter": "El guía de la sierra",
+      "narration": "Nunca llegaron a Santander. [pausa] Nadie volvió a verlas.",
+      "imagePrompt": "An empty mountain path disappearing into dense fog, a single woollen shawl caught on a thorn bush",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 3.8,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "El guía de la sierra",
+      "narration": "Romasanta, en cambio, regresó solo. Y traía buenas noticias: decía que estaban bien, colocadas en una buena casa.",
+      "imagePrompt": "The peddler returning alone to the village square, villagers gathering around him, he smiles reassuringly",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "El guía de la sierra",
+      "narration": "Incluso entregaba cartas que, supuestamente, ellas mismas habían escrito. Cartas tranquilizadoras. Cartas que, como se supo después, escribía él.",
+      "imagePrompt": "Close view of hands sealing a folded letter with red wax by candlelight, a quill and inkwell, papers on a rough table",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.0,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "El guía de la sierra",
+      "narration": "Así convenció a Benita, la hermana de Manuela, para que hiciera el mismo viaje con su hijo Francisco. Tampoco ellos volvieron.",
+      "imagePrompt": "A young woman and a boy of about ten setting off at dawn with a guide along a stone wall lane, mountains ahead",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.9,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "El guía de la sierra",
+      "narration": "Durante años, el patrón se repitió. Mujeres solas, a veces con sus hijos, que se marchaban con el buhonero y desaparecían en los montes.",
+      "imagePrompt": "Several small silhouettes walking in a line over a misty mountain ridge at twilight, a vast empty landscape",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "El guía de la sierra",
+      "narration": "Pero una aldea pequeña no olvida. [pausa] Las familias empezaron a notar algo extraño: las noticias solo llegaban a través de Romasanta. Nunca por correo.",
+      "imagePrompt": "Villagers whispering around a table in a dim rural tavern, one of them holding a letter, suspicious glances",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "El guía de la sierra",
+      "narration": "Y entonces alguien reconoció una prenda. Ropa de una de las desaparecidas, que el buhonero había vendido.",
+      "imagePrompt": "A woman at a market stall recognising a familiar embroidered shawl, her hand to her mouth in shock",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "El guía de la sierra",
+      "narration": "En la comarca empezó a correr un rumor terrible. Uno que convertiría a Romasanta en leyenda durante más de siglo y medio.",
+      "imagePrompt": "Villagers gathered around a fire at night telling stories, faces lit from below, long shadows on the walls",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "La causa contra el hombre lobo",
+      "narration": "Se decía que el buhonero no solo vendía telas. Que vendía unto, grasa humana, en los mercados de Portugal. [pausa] Guardad este detalle. Volveremos a él.",
+      "imagePrompt": "A shadowy border market at dusk, wooden stalls with small clay jars and bundles, an ominous hooded seller seen from afar",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "La causa contra el hombre lobo",
+      "narration": "Romasanta sintió que el cerco se cerraba. Y huyó lejos de Galicia, hacia el centro de la península.",
+      "imagePrompt": "A lone man walking with a mule along a dusty road across the wide plains of Castile, a tiny village on the horizon",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "La causa contra el hombre lobo",
+      "narration": "En septiembre de mil ochocientos cincuenta y dos lo detuvieron en Nombela, un pueblo de Toledo. Allí vivía como uno más, lejos de quienes lo conocían.",
+      "imagePrompt": "Two nineteenth-century Spanish civil guards in tricorn hats arresting a small man in a Castilian village street, whitewashed houses",
+      "reuseImageOf": null,
+      "onScreenText": "Nombela (Toledo), 1852",
+      "camera": "zoom-in",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "La causa contra el hombre lobo",
+      "narration": "Lo llevaron a Allariz. Y allí empezó la causa número mil setecientos setenta y ocho. Un expediente con un título inolvidable: la causa contra el hombre lobo.",
+      "imagePrompt": "A stack of old court documents tied with faded ribbon in a dusty archive, light from a high window",
+      "reuseImageOf": null,
+      "onScreenText": "Causa n.º 1778",
+      "camera": "zoom-out",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "La causa contra el hombre lobo",
+      "narration": "En sus declaraciones, Romasanta reconoció los crímenes con una frialdad desconcertante. Dio detalles, lugares y fechas.",
+      "imagePrompt": "A magistrate listening intently as the accused man speaks calmly, candlelit courtroom, scribe writing",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 7.6,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "La causa contra el hombre lobo",
+      "narration": "Pero insistía en que no era culpable. Contó que, por una maldición, se convertía en lobo. Que se desnudaba, se revolcaba en el suelo y, al levantarse, ya era una bestia.",
+      "imagePrompt": "Symbolic engraving: the silhouette of a crouching man whose shadow becomes a wolf in a moonlit forest clearing",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 14.6,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "La causa contra el hombre lobo",
+      "narration": "Y no estaba solo. Aseguró que otros dos hombres sufrían la misma maldición, y que los tres atacaban juntos en el monte.",
+      "imagePrompt": "Three wolf silhouettes standing on a rocky ridge under a huge full moon, pine forest below",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "La causa contra el hombre lobo",
+      "narration": "Lo más inquietante llegó al final. Afirmó que la maldición había durado unos años... y que ya se había cumplido. Que ahora era un hombre normal.",
+      "imagePrompt": "The accused man sitting in a stone cell, calmly looking at the viewer, half his face in deep shadow, chiaroscuro",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "La causa contra el hombre lobo",
+      "narration": "Para un tribunal de mediados del siglo diecinueve, aquello era un desafío. ¿Estaban ante un loco, ante un poseído... o ante un mentiroso?",
+      "imagePrompt": "Three judges in dark robes conferring around a table covered with papers and candles, worried faces",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "Los médicos y la reina",
+      "narration": "El juez hizo algo muy moderno para su época. Ordenó que varios médicos y cirujanos lo examinaran y estudiaran su comportamiento.",
+      "imagePrompt": "Nineteenth-century doctors in frock coats examining a seated prisoner in a bare room, one taking notes in a notebook",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.9,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "Los médicos y la reina",
+      "narration": "Su conclusión fue tajante. Escribieron que Manuel Blanco no era idiota, ni loco, ni monomaníaco, ni imbécil. [pausa] Sabía perfectamente lo que hacía.",
+      "imagePrompt": "Close view of a hand writing a medical report with a quill, a medical book and spectacles on the desk, candle",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "Los médicos y la reina",
+      "narration": "Para ellos, la historia de la maldición no era un síntoma. Era una coartada. Un relato fabricado para esquivar la condena.",
+      "imagePrompt": "Close view of a hand writing a medical report with a quill, a medical book and spectacles on the desk, candle",
+      "reuseImageOf": 37,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.9,
+      "sfx": "horse hooves and carriage wheels on cobblestones"
+    },
+    {
+      "id": 39,
+      "chapter": "Los médicos y la reina",
+      "narration": "El seis de abril de mil ochocientos cincuenta y tres llegó la sentencia: pena de muerte. Además, mil reales de indemnización por cada víctima.",
+      "imagePrompt": "A solemn judge standing and reading a sentence from a document in a candlelit courtroom, the accused standing below",
+      "reuseImageOf": null,
+      "onScreenText": "6 de abril de 1853",
+      "camera": "zoom-out",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "Los médicos y la reina",
+      "narration": "Parecía el final. Pero entonces la historia dio un giro que nadie esperaba. [pausa] Y llegó desde fuera de España.",
+      "imagePrompt": "A horse-drawn mail coach arriving at night at a coaching inn, lantern light, mail bags being unloaded",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.0,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "Los médicos y la reina",
+      "narration": "Un hipnotizador francés, conocido como mister Phillips, había seguido el caso en la prensa. Y escribió al ministro de Justicia.",
+      "imagePrompt": "A Victorian-era gentleman writing a letter at a cluttered desk with newspapers, gaslight, an elegant study",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "Los médicos y la reina",
+      "narration": "Su argumento: Romasanta no era un monstruo, sino un enfermo. Padecía una monomanía llamada licantropía y no era responsable de sus actos. Él decía poder curarlo con hipnosis.",
+      "imagePrompt": "A Victorian-era gentleman writing a letter at a cluttered desk with newspapers, gaslight, an elegant study",
+      "reuseImageOf": 41,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "Los médicos y la reina",
+      "narration": "La petición llegó hasta la reina Isabel segunda. Y en mayo de mil ochocientos cincuenta y cuatro, una real orden cambió la pena de muerte por cadena perpetua.",
+      "imagePrompt": "An illustrated young queen in a mid-nineteenth-century gown signing a document at a palace desk, ministers standing nearby, painterly not photographic",
+      "reuseImageOf": null,
+      "onScreenText": "Real Orden, 13 de mayo de 1854",
+      "camera": "zoom-out",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "Los médicos y la reina",
+      "narration": "La idea era que la ciencia pudiera estudiarlo. Pero ese estudio nunca llegó a hacerse. [pausa] Y el hombre lobo de Allariz desapareció de la vista del público.",
+      "imagePrompt": "A long prison corridor with heavy wooden doors and iron bars, a single lantern, deep darkness at the end",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "Los médicos y la reina",
+      "narration": "Pasó por varias cárceles y acabó en el presidio de Ceuta, al otro lado del estrecho. Allí, el silencio cubrió su rastro.",
+      "imagePrompt": "A fortress on a coastal hill above a stormy sea in the nineteenth century, prison walls, seabirds",
+      "reuseImageOf": null,
+      "onScreenText": "Ceuta",
+      "camera": "zoom-in",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "Mito frente a realidad",
+      "narration": "Durante más de un siglo nadie supo con certeza cómo terminó. Se dijo que había muerto pronto. Que se había fugado. Incluso que volvió a Galicia y formó una familia.",
+      "imagePrompt": "Old villagers telling stories around a stone hearth in a Galician cottage, children listening, flickering fire",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "Mito frente a realidad",
+      "narration": "La respuesta estaba en la prensa de la época. Los investigadores Félix y Cástor Castro Vicente encontraron la noticia en periódicos como La Esperanza.",
+      "imagePrompt": "Stacks of yellowed nineteenth-century newspapers in an archive under a lamp, unreadable columns of print, a magnifying glass",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "Mito frente a realidad",
+      "narration": "Manuel Blanco Romasanta murió en Ceuta el catorce de diciembre de mil ochocientos sesenta y tres, de un cáncer de estómago. [pausa] Dónde está enterrado sigue siendo un misterio.",
+      "imagePrompt": "A windswept old cemetery on a hill above the sea at dusk, weathered unmarked graves, low clouds",
+      "reuseImageOf": null,
+      "onScreenText": "14 de diciembre de 1863",
+      "camera": "zoom-out",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "Mito frente a realidad",
+      "narration": "Ahora sí, separemos el mito de la realidad. Empezando por lo que está documentado.",
+      "imagePrompt": "Old scales of justice on a desk with documents, and the faint shadow of a wolf on the wall behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 6.6,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "Mito frente a realidad",
+      "narration": "Es real que hubo un juicio en Allariz y que el expediente se conserva. Es real que confesó trece asesinatos. Pero el tribunal solo pudo probar nueve.",
+      "imagePrompt": "Archive shelves full of tied bundles of old legal files, dust in a beam of light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "Mito frente a realidad",
+      "narration": "Algunas fuentes elevan la cifra a diecisiete, o incluso a más de veinte. Son sospechas, no pruebas. Y conviene recordarlo cada vez que se cuenta esta historia.",
+      "imagePrompt": "Archive shelves full of tied bundles of old legal files, dust in a beam of light",
+      "reuseImageOf": 50,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Mito frente a realidad",
+      "narration": "Es real que alegó ser un lobo. Pero ni los médicos ni los jueces lo creyeron. La licantropía no lo salvó en el juicio. Lo salvó, después, la intervención de la reina.",
+      "imagePrompt": "A wide view of an empty candlelit courtroom, the faint shadow of a wolf on the stone wall behind the dock",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 15.1,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Mito frente a realidad",
+      "narration": "Y el famoso unto, la grasa humana que supuestamente vendía en Portugal, no está probado. Es un rumor que se mezcló con la vieja leyenda gallega del sacaúntos.",
+      "imagePrompt": "A shadowy hooded figure with a large sack standing at a crossroads at night, Galician folk legend, old stone cross",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Mito frente a realidad",
+      "narration": "Ese rumor dice mucho del miedo de la época. Pero la leyenda no debe confundirse con el expediente.",
+      "imagePrompt": "A shadowy hooded figure with a large sack standing at a crossroads at night, Galician folk legend, old stone cross",
+      "reuseImageOf": 53,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Mito frente a realidad",
+      "narration": "Su posible condición intersexual es otra pieza abierta. Algunos investigadores la defienden y otros piden prudencia. Hoy no hay pruebas suficientes para darla por cierta.",
+      "imagePrompt": "A candle beside an open old ledger and a magnifying glass on a dark wooden table, quiet and mysterious",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Mito frente a realidad",
+      "narration": "Lo que sí parece claro es esto: Romasanta conocía los miedos de su gente. Y supo usarlos. Primero, para ganarse su confianza. Después, para intentar escapar del castigo.",
+      "imagePrompt": "A man's face half in shadow and half in candlelight, thoughtful and enigmatic, engraving portrait",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "¿Monstruo o enfermo?",
+      "narration": "Hoy su historia ha inspirado novelas y películas, y su nombre aún resuena en los montes de Ourense cuando cae la noche.",
+      "imagePrompt": "The misty mountains of Ourense at dusk, the scattered lights of a small village in the valley, first stars",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.4,
+      "sfx": "distant wolf howl at night"
+    },
+    {
+      "id": 58,
+      "chapter": "¿Monstruo o enfermo?",
+      "narration": "En dos mil cuatro, el director Paco Plaza llevó el caso al cine con la película Romasanta. Más de ciento cincuenta años después, el lobo seguía dando miedo.",
+      "imagePrompt": "An old cinema at night with its marquee glowing, a long queue of people under the rain, no readable letters",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "¿Monstruo o enfermo?",
+      "narration": "Quizá la pregunta no sea si existió el hombre lobo. [pausa] Sino por qué, a veces, preferimos creer en monstruos antes que aceptar que el mal puede tener un rostro amable.",
+      "imagePrompt": "A kindly-looking traveller smiling at the open door of a village house, while his long shadow on the wall behind him is a wolf",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "¿Monstruo o enfermo?",
+      "narration": "¿Tú qué crees? ¿Era un enfermo, un monstruo o un asesino que jugó con la superstición? Te leo en los comentarios.",
+      "imagePrompt": "A full moon over a dark forest, a lone wolf silhouette howling on a rock",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.9,
+      "sfx": null
+    },
+    {
+      "id": 61,
+      "chapter": "¿Monstruo o enfermo?",
+      "narration": "Y si te gustan estas historias oscuras contadas con rigor, suscríbete. Aquí seguiremos abriendo los expedientes que la historia quiso olvidar.",
+      "imagePrompt": "A full moon over a dark forest, a lone wolf silhouette howling on a rock",
+      "reuseImageOf": 60,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.9,
+      "sfx": null
+    }
+  ]
+}

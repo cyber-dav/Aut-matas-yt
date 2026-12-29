@@ -10,10 +10,11 @@
     "minutes": 12,
     "minSeconds": 660,
     "maxSeconds": 780,
-    "wordsMin": 1650,
-    "wordsMax": 1850,
+    "wordsMin": 1400,
+    "wordsMax": 1600,
     "sceneSecondsMin": 8,
-    "sceneSecondsMax": 15
+    "sceneSecondsMax": 15,
+    "_nota": "Rango ajustado a la voz clonada de Qwen3-TTS: ~127 palabras/min medidas en la prueba"
   },
   "llm": {
     "provider": "anthropic",
