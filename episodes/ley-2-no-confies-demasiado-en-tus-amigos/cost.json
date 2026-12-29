@@ -1,0 +1,8 @@
+{
+  "currency": "USD",
+  "note": "Estimación a partir de config/channel.json → pricing",
+  "stages": {
+    "music": []
+  },
+  "totalUsd": 0
+}
