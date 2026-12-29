@@ -1,0 +1,19 @@
+{
+  "options": [
+    {
+      "text": "¿VAMPIRA O BULO?",
+      "imagePrompt": "A woman in a dark 1912 shawl standing in a narrow gaslit Barcelona alley, her huge shadow on the wall behind her shaped like a winged vampire, strong rim light, subject on the right side of the frame",
+      "align": "left"
+    },
+    {
+      "text": "NUNCA FUE JUZGADA",
+      "imagePrompt": "Engraved portrait of a tired woman in early-1900s clothes behind prison bars, piercing eyes, dramatic side light, subject on the left side of the frame",
+      "align": "right"
+    },
+    {
+      "text": "EL MONSTRUO INVENTADO",
+      "imagePrompt": "A crowd of 1912 newspaper readers whose newspapers cast the giant shadow of a monster on a city wall at night, subject on the right side of the frame",
+      "align": "left"
+    }
+  ]
+}
