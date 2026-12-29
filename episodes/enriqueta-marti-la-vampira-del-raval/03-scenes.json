@@ -1,0 +1,761 @@
+{
+  "title": "Enriqueta Martí: ¿la vampira del Raval o un bulo de prensa?",
+  "chapters": [
+    {
+      "title": "El monstruo de la calle de Poniente",
+      "firstSceneId": 1
+    },
+    {
+      "title": "La Barcelona de 1912",
+      "firstSceneId": 6
+    },
+    {
+      "title": "La niña desaparecida",
+      "firstSceneId": 20
+    },
+    {
+      "title": "El monstruo de los periódicos",
+      "firstSceneId": 28
+    },
+    {
+      "title": "Los médicos y la cárcel",
+      "firstSceneId": 38
+    },
+    {
+      "title": "Mito frente a realidad",
+      "firstSceneId": 51
+    },
+    {
+      "title": "¿Asesina o bulo?",
+      "firstSceneId": 62
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "El monstruo de la calle de Poniente",
+      "narration": "Barcelona, febrero de mil novecientos doce. En un piso oscuro del Raval, la policía encuentra a una niña de la que nadie sabía nada desde hacía más de dos semanas.",
+      "imagePrompt": "Policemen in 1912 Spanish uniforms entering a dark narrow flat in old Barcelona with a lantern, a small girl half hidden in the shadows of the room",
+      "reuseImageOf": null,
+      "onScreenText": "Barcelona, 1912",
+      "camera": "zoom-in",
+      "estSeconds": 13.3,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "El monstruo de la calle de Poniente",
+      "narration": "Se llama Teresita Guitart. Está viva. [pausa] Y la mujer que la retenía va a convertirse, en pocos días, en el monstruo más famoso de la ciudad.",
+      "imagePrompt": "A crowd of early twentieth-century Barcelona citizens gathered in a narrow street outside a tall old building, agitated, pointing up at a window",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "El monstruo de la calle de Poniente",
+      "narration": "Los periódicos hablarán de sangre, de huesos y de pócimas hechas con niños. Durante más de un siglo la llamarán la vampira del Raval.",
+      "imagePrompt": "Newspaper boys shouting on a busy 1912 Barcelona boulevard, bundles of newspapers under their arms, gaslights, dramatic shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "El monstruo de la calle de Poniente",
+      "narration": "Pero hay un problema. [pausa] Nunca se demostró que matara a nadie. Ni siquiera llegó a ser juzgada.",
+      "imagePrompt": "An empty courtroom with a single empty wooden chair for the accused, dust floating in a beam of light, early twentieth century",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 7.6,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "El monstruo de la calle de Poniente",
+      "narration": "Esta es la historia de Enriqueta Martí. Y de cómo una ciudad entera fabricó a su propio monstruo.",
+      "imagePrompt": "Antique engraved portrait of a woman in her forties in dark early-1900s clothes and a shawl, severe tired face, oval frame, Barcelona",
+      "reuseImageOf": null,
+      "onScreenText": "Enriqueta Martí Ripoll",
+      "camera": "zoom-in",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "La Barcelona de 1912",
+      "narration": "Para entender este caso hay que asomarse a la Barcelona de principios del siglo veinte. Una ciudad que crecía a toda velocidad, entre fábricas, tranvías y edificios modernistas.",
+      "imagePrompt": "Panorama of Barcelona around 1910, factory chimneys smoking, electric trams on a wide avenue, ornate modernist facades",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.4,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "La Barcelona de 1912",
+      "narration": "Pero junto a los bulevares elegantes estaba el llamado distrito quinto, lo que hoy conocemos como el Raval. Calles estrechas, hambre y miles de obreros hacinados.",
+      "imagePrompt": "A narrow alley in the old Raval of Barcelona in 1912, laundry hanging between balconies, poor workers and barefoot children, damp walls",
+      "reuseImageOf": null,
+      "onScreenText": "El Raval",
+      "camera": "zoom-in",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "La Barcelona de 1912",
+      "narration": "Apenas tres años antes, en mil novecientos nueve, la Semana Trágica había llenado la ciudad de barricadas y de iglesias en llamas. El miedo seguía en el aire.",
+      "imagePrompt": "Barricades of cobblestones in a Barcelona street at night, smoke rising from a burning church in the distance, no people visible",
+      "reuseImageOf": null,
+      "onScreenText": "Semana Trágica, 1909",
+      "camera": "zoom-out",
+      "estSeconds": 12.4,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "La Barcelona de 1912",
+      "narration": "Ardieron decenas de iglesias, conventos y escuelas religiosas. La ciudad quedó dividida, asustada y con los nervios a flor de piel.",
+      "imagePrompt": "Barricades of cobblestones in a Barcelona street at night, smoke rising from a burning church in the distance, no people visible",
+      "reuseImageOf": 8,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "La Barcelona de 1912",
+      "narration": "Y en ese clima, la prensa sensacionalista vivía de los crímenes. Cuanto más truculentos, más ejemplares se vendían.",
+      "imagePrompt": "A printing press working at night in 1912, workers stacking freshly printed newspapers under hanging lamps",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "La Barcelona de 1912",
+      "narration": "El escritor Jordi Corominas lo resume así: en mil novecientos doce, Barcelona necesitaba su propio Jack el Destripador. Y lo iba a encontrar.",
+      "imagePrompt": "A foggy gaslit street corner at night with a lone silhouette, Victorian crime atmosphere transposed to old Barcelona",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "La Barcelona de 1912",
+      "narration": "En medio de ese mundo vivía una mujer que casi nadie conocía. Se llamaba Enriqueta Martí Ripoll.",
+      "imagePrompt": "A woman walking alone in a dark Raval street carrying a basket, wrapped in a shawl, 1912",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 7.6,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "La Barcelona de 1912",
+      "narration": "Una mujer sin fortuna, sin protección y sin nadie que hablara por ella. El tipo de persona que no le importa a nadie... hasta que se convierte en noticia.",
+      "imagePrompt": "A woman walking alone in a dark Raval street carrying a basket, wrapped in a shawl, 1912",
+      "reuseImageOf": 12,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "La Barcelona de 1912",
+      "narration": "Nació en Cataluña en la segunda mitad del siglo diecinueve. Ni siquiera el año está claro: unas fuentes dicen mil ochocientos sesenta y ocho; otras, mil ochocientos setenta y uno.",
+      "imagePrompt": "A rural Catalan village in the late nineteenth century, stone houses, a little girl standing in a doorway",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 13.3,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "La Barcelona de 1912",
+      "narration": "De joven se fue a Barcelona y trabajó como criada en casas acomodadas. Como tantas mujeres pobres de su tiempo.",
+      "imagePrompt": "A young maid scrubbing the floor of a wealthy bourgeois apartment in Barcelona, high ceilings, ornate furniture",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "La Barcelona de 1912",
+      "narration": "En mil ochocientos noventa y cinco se casó con un pintor, Juan Pujaló. El matrimonio fue mal. Se separaron varias veces y acabaron viviendo cada uno por su lado.",
+      "imagePrompt": "A shabby painter's studio with canvases leaning on the walls, a man and a woman arguing in silhouette against a window",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "La Barcelona de 1912",
+      "narration": "Enriqueta sobrevivía como podía. Mendigaba, vendía remedios caseros y, según la acusación, se movía en el mundo de la prostitución.",
+      "imagePrompt": "A woman selling small jars of home remedies at a market stall in old Barcelona, wary customers",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "La Barcelona de 1912",
+      "narration": "Preparaba ungüentos y pociones, como muchas curanderas de su época. Y eso, en pocas semanas, se volvería contra ella.",
+      "imagePrompt": "Shelves crowded with jars and bottles, dried herbs, a mortar and pestle in a dim kitchen, candlelight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "La Barcelona de 1912",
+      "narration": "Era pobre, era mujer, vivía al margen y tenía fama de rara. [pausa] En la Barcelona de mil novecientos doce, eso era casi una condena.",
+      "imagePrompt": "Neighbours gossiping on a dark stairwell, glancing at a closed apartment door, early twentieth century",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "La niña desaparecida",
+      "narration": "El diez de febrero de mil novecientos doce, una niña desaparece en las calles de Barcelona. Se llama Teresita Guitart Congost.",
+      "imagePrompt": "A worried mother searching a busy Barcelona street corner in 1912, looking around anxiously among passers-by",
+      "reuseImageOf": null,
+      "onScreenText": "10 de febrero de 1912",
+      "camera": "zoom-in",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "La niña desaparecida",
+      "narration": "Su familia la busca sin descanso. La noticia corre de boca en boca y llega a la prensa. Pero pasan los días y no hay ni rastro.",
+      "imagePrompt": "Parents showing a small portrait to passers-by in a crowded street, 1912, grey winter light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "La niña desaparecida",
+      "narration": "Hasta que una vecina de la calle de Poniente, en el número veintinueve, se fija en algo extraño en el piso de enfrente.",
+      "imagePrompt": "A woman watching through her window across a narrow inner courtyard toward another window opposite, Barcelona tenement",
+      "reuseImageOf": null,
+      "onScreenText": "Calle de Poniente, 29",
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "La niña desaparecida",
+      "narration": "Ve a una niña con el pelo rapado. Una niña que no es de la casa. [pausa] Y decide avisar.",
+      "imagePrompt": "Through a window, a little girl with cropped hair looking out sadly from a shadowy room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "La niña desaparecida",
+      "narration": "El veintisiete de febrero, la policía entra en el piso. Allí está Teresita, con el pelo cortado. Y no está sola.",
+      "imagePrompt": "Policemen in 1912 uniforms opening a door into a dim flat, light falling across a worn floor",
+      "reuseImageOf": null,
+      "onScreenText": "27 de febrero de 1912",
+      "camera": "pan-right",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "La niña desaparecida",
+      "narration": "Con ella hay otra niña, Angelita. Enriqueta asegura que es su hija. [pausa] Las dos niñas están vivas.",
+      "imagePrompt": "Two little girls sitting together on a bed in a poor room, a policeman kneeling gently to talk to them",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 7.6,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "La niña desaparecida",
+      "narration": "Para la familia de Teresita fue el final de diecisiete días de angustia. Para Barcelona, en cambio, fue solo el principio.",
+      "imagePrompt": "A mother embracing her little daughter in a doorway, neighbours watching with relief, warm lamplight in a dark street",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "La niña desaparecida",
+      "narration": "Enriqueta Martí es detenida en el acto. Y ahí empieza otra historia, mucho más grande que el secuestro.",
+      "imagePrompt": "A woman led down a narrow staircase by two policemen, neighbours peering from doorways",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "El monstruo de los periódicos",
+      "narration": "Al registrar la casa, la policía encuentra ropa, frascos con sustancias y restos de huesos. Después registra otros pisos donde había vivido, como uno en la calle Picalquers.",
+      "imagePrompt": "Policemen inspecting a cluttered room with piles of old clothes, glass jars and wooden boxes, lantern light",
+      "reuseImageOf": null,
+      "onScreenText": "Calle Picalquers",
+      "camera": "zoom-in",
+      "estSeconds": 12.4,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "El monstruo de los periódicos",
+      "narration": "Para la prensa, aquello bastaba. Los titulares hablaron de un saco de huesos de niños, de sangre por todas partes y de pócimas hechas con grasa humana.",
+      "imagePrompt": "A crowd reading newspapers at a street kiosk, shocked faces, 1912 Barcelona",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "El monstruo de los periódicos",
+      "narration": "Ella admitió que hacía remedios caseros. Pero entre un ungüento de curandera y un crimen había un abismo que casi nadie quiso ver.",
+      "imagePrompt": "A crowd reading newspapers at a street kiosk, shocked faces, 1912 Barcelona",
+      "reuseImageOf": 29,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "El monstruo de los periódicos",
+      "narration": "Se dijo que fabricaba remedios con sangre infantil para curar a ricos enfermos. Que tenía una lista de clientes poderosos. Que había matado a decenas de niños.",
+      "imagePrompt": "A mysterious notebook lying open on a table beside a candle, handwriting too small to read, deep shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "El monstruo de los periódicos",
+      "narration": "Cada día, una revelación nueva. Cada día, más ejemplares vendidos. Y una ciudad entera, aterrorizada, que pedía un culpable.",
+      "imagePrompt": "An angry crowd gathered at night outside a police station with lanterns, raised fists, 1912",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "El monstruo de los periódicos",
+      "narration": "Y las cifras de supuestas víctimas no dejaban de crecer, sin que nadie las comprobara. El monstruo ya tenía vida propia.",
+      "imagePrompt": "An angry crowd gathered at night outside a police station with lanterns, raised fists, 1912",
+      "reuseImageOf": 32,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "El monstruo de los periódicos",
+      "narration": "Enriqueta, por mucho que la presionaron, nunca dio nombres de clientes. Y su silencio alimentó todavía más las sospechas.",
+      "imagePrompt": "A woman sitting alone in a bare interrogation room, a police officer standing over her, a single lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "El monstruo de los periódicos",
+      "narration": "Sobre la famosa lista, ella dio otra explicación: no eran clientes, sino familias acomodadas que, a veces, le daban limosna.",
+      "imagePrompt": "Close view of an old notebook with a column of names too small to read, a single coin beside it",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "El monstruo de los periódicos",
+      "narration": "Pero esa explicación no vendía periódicos. [pausa] Y el rumor de que protegía a gente importante solo hizo más grande la leyenda.",
+      "imagePrompt": "Close view of an old notebook with a column of names too small to read, a single coin beside it",
+      "reuseImageOf": 35,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "El monstruo de los periódicos",
+      "narration": "Mientras, la investigación seguía su curso. Y lo que fue apareciendo no encajaba con los titulares.",
+      "imagePrompt": "An early twentieth-century laboratory bench with a brass microscope, glass jars and papers, quiet light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 7.1,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "Los médicos analizaron los huesos. Y sus conclusiones fueron mucho menos espectaculares que la prensa.",
+      "imagePrompt": "Doctors in white coats around 1912 discussing at a table covered with documents, serious faces",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 6.7,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "Según las fuentes que han estudiado el caso, parte de esos restos eran de animales. Otras versiones hablan de los huesos de un adulto. No hay una única respuesta.",
+      "imagePrompt": "Doctors in white coats around 1912 discussing at a table covered with documents, serious faces",
+      "reuseImageOf": 38,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "Cuando un médico anunció que algunos huesos no eran de niños, los periodistas que esperaban la noticia casi se le echan encima.",
+      "imagePrompt": "Journalists with notebooks and hats crowding aggressively around a doctor on the steps of an official building, 1912",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "Esos resultados apenas ocuparon espacio. [pausa] Nadie aclaró en grandes titulares que Enriqueta Martí no había asesinado a ningún niño.",
+      "imagePrompt": "A small paragraph of print hidden at the bottom of a newspaper page under a huge illustrated headline, no readable letters",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "También se investigó a Angelita. Enriqueta decía que era hija suya. Pero su marido, Juan Pujaló, juró que no la había visto nunca.",
+      "imagePrompt": "A man in a worn suit testifying before an official seated at a desk, early twentieth-century office",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "Al final se supo que Angelita era su sobrina, hija de la hermana de Pujaló. Enriqueta se la había llevado cuando era un bebé.",
+      "imagePrompt": "A woman holding a baby wrapped in a shawl in a dim doorway, melancholic, early 1900s",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "Incluso su maternidad es un misterio. Según una fuente, los médicos certificaron que nunca había dado a luz. La historiadora Elsa Plaza encontró el rastro de un hijo que murió siendo un bebé.",
+      "imagePrompt": "An old parish register and a small faded baby bonnet on a wooden table, candle, quiet sadness",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 14.7,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "Así que, de todo lo que se contó, hay algo que sí parece sólido: el secuestro de Teresita. Lo demás empezaba a desmoronarse.",
+      "imagePrompt": "Old scales of justice on a desk with scattered papers, candlelight, one side heavier",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "Enriqueta pasó más de un año en prisión preventiva, en la cárcel de mujeres de la Reina Amalia, esperando un juicio que nunca llegó.",
+      "imagePrompt": "A grim women's prison courtyard in old Barcelona, high walls, women in long dark dresses walking in a circle",
+      "reuseImageOf": null,
+      "onScreenText": "Cárcel de la Reina Amalia",
+      "camera": "pan-left",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "El doce de mayo de mil novecientos trece murió en la cárcel. Las fuentes más sólidas hablan de un cáncer de útero.",
+      "imagePrompt": "An empty prison cell with a narrow iron bed and a small barred window, pale dawn light",
+      "reuseImageOf": null,
+      "onScreenText": "12 de mayo de 1913",
+      "camera": "zoom-in",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "Pronto corrió otra versión: que la habían linchado sus compañeras de prisión. Es una de esas historias que nadie ha podido demostrar.",
+      "imagePrompt": "Shadowy silhouettes of women gathered at the end of a prison corridor, ominous, lamplight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "Con su muerte se cerró el caso. Sin juicio, sin sentencia y sin pruebas de un solo asesinato.",
+      "imagePrompt": "A thick legal file being closed and tied with string on an old desk, dust in the air",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "Los médicos y la cárcel",
+      "narration": "Y precisamente por eso, la leyenda tuvo vía libre. [pausa] Sin un juicio que la desmintiera, pudo crecer durante más de un siglo.",
+      "imagePrompt": "Old newspapers blowing along an empty street at night under a gas lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "Mito frente a realidad",
+      "narration": "Ahora sí, separemos lo que sabemos de lo que se inventó. Porque en este caso, la distancia entre ambas cosas es enorme.",
+      "imagePrompt": "A half-burnt newspaper next to a tidy legal file on a dark table, contrast of light and shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Mito frente a realidad",
+      "narration": "Es real que Teresita Guitart desapareció y que apareció en casa de Enriqueta. Es real que la detuvieron y que murió en prisión sin ser juzgada.",
+      "imagePrompt": "An old police record card illustration with a woman's portrait and blank lines, archive drawer",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Mito frente a realidad",
+      "narration": "Lo que nunca se probó es que matara a ningún niño. Ni las decenas de víctimas, ni las pócimas de sangre, ni la red de clientes ricos.",
+      "imagePrompt": "A dark empty room with a small wooden toy horse alone in a beam of light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Mito frente a realidad",
+      "narration": "Todavía hay versiones que dicen que no fue juzgada gracias a sus contactos con la alta sociedad. Corominas y Plaza lo explican de una forma más sencilla: murió antes.",
+      "imagePrompt": "A dark empty room with a small wooden toy horse alone in a beam of light",
+      "reuseImageOf": 53,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Mito frente a realidad",
+      "narration": "Y hay un detalle revelador: el apodo de vampira del Raval no aparece en la prensa de la época. Se lo pusieron mucho después.",
+      "imagePrompt": "A stack of cheap old horror pamphlets with lurid illustrated covers, no readable letters, lamplight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Mito frente a realidad",
+      "narration": "En dos mil catorce, dos investigadores publicaron, por separado, sendos libros que desmontaban el mito. Jordi Corominas, con Barcelona mil novecientos doce: el caso Enriqueta Martí.",
+      "imagePrompt": "A researcher reading old bound newspapers in a quiet library archive under a green lamp",
+      "reuseImageOf": null,
+      "onScreenText": "2014",
+      "camera": "zoom-in",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "Mito frente a realidad",
+      "narration": "Y la historiadora Elsa Plaza, con Desmontando el caso de la Vampira del Raval. Ambos volvieron a la prensa y a los documentos de la época.",
+      "imagePrompt": "A researcher reading old bound newspapers in a quiet library archive under a green lamp",
+      "reuseImageOf": 56,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "Mito frente a realidad",
+      "narration": "Su conclusión es incómoda. Enriqueta Martí fue una mujer pobre y marginada, responsable de un secuestro. Pero no la asesina en serie que inventaron los periódicos.",
+      "imagePrompt": "Engraved portrait of a tired poor woman in 1912 clothes with a sad, worn expression, plain background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "Mito frente a realidad",
+      "narration": "Incluso la sangre del piso tiene, según Corominas, una explicación mucho más triste: la enfermedad que acabaría con su vida.",
+      "imagePrompt": "A frail woman lying on a narrow bed in a dim poor room, a basin and cloth on a stool",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "Mito frente a realidad",
+      "narration": "En esta historia hubo un delito real y grave: apartar a una niña de su familia durante más de dos semanas. Eso no se discute.",
+      "imagePrompt": "A child's small coat hanging alone on a hook by a closed door, dim light, melancholic",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 61,
+      "chapter": "Mito frente a realidad",
+      "narration": "Una mujer sola y enferma se convirtió en el chivo expiatorio perfecto para el miedo de toda una ciudad.",
+      "imagePrompt": "A lone woman's silhouette in a dark street while the enormous shadow of a crowd looms on the wall behind her",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 62,
+      "chapter": "¿Asesina o bulo?",
+      "narration": "Más de un siglo después, su historia sigue contándose en novelas, series y rutas nocturnas por el Raval. Casi siempre, en la versión del monstruo.",
+      "imagePrompt": "A small group following a guide with a lantern through a narrow old Barcelona street at night",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 63,
+      "chapter": "¿Asesina o bulo?",
+      "narration": "La calle de Poniente ya no existe con ese nombre. Hoy es la calle de Joaquín Costa, en pleno Raval. Un nombre nuevo para una calle que nunca ha podido librarse de su leyenda.",
+      "imagePrompt": "A narrow street of old Barcelona today at dusk, tall facades with balconies, a single old doorway in focus",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 15.1,
+      "sfx": null
+    },
+    {
+      "id": 64,
+      "chapter": "¿Asesina o bulo?",
+      "narration": "Quizá la pregunta no sea solo qué hizo Enriqueta Martí. [pausa] Sino por qué necesitábamos tanto que fuera una vampira.",
+      "imagePrompt": "The shadow of a woman on an old wall stretching into a menacing winged shape, symbolic, chiaroscuro",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 65,
+      "chapter": "¿Asesina o bulo?",
+      "narration": "¿Tú qué crees? ¿Asesina, secuestradora o víctima de un bulo de prensa? Te leo en los comentarios.",
+      "imagePrompt": "Newspapers fluttering under a gas street lamp at night in an empty Barcelona square",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 7.6,
+      "sfx": null
+    },
+    {
+      "id": 66,
+      "chapter": "¿Asesina o bulo?",
+      "narration": "Y si te gustan estas historias contadas con rigor, suscríbete a Folio enterrado. Seguiremos desenterrando los expedientes que la historia quiso olvidar.",
+      "imagePrompt": "Newspapers fluttering under a gas street lamp at night in an empty Barcelona square",
+      "reuseImageOf": 65,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.8,
+      "sfx": null
+    }
+  ]
+}

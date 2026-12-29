@@ -95,7 +95,7 @@ export const qaStage: Stage = {
     }
 
     // Palabras del guion no verificadas en la investigación (nombres propios y cifras).
-    const unverified = unverifiedTerms(readFileSync(paths.script, "utf8"), existsSync(paths.research) ? readFileSync(paths.research, "utf8") : "");
+    const unverified = unverifiedTerms(readFileSync(paths.script, "utf8"), (existsSync(paths.research) ? readFileSync(paths.research, "utf8") : "") + "\n" + cfg.channel.name);
     checks.push({
       name: "Términos del guion no encontrados en 01-research.md",
       ok: unverified.length === 0,
