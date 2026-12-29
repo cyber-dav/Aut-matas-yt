@@ -7,6 +7,11 @@
     "topic": "psicología, mentalidad, leyes del poder y persuasión"
   },
   "theme": {
+    "background": "#10131C",
+    "paper": "#F4F4EF",
+    "muted": "#B9C6DE",
+    "accent": "#1F4FA8",
+    "highlight": "#F2C230",
     "outroText": "Sigue poniendo a prueba las leyes del poder"
   },
   "voice": {
@@ -14,5 +19,14 @@
       "refAudio": "assets/voice/mental-growth.wav",
       "voiceDescription": "Male narrator, around 40 years old, from Spain (Castilian accent). Warm, deep and confident voice, close to the microphone, intelligent and slightly intriguing. Steady conversational pace, crisp pronunciation, natural intonation, very clear and easy to understand."
     }
+  },
+  "images": {
+    "local": {
+      "styleShort": "modern graphic novel panel, bold black ink outlines, flat cel colours, hard shadows, cobalt blue, white and one vivid yellow accent, clean background"
+    },
+    "styleBible": "novela gráfica moderna, contornos de tinta negra, colores planos, sombras duras, azul cobalto, blanco roto y un acento amarillo, fondo limpio, sin texto",
+    "styleBibleEn": "modern graphic novel panel, bold black ink outlines, flat cel colours without gradients, strong hard shadows, limited palette of cobalt blue, off-white and black with one vivid yellow accent, expressive simplified faces, clean background, no paper texture, no speech bubbles, no text",
+    "negative": "no gore, no blood, no corpses, no nudity, no photorealism, no text",
+    "thumbnailBoost": "high contrast, bold silhouette, dramatic composition, single clear focal subject"
   }
 }
