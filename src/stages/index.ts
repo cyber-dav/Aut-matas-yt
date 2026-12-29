@@ -4,6 +4,7 @@ import { qaStage } from "./qa.js";
 import { researchStage, scenesStage, scriptStage } from "./s1-3-writing.js";
 import { voiceStage } from "./s4-voice.js";
 import { imagesStage } from "./s5-images.js";
+import { clipsStage } from "./s5b-clips.js";
 import { mixStage, musicStage } from "./s6-audio.js";
 import { renderStage } from "./s6-render.js";
 import { metadataStage, shortsStage, thumbnailsStage } from "./s7-9-publish.js";
@@ -16,6 +17,7 @@ export const WRITING: Stage[] = [researchStage, scriptStage, scenesStage];
 export const PRODUCTION: Stage[] = [
   voiceStage,
   imagesStage,
+  clipsStage,
   musicStage,
   mixStage,
   renderStage,

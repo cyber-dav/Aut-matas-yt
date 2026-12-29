@@ -24,7 +24,8 @@
       "onScreenText": "Allariz (Ourense), 1852",
       "camera": "zoom-in",
       "estSeconds": 9,
-      "sfx": null
+      "sfx": null,
+      "videoPrompt": "Candle flames flicker, slow push-in"
     },
     {
       "id": 2,
@@ -35,7 +36,8 @@
       "onScreenText": null,
       "camera": "pan-left",
       "estSeconds": 9,
-      "sfx": null
+      "sfx": null,
+      "videoPrompt": "Candle flames flicker, slow push-in"
     },
     {
       "id": 3,

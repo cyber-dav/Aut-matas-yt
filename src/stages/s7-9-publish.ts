@@ -13,6 +13,7 @@ import type { ShortProps, TimelineScene } from "../../remotion/types.js";
 import { loopMusic } from "./s6-audio.js";
 import { imageForScene } from "./s5-images.js";
 import { channelSystem } from "./prompts.js";
+import { clipForScene } from "./s5b-clips.js";
 import type { Stage, StageCtx } from "./types.js";
 
 const mock = () => process.env.PIPELINE_MOCK === "1";
@@ -245,7 +246,11 @@ export const shortsStage: Stage = {
         const img = imageForScene(paths, s);
         const rel = `images/${basename(img)}`;
         files[rel] = img;
-        scenes.push({ id: s.id, image: rel, camera: s.camera, start: t.start - startT, end: i === b ? total : t.end - startT });
+        const end = i === b ? total : t.end - startT;
+        // 0,6 s: fundidos de entrada y salida del Short.
+        const clip = await clipForScene(paths, s, end - (t.start - startT) + 0.6);
+        if (clip) files[`clips/${basename(clip.file)}`] = clip.file;
+        scenes.push({ id: s.id, image: rel, ...(clip ? { video: `clips/${basename(clip.file)}`, videoRate: clip.rate } : {}), camera: s.camera, start: t.start - startT, end });
       }
       const words = ts.scenes.filter((s) => s.id >= ids[a] && s.id <= ids[b]).flatMap((s) => s.words);
       const cues = buildCues(words, -startT, 22, 2).filter((c) => c.start < voiceSecs + 0.5);

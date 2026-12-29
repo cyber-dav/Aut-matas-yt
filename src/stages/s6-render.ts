@@ -6,23 +6,26 @@ import { ScenesFile, type TimestampsFile } from "../core/types.js";
 import { fmtTime, log, readJson, writeJson, writeText } from "../core/util.js";
 import type { EpisodeProps, TimelineScene } from "../../remotion/types.js";
 import { imageForScene } from "./s5-images.js";
+import { clipForScene } from "./s5b-clips.js";
 import type { Stage, StageCtx } from "./types.js";
 
 /** Construye la línea de tiempo (escenas con tiempos reales + subtítulos) del vídeo largo. */
-export function buildTimeline(ctx: StageCtx): { props: EpisodeProps; files: Record<string, string> } {
+export async function buildTimeline(ctx: StageCtx): Promise<{ props: EpisodeProps; files: Record<string, string> }> {
   const { paths, cfg } = ctx;
   const file = ScenesFile.parse(readJson(paths.scenes));
   const ts = readJson<TimestampsFile>(paths.timestamps);
   const intro = cfg.video.introSeconds;
   const files: Record<string, string> = { "mix.wav": paths.mix };
-  const scenes: TimelineScene[] = file.scenes.map((s) => {
+  const scenes: TimelineScene[] = await Promise.all(file.scenes.map(async (s) => {
     const t = ts.scenes.find((x) => x.id === s.id);
     if (!t) throw new Error(`Escena ${s.id} sin timestamps; rehaz la fase voice`);
     const img = imageForScene(paths, s);
     const rel = `images/${basename(img)}`;
     files[rel] = img;
-    return { id: s.id, image: rel, camera: s.camera, start: intro + t.start, end: intro + t.end, onScreenText: s.onScreenText ?? null };
-  });
+    const clip = await clipForScene(paths, s, t.end - t.start + cfg.video.crossfadeSeconds);
+    if (clip) files[`clips/${basename(clip.file)}`] = clip.file;
+    return { id: s.id, image: rel, ...(clip ? { video: `clips/${basename(clip.file)}`, videoRate: clip.rate } : {}), camera: s.camera, start: intro + t.start, end: intro + t.end, onScreenText: s.onScreenText ?? null };
+  }));
   const words = ts.scenes.flatMap((s) => s.words);
   const cues = buildCues(words, intro, cfg.video.subtitleMaxCharsPerLine);
   const totalSeconds = intro + ts.totalSeconds + cfg.video.outroSeconds;
@@ -52,7 +55,7 @@ export const renderStage: Stage = {
   outputs: (c) => [c.paths.video],
   async run(ctx) {
     const { paths } = ctx;
-    const { props, files } = buildTimeline(ctx);
+    const { props, files } = await buildTimeline(ctx);
     writeJson(paths.timeline, props);
     writeText(paths.subtitlesSrt, toSrt(props.cues));
     log.info(`Vídeo de ${fmtTime(props.totalSeconds)} con ${props.scenes.length} escenas y ${props.cues.length} subtítulos`);

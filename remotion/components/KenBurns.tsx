@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, staticFile, useCurrentFrame } from "remotion";
 import type { Camera } from "../types";
 
 /**
@@ -8,6 +8,9 @@ import type { Camera } from "../types";
  */
 export const KenBurns: React.FC<{
   src: string;
+  /** Clip que sustituye a la imagen; ya trae su propio movimiento de cámara. */
+  video?: string;
+  videoRate?: number;
   camera: Camera;
   durationInFrames: number;
   fade: number;
@@ -15,7 +18,7 @@ export const KenBurns: React.FC<{
   fadeOut?: boolean;
   /** Para vertical: la imagen 16:9 se recorta en el centro y se mueve más en horizontal. */
   vertical?: boolean;
-}> = ({ src, camera, durationInFrames, fade, fadeIn = true, fadeOut = true, vertical = false }) => {
+}> = ({ src, video, videoRate = 1, camera, durationInFrames, fade, fadeIn = true, fadeOut = true, vertical = false }) => {
   const frame = useCurrentFrame();
   const t = interpolate(frame, [0, durationInFrames], [0, 1], {
     extrapolateLeft: "clamp",
@@ -38,6 +41,14 @@ export const KenBurns: React.FC<{
 
   return (
     <AbsoluteFill style={{ opacity, overflow: "hidden", backgroundColor: "#0b0806" }}>
+      {video ? (
+        <OffthreadVideo
+          src={staticFile(video)}
+          playbackRate={videoRate}
+          muted
+          style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover" }}
+        />
+      ) : (
       <Img
         src={staticFile(src)}
         style={{
@@ -49,6 +60,7 @@ export const KenBurns: React.FC<{
           translate: `${x}% 0%`,
         }}
       />
+      )}
       {/* Viñeta para unificar el estilo y mejorar la legibilidad de subtítulos */}
       <AbsoluteFill
         style={{

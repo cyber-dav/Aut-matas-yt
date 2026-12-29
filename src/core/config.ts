@@ -61,6 +61,15 @@ const ChannelConfig = z.object({
     negative: z.string(),
     thumbnailBoost: z.string(),
   }),
+  clips: z.object({
+    provider: z.enum(["fal", "mock"]),
+    model: z.string(),
+    resolution: z.enum(["480P", "768P", "1080P"]),
+    usdPerSecond: z.number().positive(),
+    maxUsdPerEpisode: z.number().positive(),
+    concurrency: z.number().int().positive(),
+    motionStyle: z.string(),
+  }),
   music: z.object({
     provider: z.enum(["synth", "elevenlabs", "library"]),
     modelId: z.string(),
@@ -115,6 +124,7 @@ export function loadConfig(): ChannelConfig {
   if (process.env.PIPELINE_MOCK === "1") {
     if (cfg.voice.provider === "elevenlabs") cfg.voice.provider = "mock"; // las voces locales (gratis) se mantienen
     if (cfg.images.provider === "fal") cfg.images.provider = "mock";
+    cfg.clips.provider = "mock"; // los clips siempre son de pago
     if (cfg.music.provider === "elevenlabs") cfg.music.provider = "library";
   }
   cached = cfg;

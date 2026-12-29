@@ -16,6 +16,8 @@ export const Scene = z.object({
   chapter: z.string(),
   narration: z.string(),
   imagePrompt: z.string(),
+  /** Movimiento de la escena (en inglés). Si se indica, la escena lleva un clip de vídeo generado a partir de su imagen. */
+  videoPrompt: z.string().nullable().optional(),
   /** Si se indica, reutiliza la imagen de esa escena (ahorro de coste) en vez de generar una nueva. */
   reuseImageOf: z.number().int().positive().nullable().optional(),
   onScreenText: z.string().nullable().optional(),

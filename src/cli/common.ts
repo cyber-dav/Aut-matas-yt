@@ -3,6 +3,9 @@ import { existsSync } from "node:fs";
 import { loadConfig } from "../core/config.js";
 import { CostTracker } from "../core/cost.js";
 import { episodePaths } from "../core/paths.js";
+import { ScenesFile } from "../core/types.js";
+import { readJson } from "../core/util.js";
+import { clipScenes } from "../stages/s5b-clips.js";
 import { join } from "node:path";
 import type { StageCtx } from "../stages/types.js";
 
@@ -28,6 +31,7 @@ export function keysFor(stageNames: string[], slug?: string): string[] {
     if (!mock && plan && !(slug && existsSync(join(episodePaths(slug).dir, plan)))) keys.add("ANTHROPIC_API_KEY");
     if (s === "voice" && cfg.voice.provider === "elevenlabs") keys.add("ELEVENLABS_API_KEY");
     if (s === "music" && cfg.music.provider === "elevenlabs") keys.add("ELEVENLABS_API_KEY");
+    if (s === "clips" && cfg.clips.provider === "fal" && slug && existsSync(episodePaths(slug).scenes) && clipScenes(ScenesFile.parse(readJson(episodePaths(slug).scenes))).length) keys.add("FAL_KEY");
     if ((s === "images" || s === "thumbnails") && cfg.images.provider === "fal") keys.add("FAL_KEY");
   }
   // Con proxy de credenciales (entornos en la nube) la clave puede inyectarse fuera del proceso.

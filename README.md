@@ -43,7 +43,7 @@ npm run stage -- <slug> images --scene 14 --cascade   # … y re-renderiza lo qu
 npm run stage -- <slug> voice --scene 7 --cascade
 ```
 
-Fases: `research`, `script`, `scenes` · `voice`, `images`, `music`, `mix`, `render`, `thumbnails`, `metadata`, `shorts`, `qa`.
+Fases: `research`, `script`, `scenes` · `voice`, `images`, `clips`, `music`, `mix`, `render`, `thumbnails`, `metadata`, `shorts`, `qa`.
 
 Cada fase es **idempotente**: si su salida existe, se salta (usa `--force` para rehacerla). Si algo falla, vuelve a lanzar el mismo comando y seguirá desde ahí. En imágenes y voz solo se regeneran las escenas que faltan.
 
@@ -58,6 +58,7 @@ episodes/<slug>/
   03-scenes.json       escenas: narración, prompt de imagen, cámara, rótulo, capítulo
   04-audio/            voz por escena, narration.wav, timestamps.json, music.mp3, mix.wav
   05-images/           ilustraciones 2048×1152
+  05-clips/            clips de vídeo de las escenas con videoPrompt
   06-render/           video.mp4 (H.264 + AAC, 1080p30), subtitles.srt, timeline.json
   07-thumbnail/        thumb-1..3.jpg (1280×720)
   08-metadata.md       5 títulos, descripción con capítulos reales y fuentes, etiquetas, hashtags
@@ -80,6 +81,7 @@ Se versionan en git los textos (brief, investigación, guion, escenas, metadatos
 
   Con cualquiera de los dos: Las `[pausa]` se convierten en silencios reales (`voice.pauseSeconds`) y se envían `previous_text`/`next_text` para que la entonación sea continua. A partir de los timestamps por carácter se calculan las palabras, los subtítulos y la duración real de cada escena. Al terminar avisa si el vídeo no cae entre 11:00 y 13:00 y propone cuántas palabras recortar o añadir.
 - **Imágenes**: interfaz `ImageProvider` (`src/providers/image/`). fal.ai es el proveedor por defecto; para cambiarlo, añade una clase y cámbialo en `config/channel.json`. La biblia de estilo y las prohibiciones se añaden a todos los prompts. Hay concurrencia limitada y reintentos.
+- **Clips de vídeo** (opcional, `src/providers/video/`): las escenas con `videoPrompt` en `03-scenes.json` se animan con fal.ai a partir de su ilustración (`clips` en `config/channel.json`: modelo, resolución, precio por segundo). Es la fase más cara: calcula el coste antes de empezar y se detiene sin gastar si supera `clips.maxUsdPerEpisode`. No se rehace en cascada; para repetir uno: `npm run stage -- <slug> clips --scene 14`. Las escenas sin `videoPrompt` siguen usando la ilustración con movimiento de cámara.
 - **Música**: ElevenLabs Music (instrumental, 5 min) en bucle con fundido cruzado. Si falla, usa una pista de `assets/music/`.
 - **Mezcla** (ffmpeg): la voz se normaliza en dos pasadas. La música baja **20 dB respecto a la voz** mientras se narra, con una envolvente calculada a partir de los tiempos reales, y suena más en la intro y la outro. El resultado final queda a **−14 LUFS**, con pico real ≤ −1,5 dBTP.
 - **Montaje** (Remotion, `remotion/`): Ken Burns según `camera`, fundidos de 0,5 s, subtítulos quemados de 2 líneas como máximo, rótulos de fecha/lugar, intro de 3 s y outro de 10 s con huecos para las tarjetas finales. Para previsualizar: `npm run studio`.

@@ -6,6 +6,7 @@ import { ScenesFile, type TimestampsFile } from "../core/types.js";
 import { fmtTime, log, readJson, writeText } from "../core/util.js";
 import { narrationOnly } from "./s1-3-writing.js";
 import { imageForScene } from "./s5-images.js";
+import { clipScenes } from "./s5b-clips.js";
 import type { Stage } from "./types.js";
 
 interface Check {
@@ -58,6 +59,12 @@ export const qaStage: Stage = {
     const noAudio = file.scenes.filter((s) => !existsSync(paths.audioScene(s.id))).map((s) => s.id);
     checks.push({ name: "Escenas sin imagen", ok: noImg.length === 0, detail: noImg.length ? noImg.join(", ") : "ninguna" });
     checks.push({ name: "Escenas sin audio", ok: noAudio.length === 0, detail: noAudio.length ? noAudio.join(", ") : "ninguna" });
+
+    const clips = clipScenes(file);
+    if (clips.length) {
+      const noClip = clips.filter((s) => !existsSync(paths.clip(s.id))).map((s) => s.id);
+      checks.push({ name: "Escenas sin clip", ok: noClip.length === 0, detail: noClip.length ? noClip.join(", ") : `ninguna (${clips.length} clips)` });
+    }
 
     // Desfase voz/subtítulos: la última palabra de cada escena debe acabar con su audio.
     if (ts) {

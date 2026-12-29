@@ -17,7 +17,7 @@ export const Short: React.FC<ShortProps> = (p) => {
         const dur = Math.max(1, Math.round(s.end * fps) - from + fade);
         return (
           <Sequence key={s.id} from={from} durationInFrames={dur}>
-            <KenBurns src={s.image} camera={s.camera === "zoom-in" || s.camera === "zoom-out" ? (i % 2 ? "pan-left" : "pan-right") : s.camera} durationInFrames={dur} fade={fade} fadeIn={i > 0} vertical />
+            <KenBurns src={s.image} video={s.video} videoRate={s.videoRate} camera={s.camera === "zoom-in" || s.camera === "zoom-out" ? (i % 2 ? "pan-left" : "pan-right") : s.camera} durationInFrames={dur} fade={fade} fadeIn={i > 0} vertical />
           </Sequence>
         );
       })}

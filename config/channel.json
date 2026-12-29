@@ -66,6 +66,16 @@
     "negative": "no gore, no blood, no corpses, no nudity, no photorealism, no modern objects, no text",
     "thumbnailBoost": "higher contrast, bold silhouette, strong rim light, dramatic composition, single clear focal subject, readable at small size"
   },
+  "clips": {
+    "_nota": "Solo se usa en escenas con videoPrompt. Precio de H3 Max Turbo a 768p según fal.ai (0,08 a 1080p); revísalo antes de producir",
+    "provider": "fal",
+    "model": "minimax/h3-max-turbo/image-to-video",
+    "resolution": "768P",
+    "usdPerSecond": 0.04,
+    "maxUsdPerEpisode": 40,
+    "concurrency": 3,
+    "motionStyle": "Keep the exact art style, characters and lighting of the first frame. Slow, natural cinematic motion, one continuous shot. No text, no captions, nobody speaks."
+  },
   "music": {
     "provider": "synth",
     "modelId": "music_v2_5",
