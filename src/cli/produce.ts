@@ -25,7 +25,7 @@ main(async () => {
     if (i < 0) throw new Error(`Fase desconocida: ${opts.from}`);
     stages = stages.slice(i);
   }
-  requireKeys(keysFor(stages.map((s) => s.name)));
+  requireKeys(keysFor(stages.map((s) => s.name), slug));
   const ctx = makeCtx(slug, { force: opts.force });
   for (const stage of stages) await runStage(stage, ctx);
   console.log(`\n✓ Episodio producido. Revisa episodes/${slug}/QA.md, 06-render/video.mp4, 07-thumbnail/, 08-metadata.md y 09-shorts/.`);

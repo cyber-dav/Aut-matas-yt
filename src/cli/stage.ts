@@ -34,7 +34,7 @@ main(async () => {
   const opts = program.opts<{ scene?: number; cascade?: boolean; force: boolean }>();
   const stage = findStage(name);
   const chain = [stage, ...(opts.cascade ? DEPENDENTS[name].map(findStage) : [])];
-  requireKeys(keysFor(chain.map((s) => s.name)));
+  requireKeys(keysFor(chain.map((s) => s.name), slug));
   const ctx = makeCtx(slug, { force: opts.force, scene: opts.scene });
   await runStage(stage, ctx);
   for (const s of chain.slice(1)) await runStage(s, { ...ctx, scene: undefined, force: true });

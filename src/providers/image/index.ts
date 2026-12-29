@@ -3,6 +3,7 @@ import { fal } from "@fal-ai/client";
 import type { ChannelConfig } from "../../core/config.js";
 import { ffmpeg } from "../../core/ffmpeg.js";
 import { retry } from "../../core/util.js";
+import { PyWorker } from "../../core/pyworker.js";
 
 /** Interfaz común: cualquier proveedor de imágenes (fal, Replicate, OpenAI…) implementa esto. */
 export interface ImageRequest {
@@ -70,6 +71,29 @@ class MockImageProvider implements ImageProvider {
   }
 }
 
+/**
+ * Imágenes en local con SDXL + SDXL-Lightning (licencia OpenRAIL++-M, uso comercial permitido).
+ * Sin GPU tarda ~1 min por imagen. Sin negativo (Lightning usa guidance 0): el estilo va en positivo.
+ */
+class LocalSdxlProvider implements ImageProvider {
+  readonly name = "local-sdxl";
+  private worker: PyWorker<{ ok: boolean; error?: string; seconds: number }>;
+  constructor(private cfg: ChannelConfig) {
+    const l = cfg.images.local;
+    this.worker = new PyWorker({
+      label: "SDXL local",
+      python: (process.env.IMAGES_PYTHON || l.python).replace(/^~/, process.env.HOME ?? ""),
+      script: "sdxl_worker.py",
+      env: { SDXL_STEPS: String(l.steps) },
+      installHint: "Instala con «npm run setup:images:local».",
+    });
+  }
+  async generate(req: ImageRequest, outPath: string) {
+    await this.worker.request({ prompt: req.prompt, width: req.width, height: req.height, seed: req.seed ?? 0, out: outPath });
+    return { usd: 0 };
+  }
+}
+
 function hash(s: string): number {
   let h = 0;
   for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0;
@@ -82,11 +106,18 @@ export function getImageProvider(cfg: ChannelConfig): ImageProvider {
       return new MockImageProvider();
     case "fal":
       return new FalImageProvider(cfg);
+    case "local":
+      return new LocalSdxlProvider(cfg);
   }
 }
 
 /** Prompt final = escena + biblia de estilo + prohibiciones. */
 export function buildImagePrompt(cfg: ChannelConfig, scenePrompt: string, extra = ""): string {
+  if (cfg.images.provider === "local") {
+    // CLIP lee ~77 tokens: escena primero, estilo corto después, y nada de frases negativas
+    // («no blood» en positivo puede provocar justo lo contrario).
+    return [scenePrompt.trim().replace(/\.$/, ""), extra, cfg.images.local.styleShort].filter(Boolean).join(". ");
+  }
   return [scenePrompt.trim().replace(/\.$/, ""), extra, cfg.images.styleBibleEn, cfg.images.negative]
     .filter(Boolean)
     .join(". ");

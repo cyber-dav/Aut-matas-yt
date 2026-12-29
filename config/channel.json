@@ -51,7 +51,12 @@
     "sceneGapSeconds": 0.35
   },
   "images": {
-    "provider": "fal",
+    "provider": "local",
+    "local": {
+      "python": "~/.venvs/qwen3tts/bin/python",
+      "steps": 4,
+      "styleShort": "antique engraving style, hand-painted illustration, aged paper texture, dark sepia and black palette with a deep crimson accent, chiaroscuro lighting, eerie atmosphere, nineteenth-century Spain"
+    },
     "model": "fal-ai/flux-2",
     "width": 2048,
     "height": 1152,
@@ -62,7 +67,7 @@
     "thumbnailBoost": "higher contrast, bold silhouette, strong rim light, dramatic composition, single clear focal subject, readable at small size"
   },
   "music": {
-    "provider": "elevenlabs",
+    "provider": "synth",
     "modelId": "music_v2_5",
     "basePrompt": "dark ambient documental, drones graves, piano lejano, tensión contenida, sin voces, sin percusión marcada",
     "trackSeconds": 300,

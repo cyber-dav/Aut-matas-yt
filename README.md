@@ -85,6 +85,14 @@ Se versionan en git los textos (brief, investigación, guion, escenas, metadatos
 - **Montaje** (Remotion, `remotion/`): Ken Burns según `camera`, fundidos de 0,5 s, subtítulos quemados de 2 líneas como máximo, rótulos de fecha/lugar, intro de 3 s y outro de 10 s con huecos para las tarjetas finales. Para previsualizar: `npm run studio`.
 - **QA**: duración, formato, nivel de audio, escenas sin imagen o audio, desfase voz/subtítulos, nombres y cifras del guion que no aparecen en la investigación, miniaturas, Shorts y coste total. Si algo falla, `produce` termina con error.
 
+## Producir sin claves de API (todo en local)
+
+Con `voice.provider: "qwen3"`, `images.provider: "local"` y `music.provider: "synth"` el vídeo se produce sin ninguna clave:
+
+- **Imágenes**: SDXL 1.0 + SDXL-Lightning de 4 pasos (licencia CreativeML OpenRAIL++-M, permite uso comercial). Se instala con `npm run setup:images:local` (~10 GB). Sin GPU tarda alrededor de 1 minuto por imagen.
+- **Música**: `scripts/ambient_music.py` compone por síntesis una pista *dark ambient* original (drones de cuerda en re menor, piano lejano, viento y reverb), con una semilla distinta por episodio. No usa modelos ni muestras de terceros. No se usa MusicGen porque su licencia no permite uso comercial.
+- **Textos sin la API de Claude**: si en la carpeta del episodio existen `07-thumbnail-plan.json`, `08-metadata-plan.json` o `09-shorts-plan.json`, se usan en lugar de pedírselos a Claude. Las fases 1–3 (`01-research.md`, `02-script.md`, `03-scenes.json`) también pueden escribirse a mano; el piloto se hizo así.
+
 ## Configuración (`config/channel.json`)
 
 Nombre del canal, voz (`voiceId`, modelo, estabilidad, velocidad), biblia de estilo visual, prompt base de la música, duración objetivo, rango de palabras, tipografías y colores (en `remotion/components/Text.tsx`) y precios para la estimación de costes.

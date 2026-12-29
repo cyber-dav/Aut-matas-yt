@@ -50,7 +50,8 @@ const ChannelConfig = z.object({
     sceneGapSeconds: z.number(),
   }),
   images: z.object({
-    provider: z.enum(["fal", "mock"]),
+    provider: z.enum(["local", "fal", "mock"]),
+    local: z.object({ python: z.string(), steps: z.number(), styleShort: z.string() }),
     model: z.string(),
     width: z.number(),
     height: z.number(),
@@ -61,7 +62,7 @@ const ChannelConfig = z.object({
     thumbnailBoost: z.string(),
   }),
   music: z.object({
-    provider: z.enum(["elevenlabs", "library"]),
+    provider: z.enum(["synth", "elevenlabs", "library"]),
     modelId: z.string(),
     basePrompt: z.string(),
     trackSeconds: z.number(),
@@ -113,8 +114,8 @@ export function loadConfig(): ChannelConfig {
   const cfg = ChannelConfig.parse(raw);
   if (process.env.PIPELINE_MOCK === "1") {
     if (cfg.voice.provider === "elevenlabs") cfg.voice.provider = "mock"; // las voces locales (gratis) se mantienen
-    cfg.images.provider = "mock";
-    cfg.music.provider = "library";
+    if (cfg.images.provider === "fal") cfg.images.provider = "mock";
+    if (cfg.music.provider === "elevenlabs") cfg.music.provider = "library";
   }
   cached = cfg;
   return cfg;

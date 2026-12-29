@@ -40,7 +40,11 @@ export const thumbnailsStage: Stage = {
     ensureDir(paths.thumbsDir);
     cost.reset("thumbnails");
     let plan: z.infer<typeof ThumbPlan>;
-    if (mock()) {
+    const manualThumb = join(paths.dir, "07-thumbnail-plan.json");
+    if (existsSync(manualThumb)) {
+      plan = ThumbPlan.parse(readJson(manualThumb));
+      log.info("Usando el plan manual 07-thumbnail-plan.json");
+    } else if (mock()) {
       plan = { options: [1, 2, 3].map((i) => ({ text: ["¿ASESINO O MITO?", "LA BESTIA DE ALLARIZ", "JURÓ SER LOBO"][i - 1], imagePrompt: file.scenes[(i * 3) % file.scenes.length].imagePrompt, align: i % 2 ? "left" : "right" })) };
     } else {
       const res = await generateJson(
@@ -108,7 +112,11 @@ export const metadataStage: Stage = {
     const sources = existsSync(paths.sources) ? readJson<{ cited: string[] }>(paths.sources).cited : [];
     cost.reset("metadata");
     let meta: z.infer<typeof MetaPlan>;
-    if (mock()) {
+    const manualMeta = join(paths.dir, "08-metadata-plan.json");
+    if (existsSync(manualMeta)) {
+      meta = MetaPlan.parse(readJson(manualMeta));
+      log.info("Usando el plan manual 08-metadata-plan.json");
+    } else if (mock()) {
       meta = { titles: [file.title], hook: file.title, summary: "(modo de prueba)", tags: ["historia"], hashtags: ["#historia"] };
     } else {
       const script = readFileSync(paths.script, "utf8");
@@ -198,7 +206,11 @@ export const shortsStage: Stage = {
     const timing = (id: number) => ts.scenes.find((s) => s.id === id)!;
 
     let plan: z.infer<typeof ShortsPlan>;
-    if (mock()) {
+    const manualShorts = join(paths.dir, "09-shorts-plan.json");
+    if (existsSync(manualShorts)) {
+      plan = ShortsPlan.parse(readJson(manualShorts));
+      log.info("Usando el plan manual 09-shorts-plan.json");
+    } else if (mock()) {
       plan = { shorts: [{ firstSceneId: 1, lastSceneId: 1, hook: "EL HOMBRE QUE JURÓ SER LOBO", title: "Prueba #Shorts" }] };
     } else {
       const list = file.scenes.map((s) => `${s.id} (${timing(s.id).audioSeconds.toFixed(1)} s): ${s.narration}`).join("\n");

@@ -4,7 +4,7 @@ import { durationOf, ffmpeg, loudnormFilter, measureLoudness } from "../core/ffm
 import { ensureDir, pad } from "../core/paths.js";
 import { Brief, ScenesFile, type TimestampsFile } from "../core/types.js";
 import { log, readJson, writeJson } from "../core/util.js";
-import { composeElevenLabs, libraryTrack, type MusicResult } from "../providers/music/index.js";
+import { composeElevenLabs, libraryTrack, synthTrack, type MusicResult } from "../providers/music/index.js";
 import { generateSfx } from "../providers/sfx/index.js";
 import type { Stage, StageCtx } from "./types.js";
 
@@ -32,6 +32,9 @@ export const musicStage: Stage = {
         log.warn(`ElevenLabs Music falló (${(err as Error).message}); uso una pista de ${cfg.music.fallbackDir}/`);
         res = await libraryTrack(cfg, paths.music, brief.slug);
       }
+    } else if (cfg.music.provider === "synth") {
+      const seed = [...brief.slug].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 100000, 7);
+      res = await synthTrack(cfg, paths.music, seed);
     } else {
       res = await libraryTrack(cfg, paths.music, brief.slug);
     }

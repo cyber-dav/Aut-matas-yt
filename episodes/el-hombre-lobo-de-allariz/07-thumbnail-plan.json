@@ -1,0 +1,19 @@
+{
+  "options": [
+    {
+      "text": "¿ASESINO O LOBO?",
+      "imagePrompt": "A man's silhouette standing in a moonlit forest clearing, his enormous shadow on the mist behind him is the shape of a snarling wolf, strong rim light, subject on the right side of the frame",
+      "align": "left"
+    },
+    {
+      "text": "JURÓ SER UNA BESTIA",
+      "imagePrompt": "Antique engraved portrait of a calm nineteenth-century Galician peddler with piercing eyes, a faint wolf face emerging from the shadows over half of his face, subject on the left side of the frame",
+      "align": "right"
+    },
+    {
+      "text": "LA REINA LO SALVÓ",
+      "imagePrompt": "A prisoner in chains kneeling in a candlelit stone cell, a royal decree with a red wax seal glowing on the floor in front of him, a wolf shadow on the wall, subject on the right side of the frame",
+      "align": "left"
+    }
+  ]
+}

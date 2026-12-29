@@ -3,6 +3,7 @@ import { existsSync } from "node:fs";
 import { loadConfig } from "../core/config.js";
 import { CostTracker } from "../core/cost.js";
 import { episodePaths } from "../core/paths.js";
+import { join } from "node:path";
 import type { StageCtx } from "../stages/types.js";
 
 export function makeCtx(slug: string, opts: { force?: boolean; scene?: number } = {}): StageCtx {
@@ -17,13 +18,14 @@ export function requireKeys(keys: string[]) {
   if (missing.length) throw new Error(`Faltan claves en .env: ${missing.join(", ")} (mira .env.example)`);
 }
 
-export function keysFor(stageNames: string[]): string[] {
+export function keysFor(stageNames: string[], slug?: string): string[] {
   const cfg = loadConfig();
   const keys = new Set<string>();
   const mock = process.env.PIPELINE_MOCK === "1";
   for (const s of stageNames) {
     if (["research", "script", "scenes"].includes(s)) keys.add("ANTHROPIC_API_KEY");
-    if (!mock && ["thumbnails", "metadata", "shorts"].includes(s)) keys.add("ANTHROPIC_API_KEY");
+    const plan = { thumbnails: "07-thumbnail-plan.json", metadata: "08-metadata-plan.json", shorts: "09-shorts-plan.json" }[s];
+    if (!mock && plan && !(slug && existsSync(join(episodePaths(slug).dir, plan)))) keys.add("ANTHROPIC_API_KEY");
     if (s === "voice" && cfg.voice.provider === "elevenlabs") keys.add("ELEVENLABS_API_KEY");
     if (s === "music" && cfg.music.provider === "elevenlabs") keys.add("ELEVENLABS_API_KEY");
     if ((s === "images" || s === "thumbnails") && cfg.images.provider === "fal") keys.add("FAL_KEY");
