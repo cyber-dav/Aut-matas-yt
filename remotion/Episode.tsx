@@ -24,7 +24,7 @@ export const Episode: React.FC<EpisodeProps> = (p) => {
             <KenBurns src={s.image} video={s.video} videoRate={s.videoRate} videoFrom={s.videoFrom} camera={s.camera} durationInFrames={dur} fade={fade} />
             {s.onScreenText ? (
               <Sequence from={Math.round(fade / 2)} durationInFrames={dur} layout="none">
-                <Lower text={s.onScreenText} durationInFrames={dur} />
+                <Lower text={s.onScreenText} durationInFrames={dur} caption={p.theme?.labelStyle === "caption"} />
               </Sequence>
             ) : null}
           </Sequence>

@@ -46,7 +46,11 @@ export const KenBurns: React.FC<{
   return (
     <AbsoluteFill style={{ opacity, overflow: "hidden", backgroundColor: BACKGROUND }}>
       <AbsoluteFill style={{ scale: String(scale), translate: `${x}% 0%` }}>
-        <Img src={staticFile(src)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover" }} />
+        {/* En vertical, la imagen sobresale por los lados para que el paneo no enseñe el fondo. */}
+        <Img
+          src={staticFile(src)}
+          style={{ position: "absolute", width: vertical ? "130%" : "100%", maxWidth: "none", left: vertical ? "-15%" : 0, height: "100%", objectFit: "cover" }}
+        />
         {video ? (
           <Sequence from={videoStart}>
             {/* Misma altura que la imagen: un clip algo menos ancho (832×480) no cambia de tamaño al relevarla. */}
