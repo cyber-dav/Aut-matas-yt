@@ -16,6 +16,7 @@ La segunda ley de Robert Greene avisa de que los amigos pueden traicionar por en
 - 866-05-26 → Basilio, coronado coemperador. [Wikipedia (en)](https://en.wikipedia.org/wiki/Basil_I)
 - 867-09-24 → Asesinato de Miguel III tras un banquete. [Wikipedia (en)](https://en.wikipedia.org/wiki/Basil_I)
 - 867–886 → Reinado de Basilio I (19 años). [Wikipedia (en)](https://en.wikipedia.org/wiki/Basil_I)
+- 867–1056 → Dinastía macedonia, fundada por Basilio (casi dos siglos). [Wikipedia (en)](https://en.wikipedia.org/wiki/Macedonian_dynasty)
 - hacia 950 → «Vita Basilii». [Wikipedia (en)](https://en.wikipedia.org/wiki/Vita_Basilii)
 - 960 → Los soldados proclaman emperador a Zhao Kuangyin (Taizu) con la túnica amarilla; 961 → banquete de la copa de vino. [The World of Chinese](https://www.theworldofchinese.com/2026/01/song-emperor-zhao-kuangyin-idioms/)
 - 975-976 → Visita de Qian Chu a Taizu; 978 → entrega Wuyue. [ifeng](https://news.ifeng.com/c/8qjZUUxHU85) · [People's Tribune](https://paper.people.com.cn/rmwz/html/2014-09/01/content_1504176.htm) · [Wikipedia (en)](https://en.wikipedia.org/wiki/Qian_Chu)
