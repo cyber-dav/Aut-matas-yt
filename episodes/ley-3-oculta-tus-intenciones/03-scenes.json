@@ -1,0 +1,739 @@
+{
+  "title": "Ley 3 del poder: oculta tus intenciones",
+  "chapters": [
+    {
+      "title": "El espía de las dos medallas",
+      "firstSceneId": 1
+    },
+    {
+      "title": "Qué dice la tercera ley",
+      "firstSceneId": 5
+    },
+    {
+      "title": "El banquete de Adís Abeba",
+      "firstSceneId": 12
+    },
+    {
+      "title": "El discurso de Bismarck",
+      "firstSceneId": 24
+    },
+    {
+      "title": "Garbo, el español que engañó a Hitler",
+      "firstSceneId": 37
+    },
+    {
+      "title": "Lo que dice la psicología",
+      "firstSceneId": 49
+    },
+    {
+      "title": "¿Quién sabe lo que quieres?",
+      "firstSceneId": 62
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "El espía de las dos medallas",
+      "narration": "Londres, julio de mil novecientos cuarenta y cuatro. A un espía de Hitler le comunican por radio que ha ganado la Cruz de Hierro. Es, para los alemanes, su mejor hombre en Inglaterra.",
+      "imagePrompt": "1940s London rooftops at night, blackout, searchlights in a dark blue sky, one single yellow lit attic window",
+      "reuseImageOf": null,
+      "onScreenText": "Londres, julio de 1944",
+      "camera": "zoom-in",
+      "estSeconds": 13.8,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "El espía de las dos medallas",
+      "narration": "Dirige una red de veintisiete agentes repartidos por todo el país. Hay solo un detalle que Berlín no sabe. [pausa] Los veintisiete son inventados.",
+      "imagePrompt": "A large map of Britain on a dark wall with many empty black silhouettes pinned on it, joined by yellow threads",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.5,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "El espía de las dos medallas",
+      "narration": "Ese mismo año, los británicos también lo condecoran. El espía es español, nació en Barcelona, y lleva años ocultando para quién trabaja de verdad.",
+      "imagePrompt": "Close-up of two different military medals side by side on dark blue velvet, one black cross, one silver cross with a pink ribbon",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.0,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "El espía de las dos medallas",
+      "narration": "¿Es ese el secreto del poder, que nadie sepa lo que quieres? Eso defiende la tercera ley: oculta tus intenciones.",
+      "imagePrompt": "A man in a dark suit seen from the front, face completely hidden in black shadow, holding a white theatre mask",
+      "reuseImageOf": null,
+      "onScreenText": "Ley 3",
+      "camera": "pan-right",
+      "estSeconds": 8.3,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "Qué dice la tercera ley",
+      "narration": "Es la tercera de Las cuarenta y ocho leyes del poder, el libro de Robert Greene. Y es una de las que más se parecen a un manual de manipulación. Por eso conviene conocerla: para usarla poco y reconocerla siempre.",
+      "imagePrompt": "An old closed book on a dark desk, thick white smoke rising from it, yellow desk lamp",
+      "reuseImageOf": null,
+      "onScreenText": "Robert Greene, 1998",
+      "camera": "zoom-in",
+      "estSeconds": 16.7,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "Qué dice la tercera ley",
+      "narration": "La idea es esta: si los demás no saben qué buscas, no pueden prepararse para impedirlo. Cuando lo entienden, ya es tarde.",
+      "imagePrompt": "A chessboard seen from above, one player's pieces hidden under a dark blue cloth, a hand reaching for a yellow pawn",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.2,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "Qué dice la tercera ley",
+      "narration": "Greene propone dos herramientas. La primera es el señuelo: enseñar un deseo falso para que todos miren hacia el lado equivocado.",
+      "imagePrompt": "A crowd of people looking to the left at a shining yellow balloon while a man in a dark coat walks away to the right",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.8,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "Qué dice la tercera ley",
+      "narration": "La segunda es la cortina de humo: esconderse detrás de algo tan normal, tan aburrido, que a nadie se le ocurra sospechar.",
+      "imagePrompt": "A grey ordinary office clerk with a briefcase standing in thick blue smoke, a huge black shadow behind him",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.2,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "Qué dice la tercera ley",
+      "narration": "Seguro que lo has vivido. El compañero que de pronto se interesa muchísimo por tu proyecto. El vendedor que solo quiere ayudarte. Todo parece amable, [pausa] hasta que descubres para qué era.",
+      "imagePrompt": "Modern office, a very friendly smiling colleague leaning over a desk, his long black shadow on the wall reaches for a folder",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 13.8,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "Qué dice la tercera ley",
+      "narration": "Hoy vamos a ponerla a prueba con un banquete en Etiopía, un discurso de Bismarck y el español que engañó a Hitler.",
+      "imagePrompt": "Three playing cards on a dark table, a banquet cup, a spiked helmet and an old radio drawn on them",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.2,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "Qué dice la tercera ley",
+      "narration": "Y después, con la psicología. Porque hay algo que esta ley no te cuenta: [pausa] esconderse también tiene un precio.",
+      "imagePrompt": "Three playing cards on a dark table, a banquet cup, a spiked helmet and an old radio drawn on them",
+      "reuseImageOf": 10,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.8,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "El banquete de Adís Abeba",
+      "narration": "Etiopía, febrero de mil novecientos veintiocho. Reina la emperatriz Zauditu, pero quien gobierna el día a día es el regente, un hombre joven y discreto: Ras Tafari.",
+      "imagePrompt": "Ethiopian highland capital in the 1920s, round thatched roofs and a palace on a hill, dramatic yellow sunrise",
+      "reuseImageOf": null,
+      "onScreenText": "Adís Abeba, 1928",
+      "camera": "pan-right",
+      "estSeconds": 11.2,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "El banquete de Adís Abeba",
+      "narration": "El mundo lo conocerá después con otro nombre: Haile Selassie. De momento, muchos nobles lo consideran poca cosa.",
+      "imagePrompt": "Portrait of a small slender young Ethiopian nobleman with a short black beard, white cotton cape, calm unreadable face",
+      "reuseImageOf": null,
+      "onScreenText": "Ras Tafari",
+      "camera": "zoom-in",
+      "estSeconds": 7.5,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "El banquete de Adís Abeba",
+      "narration": "El más duro de todos es Balcha Safo. Pasa de los sesenta años, es veterano de la batalla de Adua y gobierna Sidamo, una provincia rica en café.",
+      "imagePrompt": "Portrait of a proud old Ethiopian warlord with a grey beard, lion mane headdress, round shield, stern look",
+      "reuseImageOf": null,
+      "onScreenText": "Balcha Safo",
+      "camera": "pan-left",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "El banquete de Adís Abeba",
+      "narration": "Balcha manda a la capital menos dinero del que debería. Y no se esconde: desprecia al regente y se lo hace saber a todo el mundo.",
+      "imagePrompt": "Sacks of coffee beans piled in a warehouse, an old bearded Ethiopian governor pushing away an official paper",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "El banquete de Adís Abeba",
+      "narration": "Tafari podría enviarle un ejército. En lugar de eso, le envía una invitación. Un banquete en la capital, en su honor.",
+      "imagePrompt": "Close-up of two dark hands holding a sealed white letter with a yellow wax seal",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.8,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "El banquete de Adís Abeba",
+      "narration": "Balcha no es ingenuo. Llega el once de febrero con varios miles de hombres armados, y acampan cerca de la ciudad.",
+      "imagePrompt": "Thousands of Ethiopian warriors with white cloaks and rifles camping on a hill, many tents, city in the distance",
+      "reuseImageOf": null,
+      "onScreenText": "11 de febrero de 1928",
+      "camera": "zoom-in",
+      "estSeconds": 8.8,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "El banquete de Adís Abeba",
+      "narration": "Al banquete se presenta con unos seiscientos guardaespaldas. Se muestra insolente, casi amenazante. Y el regente no responde. Sonríe y le deja hablar.",
+      "imagePrompt": "A long banquet in an Ethiopian hall, an old warlord speaking loudly with a raised cup, a slender young man smiling quietly",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "El banquete de Adís Abeba",
+      "narration": "Todo el mundo mira la mesa. [pausa] Nadie está mirando el campamento.",
+      "imagePrompt": "A long banquet in an Ethiopian hall, an old warlord speaking loudly with a raised cup, a slender young man smiling quietly",
+      "reuseImageOf": 18,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 5.5,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "El banquete de Adís Abeba",
+      "narration": "Porque a esa misma hora, un aliado de Tafari, Ras Kassa, habla con los soldados de Balcha. Les dice que los dos jefes ya se han puesto de acuerdo.",
+      "imagePrompt": "An Ethiopian nobleman in a blue cape on horseback talking to a crowd of soldiers in a camp at night, bonfire",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.1,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "El banquete de Adís Abeba",
+      "narration": "Y les paga. Oro y regalos a cambio de sus armas. Los hombres cobran, entregan los fusiles y se van a casa.",
+      "imagePrompt": "Hands exchanging a rifle for a bag of gold coins, close-up, night camp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.2,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "El banquete de Adís Abeba",
+      "narration": "Cuando Balcha quiere reaccionar, ya no tiene ejército. Tampoco tiene provincia: el regente ha nombrado a otro gobernador sin hacer ruido.",
+      "imagePrompt": "An old Ethiopian warlord seen from behind standing alone on a hill, empty abandoned camp, cold fires, dawn",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.8,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "El banquete de Adís Abeba",
+      "narration": "El viejo guerrero entrega su espada. Tafari ha ganado sin una sola batalla. En octubre será coronado rey y, dos años después, emperador.",
+      "imagePrompt": "An old curved Ethiopian sword laid on the floor in front of an empty throne, long shadows, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "Emperador en 1930",
+      "camera": "zoom-out",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "El discurso de Bismarck",
+      "narration": "Parece la prueba perfecta. Pero fíjate en quién perdió. No fue el que confiaba demasiado. [pausa] Fue el que anunció a gritos que era un enemigo.",
+      "imagePrompt": "A man shouting through a big yellow megaphone on a rooftop, small people below taking notes",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "El discurso de Bismarck",
+      "narration": "Y hay un epílogo que casi nadie cuenta. En mil novecientos treinta y cinco, la Italia fascista invade Etiopía. Balcha, ya anciano, sale de su retiro para combatirla.",
+      "imagePrompt": "An old Ethiopian warrior with grey beard holding a rifle, looking at warplanes in a yellow sky over mountains",
+      "reuseImageOf": null,
+      "onScreenText": "1935",
+      "camera": "zoom-in",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "El discurso de Bismarck",
+      "narration": "Muere al año siguiente, rodeado por el enemigo, defendiendo el país de aquel que lo había derrotado. Tafari lo apartó sin destruirlo. Esa diferencia importa.",
+      "imagePrompt": "An old Ethiopian warrior with grey beard holding a rifle, looking at warplanes in a yellow sky over mountains",
+      "reuseImageOf": 25,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "El discurso de Bismarck",
+      "narration": "Segunda prueba. Berlín, tres de diciembre de mil ochocientos cincuenta. Prusia acaba de ceder ante Austria, y muchos diputados lo viven como una humillación.",
+      "imagePrompt": "Nineteenth-century Prussian parliament hall full of angry men in black coats, wooden benches, tall windows",
+      "reuseImageOf": null,
+      "onScreenText": "Berlín, 3 de diciembre de 1850",
+      "camera": "zoom-out",
+      "estSeconds": 10.0,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "El discurso de Bismarck",
+      "narration": "Quieren guerra. Entonces se levanta un diputado de treinta y cinco años, conservador y muy polémico: Otto von Bismarck.",
+      "imagePrompt": "A tall young nineteenth-century politician with blond moustache and black coat standing up among seated men",
+      "reuseImageOf": null,
+      "onScreenText": "Otto von Bismarck",
+      "camera": "pan-right",
+      "estSeconds": 7.9,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "El discurso de Bismarck",
+      "narration": "Muchos esperan que pida cañones. Y hace lo contrario: defiende el acuerdo y presenta a Austria como la aliada natural de Prusia.",
+      "imagePrompt": "A tall man with a moustache giving a speech at a wooden lectern, surprised faces of old politicians around him",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.2,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "El discurso de Bismarck",
+      "narration": "Meses más tarde, el rey lo nombra representante de Prusia en Fráncfort. Es el comienzo de una carrera enorme.",
+      "imagePrompt": "A nineteenth-century horse carriage arriving at a German old town with a cathedral, blue evening, yellow street lamps",
+      "reuseImageOf": null,
+      "onScreenText": "Fráncfort, 1851",
+      "camera": "pan-left",
+      "estSeconds": 7.9,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "El discurso de Bismarck",
+      "narration": "Y en mil ochocientos sesenta y seis, ya al frente del gobierno, ese mismo hombre lleva a Prusia a la guerra contra Austria. Y la gana en siete semanas.",
+      "imagePrompt": "Prussian soldiers with spiked helmets marching with rifles through smoke, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": "1866",
+      "camera": "zoom-out",
+      "estSeconds": 12.1,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "El discurso de Bismarck",
+      "narration": "Para Greene está claro: Bismarck fingió amar la paz para ganar tiempo. El problema es que el discurso se conserva. Y se puede leer.",
+      "imagePrompt": "An old printed newspaper and round spectacles on a dark desk, a magnifying glass, yellow lamp light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.0,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "El discurso de Bismarck",
+      "narration": "¿Y qué dice? Que no conviene desarmarse todavía. Que quien quiera guerra podrá encontrarla en cualquier momento, en cuatro o seis semanas.",
+      "imagePrompt": "A row of cannons covered with dark blue cloth in a snowy courtyard, one yellow lantern",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.2,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "El discurso de Bismarck",
+      "narration": "Y que merece reproche el político que va a la guerra sin una razón que siga siendo válida cuando la guerra termine.",
+      "imagePrompt": "A soldier with a crutch seen from behind looking at a grand government building in the snow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.2,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "El discurso de Bismarck",
+      "narration": "No prometió paz eterna. Dijo: así no, y ahora no. [pausa] Buena parte de su intención estaba a la vista. Muchos oyeron solo lo que querían oír.",
+      "imagePrompt": "A soldier with a crutch seen from behind looking at a grand government building in the snow",
+      "reuseImageOf": 34,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "El discurso de Bismarck",
+      "narration": "Además, entre el discurso y la guerra pasaron más de quince años. Convertirlo en un plan secreto es fácil cuando ya conoces el final.",
+      "imagePrompt": "A long straight road with a giant clock at the horizon, a tiny man in a black coat walking towards it",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.0,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "Garbo, el español que engañó a Hitler",
+      "narration": "Tercera prueba: volvamos al espía. Se llama Juan Pujol. Ha vivido la guerra civil española y detesta el nazismo.",
+      "imagePrompt": "Portrait of a thin young Spanish man in the 1940s with receding dark hair, round glasses, grey suit, clever smile",
+      "reuseImageOf": null,
+      "onScreenText": "Juan Pujol, «Garbo»",
+      "camera": "zoom-in",
+      "estSeconds": 7.9,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "Garbo, el español que engañó a Hitler",
+      "narration": "En mil novecientos cuarenta y uno se ofrece a los británicos como espía. Tres veces. Y las tres le dicen que no.",
+      "imagePrompt": "A man in a grey suit and hat standing in front of a big closed embassy door in the rain",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.2,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "Garbo, el español que engañó a Hitler",
+      "narration": "Así que va a los alemanes, se hace pasar por un fanático y les promete informes desde Londres. Pero no va a Londres. [pausa] Se queda en Lisboa.",
+      "imagePrompt": "1940s Lisbon street with a yellow tram climbing a hill, a man in a hat and grey suit reading a map",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.2,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "Garbo, el español que engañó a Hitler",
+      "narration": "Con una guía turística y libros de la biblioteca, describe una Inglaterra que no ha pisado. Comete errores: escribe que en Glasgow harían cualquier cosa por un litro de vino.",
+      "imagePrompt": "A man in round glasses writing at night in a library, surrounded by piles of books, maps and an open travel guide",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.5,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "Garbo, el español que engañó a Hitler",
+      "narration": "Los alemanes no lo descubren. En mil novecientos cuarenta y dos, por fin, los británicos lo aceptan. Su nombre en clave será Garbo.",
+      "imagePrompt": "A man in a hat entering a dark office, a British officer shakes his hand across the desk, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": "Londres, 1942",
+      "camera": "zoom-in",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "Garbo, el español que engañó a Hitler",
+      "narration": "Con su agente de enlace, Tomás Harris, inventa vidas enteras para sus colaboradores. Envían trescientas quince cartas, de unas dos mil palabras cada una.",
+      "imagePrompt": "Two men at a desk covered with letters and photographs, cigarette smoke, blackout curtains, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": "315 cartas",
+      "camera": "pan-left",
+      "estSeconds": 10.0,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "Garbo, el español que engañó a Hitler",
+      "narration": "Y casi siempre mezclan la mentira con algo cierto. La noche del desembarco de Normandía, Garbo avisa a los alemanes. De verdad. Pero nadie contesta a la radio hasta la mañana.",
+      "imagePrompt": "Close-up of a 1940s radio transmitter with a hand on a morse key, a wall clock showing three",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "Garbo, el español que engañó a Hitler",
+      "narration": "Tres días después llega la gran mentira: Normandía es una maniobra de distracción. El golpe de verdad será en Calais.",
+      "imagePrompt": "Allied landing craft approaching a wide beach at dawn, seen from above, dark blue sea, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": "9 de junio de 1944",
+      "camera": "pan-right",
+      "estSeconds": 8.3,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "Garbo, el español que engañó a Hitler",
+      "narration": "Encaja con lo que Alemania ya cree. En el sureste de Inglaterra hay un ejército entero, al mando del general Patton. [pausa] Con tanques hinchables.",
+      "imagePrompt": "Soldiers carrying one inflatable rubber tank by hand across a green English field, funny, light as a balloon",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "Garbo, el español que engañó a Hitler",
+      "narration": "El resultado: veintiuna divisiones alemanas se quedan esperando en Calais durante julio y agosto. Un ataque que nunca llegó.",
+      "imagePrompt": "German soldiers in a concrete bunker looking at an empty calm sea with binoculars, grey sky",
+      "reuseImageOf": null,
+      "onScreenText": "21 divisiones",
+      "camera": "pan-left",
+      "estSeconds": 7.9,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "Garbo, el español que engañó a Hitler",
+      "narration": "El secreto lo acompaña mucho después. En mil novecientos cuarenta y nueve finge su propia muerte en Angola. Durante décadas, casi nadie sabe que sigue vivo. Reaparece en mil novecientos ochenta y cuatro.",
+      "imagePrompt": "An older man in a hat seen from behind walking alone on a tropical beach, a suitcase in his hand, big yellow sun",
+      "reuseImageOf": null,
+      "onScreenText": "1949-1984",
+      "camera": "zoom-out",
+      "estSeconds": 13.8,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "Garbo, el español que engañó a Hitler",
+      "narration": "Aquí la ley funciona. Pero mira el contexto: una guerra, un enemigo criminal y un engaño para salvar vidas. [pausa] Tu oficina no es Normandía.",
+      "imagePrompt": "An empty modern office with blue walls, one inflatable toy tank standing on a white desk, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y en la vida normal? Primer dato. Una revisión de más de doscientos trabajos midió cuánto acertamos al distinguir una mentira de una verdad. Un cincuenta y cuatro por ciento.",
+      "imagePrompt": "Two identical faces side by side, one in yellow light, one in blue shadow, a big coin spinning between them",
+      "reuseImageOf": null,
+      "onScreenText": "54 % de aciertos",
+      "camera": "zoom-in",
+      "estSeconds": 12.5,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Casi como lanzar una moneda. Así que no te fíes de quien dice que te lee la cara.",
+      "imagePrompt": "Two identical faces side by side, one in yellow light, one in blue shadow, a big coin spinning between them",
+      "reuseImageOf": 49,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 7.5,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Segundo dato: tus nervios se ven menos de lo que crees. En un experimento, la mitad de los que mentían pensó que los habían pillado. En realidad, pillaron a una cuarta parte.",
+      "imagePrompt": "A nervous man in a suit with a transparent glass head full of tangled yellow threads, people around him not noticing",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 13.3,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Hasta aquí, punto para Greene. Ahora, el precio. En otro estudio, unos participantes elegían entre dos candidatos a un empleo.",
+      "imagePrompt": "Two job candidates sitting on chairs in a modern office, one covers a paper with both hands, the other shows it",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.3,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Uno confesaba haber suspendido una asignatura. El otro prefería no contestar. El ochenta y nueve por ciento contrató al que había confesado.",
+      "imagePrompt": "Two job candidates sitting on chairs in a modern office, one covers a paper with both hands, the other shows it",
+      "reuseImageOf": 52,
+      "onScreenText": "89 %",
+      "camera": "zoom-in",
+      "estSeconds": 9.2,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Cuando notamos que alguien esconde algo, no pensamos que sea prudente. [pausa] Desconfiamos.",
+      "imagePrompt": "A half open office door, a woman looking suspiciously at a man hiding a folder behind his back",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 5.9,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y engañar diciendo solo verdades? En una encuesta a directivos, algo más de la mitad admitió hacerlo al negociar.",
+      "imagePrompt": "Two businesspeople shaking hands over a contract, one of them hides part of the page under his other hand",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 7.9,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Quien lo hace suele verse más o menos honesto. Quien lo descubre lo juzga casi igual que a un mentiroso. Y esa reputación dura más que cualquier trato.",
+      "imagePrompt": "Two businesspeople shaking hands over a contract, one of them hides part of the page under his other hand",
+      "reuseImageOf": 55,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Esa es la diferencia clave. Ser discreto es no contarlo todo. Manipular es hacer que el otro decida sobre algo falso.",
+      "imagePrompt": "A person standing at a fork in a road, one path clear with yellow light, the other path covered in dark blue fog",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.8,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Entonces, ¿qué hacemos? Uno: no anuncies cada plan antes de tiempo. Cuéntalo cuando ya tengas algo que enseñar.",
+      "imagePrompt": "A woman working at a desk at night on an architectural model covered with a cloth, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 7.5,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Dos: si no puedes decir algo, dilo así. «De esto todavía no puedo hablar» protege tu secreto sin romper la confianza.",
+      "imagePrompt": "Two colleagues talking calmly by a big office window, one raises an open palm politely, blue city behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.8,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Tres: ante un encanto repentino, no mires solo la mesa. Pregúntate qué está pasando en el campamento.",
+      "imagePrompt": "A smiling man offers a glass at an elegant dinner, behind him through the window people carry boxes away at night",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 7.1,
+      "sfx": null
+    },
+    {
+      "id": 61,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y cuatro: mira lo que la gente hace, no la cara que pone. Pide datos, plazos y todo por escrito.",
+      "imagePrompt": "A hand with a yellow pen checking a list on a white paper, a calendar and a contract on a dark blue desk",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.3,
+      "sfx": null
+    },
+    {
+      "id": 62,
+      "chapter": "¿Quién sabe lo que quieres?",
+      "narration": "Queda la pregunta incómoda. Piensa en algo que quieres de verdad. ¿Quién lo sabe? [pausa] Si la respuesta es nadie, quizá no sea estrategia. Quizá sea miedo.",
+      "imagePrompt": "A person sitting alone at a window at night holding a small glowing yellow box, dark blue room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 63,
+      "chapter": "¿Quién sabe lo que quieres?",
+      "narration": "Ocultar tus intenciones puede evitar que alguien te frene. Pero también evita que alguien te ayude.",
+      "imagePrompt": "A person sitting alone at a window at night holding a small glowing yellow box, dark blue room",
+      "reuseImageOf": 62,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 6.7,
+      "sfx": null
+    },
+    {
+      "id": 64,
+      "chapter": "¿Quién sabe lo que quieres?",
+      "narration": "Cuéntame en los comentarios: ¿alguna vez descubriste demasiado tarde lo que alguien quería de ti? Y suscríbete a Mental Growth para no perderte la cuarta ley.",
+      "imagePrompt": "A man taking off a white theatre mask in front of a sunrise, seen from the side, huge yellow sun",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.8,
+      "sfx": null
+    }
+  ]
+}
