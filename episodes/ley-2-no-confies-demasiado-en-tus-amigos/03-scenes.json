@@ -1,0 +1,695 @@
+{
+  "title": "Ley 2 del poder: no confíes demasiado en tus amigos",
+  "chapters": [
+    {
+      "title": "El amigo del emperador",
+      "firstSceneId": 1
+    },
+    {
+      "title": "Qué dice la segunda ley",
+      "firstSceneId": 5
+    },
+    {
+      "title": "El mozo que llegó a la cima",
+      "firstSceneId": 11
+    },
+    {
+      "title": "La noche sin guardias",
+      "firstSceneId": 22
+    },
+    {
+      "title": "El rival que se hizo leal",
+      "firstSceneId": 32
+    },
+    {
+      "title": "Lo que dice la psicología",
+      "firstSceneId": 46
+    },
+    {
+      "title": "¿Qué clase de amigo eres?",
+      "firstSceneId": 58
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "El amigo del emperador",
+      "narration": "Constantinopla, septiembre del año ochocientos sesenta y siete. El emperador ha cenado, ha bebido y duerme en su habitación. Se siente seguro. Su mejor amigo está en palacio.",
+      "imagePrompt": "Medieval walled city by the sea at night, year 867, a big low Byzantine dome with a cross, stone walls, one full moon, wooden sailing ship",
+      "reuseImageOf": null,
+      "onScreenText": "Constantinopla, 867",
+      "camera": "zoom-in",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "El amigo del emperador",
+      "narration": "Pero esa noche alguien ha estropeado la cerradura. Y en la puerta no hay ningún guardia.",
+      "imagePrompt": "An ancient heavy bronze door half open in a dark stone corridor, bright yellow light coming through the gap",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 6.7,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "El amigo del emperador",
+      "narration": "Quien viene por el pasillo es ese amigo. El hombre al que sacó de las cuadras y al que se lo dio todo. [pausa] Al amanecer, el amigo será el único emperador.",
+      "imagePrompt": "Black silhouette of a medieval warrior with beard, long cloak and tunic, walking through a stone corridor with columns, burning torches, long shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 13.8,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "El amigo del emperador",
+      "narration": "¿Son los amigos más peligrosos que los enemigos? Eso sostiene la segunda ley del poder: nunca confíes demasiado en tus amigos; aprende a utilizar a tus enemigos.",
+      "imagePrompt": "A smiling man in a blue suit on a yellow wall background, his big black shadow behind him holds a dagger",
+      "reuseImageOf": null,
+      "onScreenText": "Ley 2",
+      "camera": "pan-right",
+      "estSeconds": 11.2,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "Qué dice la segunda ley",
+      "narration": "Es la segunda de las cuarenta y ocho leyes del poder, el libro que Robert Greene publicó en mil novecientos noventa y ocho.",
+      "imagePrompt": "An old closed book on a dark desk with two chess pieces standing on it, one white and one black, facing each other",
+      "reuseImageOf": null,
+      "onScreenText": "Robert Greene, 1998",
+      "camera": "zoom-in",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "Qué dice la segunda ley",
+      "narration": "Su argumento es incómodo. Un amigo no siempre te dice lo que piensa: se calla para no discutir. Y si le haces un gran favor, puede acabar sintiéndose en deuda.",
+      "imagePrompt": "Portrait of a man holding a smiling white theatre mask in front of his sad face, yellow wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.5,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "Qué dice la segunda ley",
+      "narration": "La deuda pesa. Y a veces, sin que nadie lo diga, [pausa] el agradecimiento se convierte en resentimiento.",
+      "imagePrompt": "A man bent under a huge golden gift box tied with ribbon on his back, walking alone, plain background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "Qué dice la segunda ley",
+      "narration": "Un antiguo enemigo, en cambio, tiene algo que demostrar. Por eso, según Greene, puede resultar más leal que un amigo.",
+      "imagePrompt": "Two medieval knights in armour face to face shaking hands, empty field at sunrise, big yellow sun",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.3,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "Qué dice la segunda ley",
+      "narration": "Suena brillante. También suena a una forma muy triste de vivir. Así que vamos a hacer lo mismo que con la primera ley: ponerla a prueba.",
+      "imagePrompt": "A magnifying glass over an old handwritten manuscript, a yellow desk lamp, dark blue room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "Qué dice la segunda ley",
+      "narration": "Veremos a un emperador que lo entregó todo a un amigo, a otro que apartó a los suyos con una copa de vino, y un truco de Benjamin Franklin para ganarse a un rival.",
+      "imagePrompt": "Three playing cards on a dark table, a crown, a wine cup and an old book drawn on them",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "El mozo que llegó a la cima",
+      "narration": "Miguel tercero hereda el imperio bizantino en el año ochocientos cuarenta y dos. Tiene dos años. Crece rodeado de regentes, consejeros y conspiraciones.",
+      "imagePrompt": "A cute little three year old boy with a big golden crown sitting on an enormous medieval throne, small feet dangling, black shadows of adults on the wall",
+      "reuseImageOf": null,
+      "onScreenText": "Miguel III",
+      "camera": "zoom-out",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "El mozo que llegó a la cima",
+      "narration": "De adulto, el hombre que lleva el gobierno es su tío Bardas. Es ambicioso, sí, pero también muy capaz: con él renace la gran escuela de Constantinopla.",
+      "imagePrompt": "Portrait of a serious bearded Byzantine statesman in blue robes holding a scroll, scholars and columns behind him",
+      "reuseImageOf": null,
+      "onScreenText": "Bardas",
+      "camera": "pan-right",
+      "estSeconds": 11.2,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "El mozo que llegó a la cima",
+      "narration": "Y entonces aparece Basilio. Es hijo de campesinos. Cuida caballos. Y tiene una fuerza descomunal.",
+      "imagePrompt": "Muscular bearded peasant in an ancient tunic holding the reins of a rearing white horse, medieval stable",
+      "reuseImageOf": null,
+      "onScreenText": "Basilio",
+      "camera": "zoom-in",
+      "estSeconds": 6.2,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "El mozo que llegó a la cima",
+      "narration": "Cuentan que se ganó la atención del emperador domando un caballo que nadie podía montar y derrotando a un campeón búlgaro de lucha.",
+      "imagePrompt": "Close-up of two strong bearded medieval wrestlers pushing each other, arms locked, face to face, stone arches behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "El mozo que llegó a la cima",
+      "narration": "Miguel queda fascinado. Lo convierte en su compañero inseparable y en su hombre de confianza: el que vigila la puerta de su dormitorio.",
+      "imagePrompt": "A young beardless prince with golden crown and a strong black-bearded man in a blue tunic riding horses together, both smiling, medieval road",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "El mozo que llegó a la cima",
+      "narration": "Hasta le arregla la boda. Le hace dejar a su mujer y casarse con Eudoxia Ingerina, que era la amante del propio emperador.",
+      "imagePrompt": "Medieval Byzantine wedding in a church, sad bride with golden veil and crown, bearded groom, candles",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "El mozo que llegó a la cima",
+      "narration": "Fíjate en lo que está pasando. Basilio no tiene ejército, ni apellido, ni fortuna propia. Todo lo que es se lo debe a una sola persona.",
+      "imagePrompt": "A small man in an ancient tunic standing on top of a very tall stone column, one golden rope hanging from the sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "El mozo que llegó a la cima",
+      "narration": "Greene diría que ahí empieza el peligro. [pausa] Pero todavía quedaba alguien en medio: Bardas, el tío del emperador.",
+      "imagePrompt": "A small man in an ancient tunic standing on top of a very tall stone column, one golden rope hanging from the sky",
+      "reuseImageOf": 17,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "El mozo que llegó a la cima",
+      "narration": "Basilio convence a Miguel de que su tío prepara una traición. No sabemos si era verdad. Lo que sí sabemos es que el emperador lo creyó.",
+      "imagePrompt": "Two medieval men in profile standing very close, a bearded man in a black hood speaks to a young man with golden crown, dark stone hall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "El mozo que llegó a la cima",
+      "narration": "En abril del año ochocientos sesenta y seis, en plena expedición militar, Bardas es eliminado con el consentimiento de su sobrino.",
+      "imagePrompt": "Medieval military camp by the sea at dusk, blue tents, spears and round shields, an overturned wooden chair in the foreground",
+      "reuseImageOf": null,
+      "onScreenText": "Abril de 866",
+      "camera": "pan-right",
+      "estSeconds": 8.8,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "El mozo que llegó a la cima",
+      "narration": "Y apenas un mes después, Miguel corona a su amigo. [pausa] Ya no hay un emperador. Hay dos.",
+      "imagePrompt": "Two golden Byzantine crowns side by side on a dark blue velvet cushion, dramatic light",
+      "reuseImageOf": null,
+      "onScreenText": "26 de mayo de 866",
+      "camera": "zoom-in",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "La noche sin guardias",
+      "narration": "La alianza dura dieciséis meses. Miguel empieza a fijarse en otro favorito, un hombre llamado Basilisciano, y amenaza con darle también la corona.",
+      "imagePrompt": "A young medieval emperor in golden robe offers a golden crown to a smiling courtier, a bearded man watches from the shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "La noche sin guardias",
+      "narration": "Basilio entiende el mensaje. Lo que un amigo te regala, un amigo te lo puede quitar.",
+      "imagePrompt": "Close-up portrait of a worried bearded medieval man, half of the face in black shadow, half in yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 6.7,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "La noche sin guardias",
+      "narration": "El veinticuatro de septiembre del ochocientos sesenta y siete hay banquete en palacio. Corre el vino. Y, de madrugada, Basilio entra en la habitación con un grupo de hombres de su confianza.",
+      "imagePrompt": "Medieval banquet table after the feast, overturned golden goblets, burnt candles, empty wooden chairs, dark stone hall",
+      "reuseImageOf": null,
+      "onScreenText": "24 de septiembre de 867",
+      "camera": "pan-right",
+      "estSeconds": 13.3,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "La noche sin guardias",
+      "narration": "Miguel no vuelve a despertar. Tenía unos veintisiete años. El mozo de cuadra gobernará diecinueve más y fundará una dinastía que durará casi dos siglos.",
+      "imagePrompt": "A strong bearded Byzantine emperor alone on a golden throne, a fallen crown on the floor in front of him",
+      "reuseImageOf": null,
+      "onScreenText": "Basilio I, 867-886",
+      "camera": "zoom-in",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "La noche sin guardias",
+      "narration": "Contado así, el caso está cerrado: Miguel confió en un amigo, y el amigo lo destruyó. [pausa] Pero hay que preguntar quién nos ha contado esta historia.",
+      "imagePrompt": "Close-up of a hand with a quill writing on parchment, black ink, one yellow candle",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "La noche sin guardias",
+      "narration": "La crónica más famosa sobre Basilio se escribió hacia el año novecientos cincuenta. Se suele atribuir a otro emperador, Constantino séptimo. [pausa] El nieto de Basilio.",
+      "imagePrompt": "A scholarly Byzantine emperor writing at a desk in a library, behind him a big portrait of a bearded ancestor",
+      "reuseImageOf": null,
+      "onScreenText": "Constantino VII, nieto de Basilio",
+      "camera": "zoom-out",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "La noche sin guardias",
+      "narration": "Es decir, el retrato de la víctima lo pintó la familia del asesino. De ahí viene el apodo que ha arrastrado durante siglos: Miguel el Borracho.",
+      "imagePrompt": "A framed painting of a young crowned medieval prince hanging on a wall, black ink dripping down over his face",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "La noche sin guardias",
+      "narration": "Los historiadores modernos lo han rehabilitado en parte. En su reinado hubo victorias militares, se reconstruyeron ciudades y los búlgaros se hicieron cristianos.",
+      "imagePrompt": "Byzantine soldiers with round shields and blue banners marching past newly rebuilt white city walls",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "La noche sin guardias",
+      "narration": "Así que quizá no era un inútil engañado por un amigo. Quizá cometió un error más concreto, y mucho más común.",
+      "imagePrompt": "Byzantine soldiers with round shields and blue banners marching past newly rebuilt white city walls",
+      "reuseImageOf": 29,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.8,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "La noche sin guardias",
+      "narration": "Miguel fue quitando de en medio a cualquiera que pudiera frenar a Basilio. Cuando necesitó a alguien que le avisara, [pausa] ya no quedaba nadie.",
+      "imagePrompt": "A lonely young medieval prince with crown sitting on a throne in a huge empty dark stone hall, one beam of yellow light, long shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Segunda prueba. China, un siglo después. En el año novecientos sesenta, los soldados de un general llamado Zhao Kuangyin lo visten de amarillo, el color imperial, y lo proclaman emperador.",
+      "imagePrompt": "Ancient Chinese soldiers placing a bright yellow robe on the shoulders of a surprised general, military camp at dawn",
+      "reuseImageOf": null,
+      "onScreenText": "China, 960",
+      "camera": "pan-right",
+      "estSeconds": 12.5,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Será Taizu, el fundador de la dinastía Song. Y sabe muy bien cómo ha llegado al trono: sus propios compañeros de armas lo han puesto ahí. [pausa] Podrían hacer lo mismo con otro.",
+      "imagePrompt": "Portrait of one ancient Chinese emperor in a yellow robe sitting alone, black shadows of armoured soldiers on the wall behind him",
+      "reuseImageOf": null,
+      "onScreenText": "Taizu de Song",
+      "camera": "zoom-in",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Según el relato tradicional, un año después los invita a beber. Cuando se van los criados, les confiesa que no duerme tranquilo.",
+      "imagePrompt": "Four ancient Chinese generals sitting around a low table with wine cups, a man in yellow robe speaks to them, lanterns",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.2,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Les pregunta: si un día vuestros hombres os pusieran a vosotros la túnica amarilla, ¿podríais negaros? Los generales palidecen.",
+      "imagePrompt": "Close-up of a ceramic wine cup on a dark table, the reflection of a yellow robe in the wine",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 7.9,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Y entonces les ofrece una salida: tierras, riqueza y una vejez cómoda, a cambio de dejar el mando de las tropas. A la mañana siguiente, todos alegan que están enfermos.",
+      "imagePrompt": "Ancient Chinese warrior helmet and sword abandoned on a stone table in a garden, blue pond, yellow tree leaves",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.5,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Es una escena perfecta. Tal vez demasiado: varios historiadores dudan de que ese banquete ocurriera así, y los detalles crecieron con cada versión.",
+      "imagePrompt": "Old Chinese scrolls unrolled on a dark table, brush and ink stone, yellow lantern light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Con los enemigos, Taizu usó otra carta. En el año novecientos setenta y seis lo visita Qian Chu, rey de Wuyue, un pequeño reino del sureste.",
+      "imagePrompt": "A nobleman in blue Chinese robes arriving by river boat at a great walled city, yellow banners",
+      "reuseImageOf": null,
+      "onScreenText": "Qian Chu, rey de Wuyue",
+      "camera": "pan-left",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Los ministros insisten en que no lo deje marchar. Taizu lo trata como a un invitado, lo manda de vuelta a casa y le entrega una caja sellada: ábrela cuando llegues.",
+      "imagePrompt": "An ancient Chinese black lacquered chest with golden metal lock, closed, on a dark table, yellow silk behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Dentro estaban todas las cartas que pedían su detención. [pausa] El emperador no le dijo «confía en mí». Le enseñó que había podido hundirlo y no lo hizo.",
+      "imagePrompt": "An open wooden box full of folded letters, a man in blue robes kneeling beside it, amazed face",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.2,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Pero ojo, que la historia sigue. Dos años más tarde, con Taizu ya muerto, Qian Chu acabó entregando su reino. Un gesto de poder no es lo mismo que una amistad.",
+      "imagePrompt": "A nobleman in blue Chinese robes seen from behind, leaving his palace gate, looking back, grey sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Tercera prueba, y esta la puedes usar mañana. Filadelfia, mil setecientos treinta y siete. Benjamin Franklin trabaja como secretario de la Asamblea, y un diputado nuevo da un largo discurso contra él.",
+      "imagePrompt": "An eighteenth-century politician in a wig giving an angry speech in a wooden assembly hall, pointing his finger",
+      "reuseImageOf": null,
+      "onScreenText": "Filadelfia, 1737",
+      "camera": "pan-left",
+      "estSeconds": 13.3,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Franklin no contraataca. Tampoco lo adula. Se entera de que ese hombre tiene un libro muy raro, le escribe una nota y se lo pide prestado unos días.",
+      "imagePrompt": "Portrait of Benjamin Franklin with long brown hair and blue coat, thoughtful, reading a letter by candle light, bookshelves behind",
+      "reuseImageOf": null,
+      "onScreenText": "Benjamin Franklin",
+      "camera": "zoom-out",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "El rival que se hizo leal",
+      "narration": "El libro llega enseguida. Una semana después lo devuelve con unas líneas de agradecimiento. [pausa] Y en la siguiente reunión, su rival se acerca y le habla por primera vez.",
+      "imagePrompt": "Two eighteenth-century gentlemen face to face in a hall, one hands an old book to the other",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 13.0,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "El rival que se hizo leal",
+      "narration": "Según cuenta el propio Franklin, fueron amigos hasta el final de la vida de aquel hombre.",
+      "imagePrompt": "Two eighteenth-century gentlemen face to face in a hall, one hands an old book to the other",
+      "reuseImageOf": 44,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 6.7,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Ese truco se puso a prueba en mil novecientos sesenta y nueve. Los participantes ganaban dinero en un concurso, y a algunos el investigador les pedía en persona que se lo devolvieran como favor.",
+      "imagePrompt": "1960s university laboratory, a scientist in a white coat asks a student for some banknotes, a table between them",
+      "reuseImageOf": null,
+      "onScreenText": "Experimento de 1969",
+      "camera": "pan-left",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Fueron justo esos los que mejor opinión tuvieron de él. Hacer un favor puede acercarte a quien lo recibe. Aunque un experimento no es una ley: funciona a veces, no siempre.",
+      "imagePrompt": "1960s university laboratory, a scientist in a white coat asks a student for some banknotes, a table between them",
+      "reuseImageOf": 46,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y los amigos? ¿De verdad es mala idea trabajar con ellos? En inversiones de riesgo, la respuesta es preocupante.",
+      "imagePrompt": "Two businessmen in modern suits toasting with coffee cups, behind them a big wall chart with one falling yellow line",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 7.9,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Un estudio de Harvard analizó a más de tres mil quinientos inversores. Cuando los socios compartían universidad, la probabilidad de éxito caía cerca de un diecinueve por ciento.",
+      "imagePrompt": "Modern meeting room with glass walls, investors in identical blue suits around a table, all nodding",
+      "reuseImageOf": null,
+      "onScreenText": "3.510 inversores",
+      "camera": "zoom-in",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y no es que eligieran peores empresas. Es que después decidían peor juntos. Los autores apuntan a un culpable: cuando todos se parecen, nadie lleva la contraria.",
+      "imagePrompt": "Modern meeting room with glass walls, investors in identical blue suits around a table, all nodding",
+      "reuseImageOf": 49,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.2,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Pero otro trabajo reunió veintiséis estudios con más de mil grupos. Y encontró otra cara: en muchas tareas, los equipos de amigos rinden mejor.",
+      "imagePrompt": "A happy team of four young friends pushing a huge yellow gear together uphill",
+      "reuseImageOf": null,
+      "onScreenText": "26 estudios",
+      "camera": "zoom-out",
+      "estSeconds": 10.0,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Dónde perdían esa ventaja? Cuando había que encontrar la mejor solución posible a un problema. Ahí ayuda más alguien dispuesto a decirte: [pausa] te equivocas.",
+      "imagePrompt": "Modern office, a woman stands up and raises her hand to disagree while her colleagues sit in silence",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Ese es el matiz que la ley no cuenta. El peligro no es la amistad. El peligro es una amistad en la que nadie se atreve a decir la verdad.",
+      "imagePrompt": "Close-up of two men face to face having a serious honest conversation, yellow sunset sky behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.5,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Entonces, ¿qué hacemos? Uno: si vas a trabajar con un amigo, hablad antes de lo incómodo. Quién decide, cómo se reparte el dinero y cómo se sale. Por escrito.",
+      "imagePrompt": "Two hands signing a contract on a white desk, two coffee cups, yellow pen",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.1,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Dos: no le des todas las llaves a la misma persona. Ni por desconfianza ni por cariño. El error de Miguel fue quedarse sin nadie más.",
+      "imagePrompt": "One big iron ring with three old golden keys hanging on a nail, dark blue wall, hard shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Tres: busca a quien te lleve la contraria y dale las gracias. Un rival honesto a veces te enseña más que diez aplausos.",
+      "imagePrompt": "Two chess players at a table concentrated on the game, seen from the side, strong yellow lamp light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y cuatro: si quieres suavizar un conflicto, pide un favor pequeño y sincero. Pero solo con un rival. De quien te hace daño no se aprende: uno se aleja.",
+      "imagePrompt": "A person lending a book to a colleague across an office desk, both starting to smile",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.1,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "¿Qué clase de amigo eres?",
+      "narration": "Queda una pregunta, y es la más difícil. Llevamos todo el vídeo pensando en los amigos que podrían fallarnos. [pausa] Dale la vuelta.",
+      "imagePrompt": "A man looking into a large mirror, his reflection looks back at him with a different serious expression",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.1,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "¿Qué clase de amigo eres?",
+      "narration": "¿Eres tú el amigo que avisa, o el que se calla para no molestar? La confianza no consiste en no dudar nunca. Consiste en poder decirse la verdad.",
+      "imagePrompt": "Two friends walking away together on a long road at sunrise, seen from behind, huge yellow sun",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "¿Qué clase de amigo eres?",
+      "narration": "Cuéntame en los comentarios: ¿quién te ha enseñado más en la vida, un amigo o un rival? Y suscríbete a Mental Growth para no perderte la tercera ley.",
+      "imagePrompt": "Two friends walking away together on a long road at sunrise, seen from behind, huge yellow sun",
+      "reuseImageOf": 59,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.7,
+      "sfx": null
+    }
+  ]
+}
