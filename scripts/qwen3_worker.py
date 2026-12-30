@@ -58,9 +58,19 @@ for line in sys.stdin:
         continue
     try:
         req = json.loads(line)
-        torch.manual_seed(seed)
-        wavs, sr = model.generate_voice_clone(text=req["text"], language=language, voice_clone_prompt=prompt)
-        audio = np.asarray(wavs[0], dtype=np.float32)
+        # A veces el modelo no encuentra el final y sigue generando durante minutos: se limita según
+        # el texto (12,5 tokens por segundo de audio, lectura muy lenta de 7 letras/s) y se prueba otra semilla.
+        limit = int((len(req["text"]) / 7 + 4) * 12.5)
+        for attempt in range(4):
+            torch.manual_seed(seed + attempt)
+            wavs, sr = model.generate_voice_clone(
+                text=req["text"], language=language, voice_clone_prompt=prompt, max_new_tokens=limit
+            )
+            audio = np.asarray(wavs[0], dtype=np.float32)
+            if len(audio) / sr < (limit - 2) / 12.5:
+                break
+        else:
+            raise RuntimeError(f"la voz no termina la frase: {req['text'][:60]}")
         sf.write(req["out"], audio, sr)
         start, end = speech_bounds(audio, sr)
         print(json.dumps({"ok": True, "seconds": len(audio) / sr, "speech_start": start, "speech_end": end}), flush=True)

@@ -1,0 +1,19 @@
+{
+  "options": [
+    {
+      "text": "NADIE LO SABÍA",
+      "imagePrompt": "A man in a dark suit and hat, face hidden in black shadow, one finger on his lips, subject on the right side of the frame, empty dark space on the left",
+      "align": "left"
+    },
+    {
+      "text": "ENGAÑÓ A HITLER",
+      "imagePrompt": "A 1940s spy in a grey suit and round glasses at a radio transmitter with a clever smile, subject on the left side of the frame, empty dark space on the right",
+      "align": "right"
+    },
+    {
+      "text": "¿QUÉ ESCONDE?",
+      "imagePrompt": "Close-up of a smiling man lowering a white theatre mask, half of his face in black shadow, subject on the right side of the frame, empty dark space on the left",
+      "align": "left"
+    }
+  ]
+}
