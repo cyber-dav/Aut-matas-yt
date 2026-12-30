@@ -1,19 +1,37 @@
 {
   "options": [
     {
-      "text": "ERA SU AMIGO",
+      "text": "LO MATÓ SU|*MEJOR*|*AMIGO*",
       "imagePrompt": "A young Byzantine emperor in golden robes smiling at the viewer, behind him the huge black shadow of a strong bearded man, subject on the right side of the frame, empty dark space on the left",
-      "align": "left"
+      "align": "left",
+      "scene": 28,
+      "crop": {
+        "x": 0.5,
+        "y": 0.4,
+        "zoom": 1.05
+      }
     },
     {
-      "text": "¿AMIGO O RIVAL?",
+      "text": "TU AMIGO|*SE CALLA*|*ALGO*",
       "imagePrompt": "One white chess king and one black chess king standing face to face, very close, bright yellow background, subject on the left side of the frame, empty space on the right",
-      "align": "right"
+      "align": "left",
+      "scene": 4,
+      "crop": {
+        "x": 0.46,
+        "y": 0.2,
+        "zoom": 1.45
+      }
     },
     {
-      "text": "NADIE LE AVISÓ",
+      "text": "TU|ENEMIGO|*TE CONVIENE*",
       "imagePrompt": "A lonely young emperor on a big golden throne in an empty dark hall, one door open behind him with yellow light, subject on the right side of the frame, empty dark space on the left",
-      "align": "left"
+      "align": "right",
+      "scene": 23,
+      "crop": {
+        "x": 0.5,
+        "y": 0.4,
+        "zoom": 1
+      }
     }
   ]
 }

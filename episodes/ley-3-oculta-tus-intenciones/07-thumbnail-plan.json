@@ -1,19 +1,37 @@
 {
   "options": [
     {
-      "text": "NADIE LO SABÍA",
+      "text": "NO|CUENTES|*TUS PLANES*",
       "imagePrompt": "A man in a dark suit and hat, face hidden in black shadow, one finger on his lips, subject on the right side of the frame, empty dark space on the left",
-      "align": "left"
+      "align": "left",
+      "scene": 4,
+      "crop": {
+        "x": 0.53,
+        "y": 0.35,
+        "zoom": 1.2
+      }
     },
     {
-      "text": "ENGAÑÓ A HITLER",
+      "text": "27 ESPÍAS.|*TODOS*|*FALSOS*",
       "imagePrompt": "A 1940s spy in a grey suit and round glasses at a radio transmitter with a clever smile, subject on the left side of the frame, empty dark space on the right",
-      "align": "right"
+      "align": "right",
+      "scene": 37,
+      "crop": {
+        "x": 0.45,
+        "y": 0.35,
+        "zoom": 1.1
+      }
     },
     {
-      "text": "¿QUÉ ESCONDE?",
+      "text": "TE ESTÁ|*UTILIZANDO*",
       "imagePrompt": "Close-up of a smiling man lowering a white theatre mask, half of his face in black shadow, subject on the right side of the frame, empty dark space on the left",
-      "align": "left"
+      "align": "left",
+      "scene": 9,
+      "crop": {
+        "x": 0.41,
+        "y": 0.35,
+        "zoom": 1.25
+      }
     }
   ]
 }
