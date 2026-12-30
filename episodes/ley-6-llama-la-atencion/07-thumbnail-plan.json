@@ -2,13 +2,13 @@
   "options": [
     {
       "text": "TE ESTÁN|*IGNORANDO*",
-      "imagePrompt": "Ilustración de la escena 5",
+      "imagePrompt": "Ilustración de la escena 56",
       "align": "left",
-      "scene": 5,
+      "scene": 56,
       "crop": {
-        "x": 0.5,
-        "y": 0.4,
-        "zoom": 1.2
+        "x": 0.62,
+        "y": 0.35,
+        "zoom": 1.5
       }
     },
     {
@@ -17,9 +17,9 @@
       "align": "right",
       "scene": 28,
       "crop": {
-        "x": 0.5,
-        "y": 0.5,
-        "zoom": 1.0
+        "x": 0.42,
+        "y": 0.42,
+        "zoom": 1.1
       }
     },
     {
@@ -28,9 +28,9 @@
       "align": "left",
       "scene": 2,
       "crop": {
-        "x": 0.5,
-        "y": 0.4,
-        "zoom": 1.0
+        "x": 0.53,
+        "y": 0.35,
+        "zoom": 1.2
       }
     }
   ]
