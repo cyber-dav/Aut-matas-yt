@@ -22,6 +22,8 @@ export interface TtsResult {
 
 export interface TtsProvider {
   synthesize(text: string, ctx: { previousText?: string; nextText?: string }): Promise<TtsResult>;
+  /** Libera recursos (p. ej. el proceso local con el modelo cargado en memoria). */
+  close?(): void;
 }
 
 class ElevenLabsTts implements TtsProvider {

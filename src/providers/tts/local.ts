@@ -53,6 +53,11 @@ class LocalWorkerTts implements TtsProvider {
       let stderr = "";
       proc.stderr.on("data", (d) => (stderr += d));
       proc.on("exit", (code) => {
+        if (this.proc === proc) {
+          this.proc = undefined;
+          this.ready = undefined;
+        }
+        for (const q of this.queue.splice(0)) q({ ok: false, error: `${this.spec.label} terminó (código ${code})` } as unknown as WorkerReply);
         if (code) reject(new Error(`${this.spec.label} terminó con código ${code}. ${this.spec.installHint}\n${stderr.slice(-1200)}`));
       });
       const rl = createInterface({ input: proc.stdout });
@@ -75,6 +80,12 @@ class LocalWorkerTts implements TtsProvider {
       });
     });
     return this.ready;
+  }
+
+  close(): void {
+    this.proc?.kill();
+    this.proc = undefined;
+    this.ready = undefined;
   }
 
   private request(text: string, out: string): Promise<WorkerReply> {

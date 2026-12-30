@@ -29,6 +29,11 @@ export class PyWorker<Reply extends { ok: boolean; error?: string }> {
       this.proc = proc;
       proc.stderr.on("data", (d) => (this.stderr = (this.stderr + d).slice(-4000)));
       proc.on("exit", (code) => {
+        // Si el proceso muere (p. ej. por falta de memoria), la siguiente petición lo vuelve a arrancar.
+        if (this.proc === proc) {
+          this.proc = undefined;
+          this.ready = undefined;
+        }
         const err = new Error(`${this.opts.label} terminó (código ${code}). ${this.opts.installHint}\n${this.stderr.slice(-1200)}`);
         reject(err);
         for (const q of this.queue.splice(0)) q({ ok: false, error: err.message } as Reply);
@@ -53,11 +58,28 @@ export class PyWorker<Reply extends { ok: boolean; error?: string }> {
   }
 
   request(payload: Record<string, unknown>): Promise<Reply> {
-    const run = async () => {
+    const once = async () => {
       await this.start();
       const reply = new Promise<Reply>((res) => this.queue.push(res));
       this.proc!.stdin.write(JSON.stringify(payload) + "\n");
-      const r = await reply;
+      return reply;
+    };
+    const run = async () => {
+      let r: Reply;
+      try {
+        r = await once();
+      } catch (e) {
+        r = { ok: false, error: (e as Error).message } as Reply;
+      }
+      // Un único reintento con un proceso nuevo si el anterior murió durante la petición.
+      if (!r.ok && !this.proc) {
+        this.stderr = "";
+        try {
+          r = await once();
+        } catch (e) {
+          r = { ok: false, error: (e as Error).message } as Reply;
+        }
+      }
       if (!r.ok) throw new Error(`${this.opts.label}: ${r.error}`);
       return r;
     };
