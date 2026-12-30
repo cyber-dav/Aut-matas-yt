@@ -1,0 +1,19 @@
+{
+  "options": [
+    {
+      "text": "28 DÍAS AL GARROTE",
+      "imagePrompt": "A 1920s steam train rushing through the dark plains of La Mancha at night, a single lit mail carriage, smoke under the moon, strong rim light, subject on the right side of the frame",
+      "align": "left"
+    },
+    {
+      "text": "EL VAGÓN DEL CRIMEN",
+      "imagePrompt": "The interior of an empty 1920s railway mail carriage lit by a swinging oil lamp, scattered letters on the floor and an open empty strongbox, subject on the left side of the frame",
+      "align": "right"
+    },
+    {
+      "text": "MADRID–CÓRDOBA, 1924",
+      "imagePrompt": "A 1920s steam train arriving at dawn at an old Spanish railway station, steam and cold blue light, a closed dark mail carriage in the foreground, subject on the right side of the frame",
+      "align": "left"
+    }
+  ]
+}

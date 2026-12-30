@@ -1,0 +1,19 @@
+{
+  "options": [
+    {
+      "text": "NO HUBO BRUJAS",
+      "imagePrompt": "A seventeenth-century inquisitor in dark robes holding a single candle in a dark stone archive, piles of old documents around him, strong rim light, subject on the right side of the frame",
+      "align": "left"
+    },
+    {
+      "text": "LA CUEVA DEL AQUELARRE",
+      "imagePrompt": "The huge dark mouth of a limestone cave at night in green Basque hills, a full moon and mist, a faint glow inside the cave, subject on the left side of the frame",
+      "align": "right"
+    },
+    {
+      "text": "LOGROÑO, 1610",
+      "imagePrompt": "A crowded seventeenth-century Spanish city square with wooden stands and dark banners, distant smoke rising into a red sky, subject on the right side of the frame",
+      "align": "left"
+    }
+  ]
+}
