@@ -29,5 +29,8 @@
     "styleBibleEn": "modern graphic novel panel, bold black ink outlines, flat cel colours without gradients, strong hard shadows, limited palette of cobalt blue, off-white and black with one vivid yellow accent, expressive simplified faces, clean background, no paper texture, no speech bubbles, no text",
     "negative": "no gore, no blood, no corpses, no nudity, no photorealism, no text",
     "thumbnailBoost": "high contrast, bold silhouette, dramatic composition, single clear focal subject"
+  },
+  "shorts": {
+    "maxSeconds": 59
   }
 }
