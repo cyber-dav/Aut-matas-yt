@@ -1,0 +1,739 @@
+{
+  "title": "Ley 10 del poder: evita a los infelices",
+  "chapters": [
+    {
+      "title": "El vecino que nadie quería",
+      "firstSceneId": 1
+    },
+    {
+      "title": "Qué dice la décima ley",
+      "firstSceneId": 5
+    },
+    {
+      "title": "La bailarina y el rey",
+      "firstSceneId": 12
+    },
+    {
+      "title": "La ciudad que no podía parar de bailar",
+      "firstSceneId": 24
+    },
+    {
+      "title": "El hermano que se saltó la ley",
+      "firstSceneId": 36
+    },
+    {
+      "title": "¿Se contagia la tristeza?",
+      "firstSceneId": 48
+    },
+    {
+      "title": "La persona que se queda",
+      "firstSceneId": 62
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "El vecino que nadie quería",
+      "narration": "Arlés, sur de Francia, marzo de mil ochocientos ochenta y nueve. Unos treinta vecinos firman una petición para el alcalde. Quieren que saquen de su barrio a un hombre.",
+      "imagePrompt": "Group of angry 1880s French townspeople signing a paper on a table, one hand with a pen, yellow oil lamp, centered",
+      "reuseImageOf": null,
+      "onScreenText": "Arlés, 1889",
+      "camera": "zoom-in",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "El vecino que nadie quería",
+      "narration": "Es pobre, acaba de pasar por el hospital y lo llaman «el loco pelirrojo». La policía le cierra la casa.",
+      "imagePrompt": "Lonely 1880s man with straw hat and short orange beard, blue jacket, carrying a small suitcase down a village street, sad face, yellow house with closed shutters behind, centered",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 7.9,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "El vecino que nadie quería",
+      "narration": "Se llama Vincent van Gogh. [pausa] Y esos vecinos, sin saberlo, están cumpliendo una de las leyes del poder.",
+      "imagePrompt": "Portrait of a sad 1880s painter with short red beard and red hair, blue coat, looking at the viewer, plain yellow wall, centered",
+      "reuseImageOf": null,
+      "onScreenText": "Vincent van Gogh",
+      "camera": "zoom-out",
+      "estSeconds": 8.3,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "El vecino que nadie quería",
+      "narration": "La décima: evita a los infelices y a los desafortunados, porque su desgracia se contagia. ¿Es verdad? ¿O es la ley más cruel de todo el libro?",
+      "imagePrompt": "One lonely sad man sitting on a bench, centered, all other people in dark coats walk away with their backs turned, empty space around him, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": "Ley 10",
+      "camera": "pan-right",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "Qué dice la décima ley",
+      "narration": "Es la décima de Las cuarenta y ocho leyes del poder, de Robert Greene. Y esta vez no habla de vencer a un rival. Habla de a quién dejas sentarse a tu lado.",
+      "imagePrompt": "Two empty chairs side by side at a small table, one chair in yellow light, the other in black shadow, dark blue room",
+      "reuseImageOf": null,
+      "onScreenText": "Robert Greene, 1998",
+      "camera": "zoom-in",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "Qué dice la décima ley",
+      "narration": "La idea es sencilla: las emociones se pegan, como un resfriado. Quien vive instalado en el drama acaba metiéndote dentro. Y si intentas salvarlo, te hundes con él.",
+      "imagePrompt": "Close view of two men in deep dark blue water at night, one panicked man clinging to the shoulders of the other, only heads and arms above the waves, yellow moon",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.5,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "Qué dice la décima ley",
+      "narration": "Ojo con un matiz. Greene apunta sobre todo a quien se busca los problemas una y otra vez, y siempre encuentra a otro a quien culpar.",
+      "imagePrompt": "Angry man in a blue suit pointing a finger at the viewer, blaming face, close view, centered, plain yellow wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "Qué dice la décima ley",
+      "narration": "¿Cómo reconocerlo? Su consejo: no te quedes con lo que cuenta de sus desgracias. Mira el rastro que deja. Relaciones rotas, trabajos rotos, amigos que ya no están.",
+      "imagePrompt": "A person seen from behind walking down a long road, broken furniture and broken picture frames left behind on the ground, yellow dusk",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.5,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "Qué dice la décima ley",
+      "narration": "Seguro que ya has pensado en alguien. [pausa] Guárdate ese nombre. Al final del vídeo quizá lo veas de otra manera.",
+      "imagePrompt": "Close-up of a young woman's thoughtful face looking to the side, half in blue shadow, yellow window light, centered",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.8,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "Qué dice la décima ley",
+      "narration": "Vamos a ponerla a prueba con tres historias: una bailarina que hizo temblar un trono, una ciudad que no podía dejar de bailar y un pintor al que nadie quería de vecino.",
+      "imagePrompt": "Three objects on a dark blue table: an open black lace hand fan, a red medieval leather slipper, a wooden painter palette with yellow paint, still life",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "Qué dice la décima ley",
+      "narration": "Y después, con un estudio que siguió a unos dos mil adolescentes para averiguar una sola cosa: [pausa] si la tristeza se contagia de verdad.",
+      "imagePrompt": "Three objects on a dark blue table: an open black lace hand fan, a red medieval leather slipper, a wooden painter palette with yellow paint, still life",
+      "reuseImageOf": 10,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "La bailarina y el rey",
+      "narration": "Londres, junio de mil ochocientos cuarenta y tres. Debuta una bailarina española: Lola Montez. Solo hay un problema. [pausa] Ni es española ni se llama Lola.",
+      "imagePrompt": "Portrait of a proud 1840s spanish dancer woman with black hair and black lace mantilla, holding a black fan, theatre stage, yellow light, centered",
+      "reuseImageOf": null,
+      "onScreenText": "Lola Montez, 1843",
+      "camera": "pan-right",
+      "estSeconds": 12.1,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "La bailarina y el rey",
+      "narration": "Se llama Eliza Gilbert y nació en Irlanda. Alguien del público la reconoce, se monta el escándalo y su carrera en Inglaterra termina casi antes de empezar.",
+      "imagePrompt": "1840s theatre audience of gentlemen in top hats shouting and pointing from their seats, yellow gas lights",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "La bailarina y el rey",
+      "narration": "Así que cruza el mar. En París tiene un romance con Dujarier, el hombre fuerte de uno de los periódicos más leídos de Francia.",
+      "imagePrompt": "Romantic 1840s couple, gentleman with moustache and top hat, dark haired lady with bonnet and black dress, close view side by side, Paris night, gas lamp",
+      "reuseImageOf": null,
+      "onScreenText": "París, 1845",
+      "camera": "pan-left",
+      "estSeconds": 9.7,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "La bailarina y el rey",
+      "narration": "Una noche, en una fiesta, Dujarier bebe de más y discute con otro invitado. El otro lo reta a duelo. [pausa] Dujarier no vuelve a casa.",
+      "imagePrompt": "Two distant black silhouettes of 1840s gentlemen standing far apart in a snowy misty forest at dawn, yellow sun",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "La bailarina y el rey",
+      "narration": "Al año siguiente, Lola llega a Múnich. El rey Luis primero de Baviera tiene sesenta años y una gran debilidad por la belleza. [pausa] Cae rendido.",
+      "imagePrompt": "Portrait of a 60 year old 1840s nobleman in blue military uniform with medals, grey hair and thin moustache, amazed smile, palace room, no crown",
+      "reuseImageOf": null,
+      "onScreenText": "Múnich, 1846",
+      "camera": "pan-right",
+      "estSeconds": 11.2,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "La bailarina y el rey",
+      "narration": "Quiere hacerla condesa. Su gobierno se niega. ¿Y qué hace el rey? Se queda sin gobierno antes que sin Lola.",
+      "imagePrompt": "Row of empty blue velvet chairs around a long palace meeting table, one woman's black fan lying on the table, yellow candle light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.2,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "La bailarina y el rey",
+      "narration": "Un grupo de estudiantes le hace de guardia personal. Otros no la soportan. En febrero de mil ochocientos cuarenta y ocho chocan, y el rey toma una decisión increíble: [pausa] cierra la universidad.",
+      "imagePrompt": "1840s students in blue coats and caps fighting in a street before a big university building, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": "Febrero de 1848",
+      "camera": "pan-left",
+      "estSeconds": 15.2,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "La bailarina y el rey",
+      "narration": "Múnich estalla. A los dos días, el rey tiene que dar marcha atrás. Lola se va. Pero ya es tarde: en marzo, Luis primero renuncia a la corona.",
+      "imagePrompt": "A golden crown lying on an empty blue velvet throne, dark palace hall, one beam of yellow light, centered",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "La bailarina y el rey",
+      "narration": "Para Greene, caso cerrado. Lola es el foco de la infección. Y los hombres que quisieron ayudarla, sus víctimas.",
+      "imagePrompt": "Black silhouette of a woman in a wide 1840s dress holding a fan, long dark shadow stretching across a yellow floor towards small men in top hats",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "La bailarina y el rey",
+      "narration": "Pero miremos otra vez. A Dujarier no lo mató Lola. Lo mataron una noche de copas, un insulto y otro hombre con una pistola.",
+      "imagePrompt": "Overturned wine glasses and scattered playing cards on a dark blue table after a party, one yellow candle, close-up",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.5,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "La bailarina y el rey",
+      "narration": "Y en marzo de aquel año, media Europa estaba en plena revolución. El rey arrastraba protestas por la censura, por los impuestos y hasta por la cerveza. Cuando le exigieron ceder poder, prefirió marcharse.",
+      "imagePrompt": "19th century crowd with torches and barricade in a German city street at night, men in caps and coats shouting, blue flags, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "Marzo de 1848",
+      "camera": "pan-left",
+      "estSeconds": 15.7,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "La bailarina y el rey",
+      "narration": "Lola echó gasolina, sí. Pero la leña ya estaba allí. Y es muy cómodo llamar mala suerte [pausa] a la persona que tenías al lado cuando decidiste mal.",
+      "imagePrompt": "A pile of dry firewood burning with bright yellow flames at night, dark blue background, close-up",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "La ciudad que no podía parar de bailar",
+      "narration": "Segunda prueba. Estrasburgo, catorce de julio de mil quinientos dieciocho. Una mujer, la señora Troffea, sale a la calle y empieza a bailar. [pausa] No hay música.",
+      "imagePrompt": "Medieval peasant woman with white linen cap and long blue dress dancing and spinning alone, skirt flying, arms raised, medieval half-timbered street, centered",
+      "reuseImageOf": null,
+      "onScreenText": "Estrasburgo, 1518",
+      "camera": "pan-right",
+      "estSeconds": 12.5,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "La ciudad que no podía parar de bailar",
+      "narration": "Su marido le suplica que pare. No para. Al día siguiente sigue bailando. Y al otro, también.",
+      "imagePrompt": "Exhausted medieval woman with closed eyes and white headscarf dancing, close view, a worried husband reaching for her, centered, yellow evening sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 7.1,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "La ciudad que no podía parar de bailar",
+      "narration": "En pocos días ya son más de treinta. Una crónica habla de unos cuatrocientos en un mes. Y no parecen felices: bailan agotados, con los pies destrozados.",
+      "imagePrompt": "Crowd of medieval people dancing wildly with desperate faces in a medieval town square, arms raised, centered, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": "Unas 400 personas",
+      "camera": "pan-left",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "La ciudad que no podía parar de bailar",
+      "narration": "¿Qué harías tú? Los médicos de la ciudad dicen que tienen la sangre recalentada. Y recetan [pausa] bailar más.",
+      "imagePrompt": "Medieval doctor with grey beard, black robe and black hat raising one finger, serious face, centered, plain yellow wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "La ciudad que no podía parar de bailar",
+      "narration": "El ayuntamiento obedece. Abre salas, levanta escenarios y paga a músicos. Y claro: cada vez baila más gente.",
+      "imagePrompt": "Medieval musicians playing drum and flute on a wooden stage, people dancing around it, centered, dark blue evening, yellow lanterns",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.3,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "La ciudad que no podía parar de bailar",
+      "narration": "Parece la décima ley en carne viva. Los sanos miraban a los enfermos, [pausa] y acababan bailando con ellos.",
+      "imagePrompt": "Legs of many medieval peasants dancing in a circle, long skirts and worn leather shoes, cobblestones, low angle, long shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.3,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "La ciudad que no podía parar de bailar",
+      "narration": "Al final, las autoridades cambian de plan. Desmontan los escenarios, prohíben casi toda la música y llevan los casos más graves, a tres días en carro, hasta un santuario de san Vito.",
+      "imagePrompt": "Medieval wooden wagon full of tired people pulled by horses on a mountain road, small chapel on the hill far away, yellow sunrise",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 14.0,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "La ciudad que no podía parar de bailar",
+      "narration": "Allí les ponen zapatos rojos y rezan por ellos. Y a principios de septiembre, la plaga se apaga.",
+      "imagePrompt": "Two bright red slippers on grey stone floor, only red shoes, medieval, dark chapel, one ray of yellow light, close-up",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 7.4,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "La ciudad que no podía parar de bailar",
+      "narration": "¿Hubo muertos? Algunos relatos hablan de quince al día. Pero los documentos de la ciudad de aquel momento, al parecer, no los mencionan.",
+      "imagePrompt": "Old historian with glasses reading a big medieval manuscript in a dark library, yellow desk lamp, dark blue shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.5,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "La ciudad que no podía parar de bailar",
+      "narration": "¿Qué ocurrió? El historiador John Waller descarta un veneno y apunta a la mente. Venían de malas cosechas, hambre y enfermedades. Y creían que san Vito castigaba con el baile.",
+      "imagePrompt": "Close view of a thin hungry medieval mother and child looking at one empty wooden bowl on a bare table, sad faces, dark blue stone hut, one candle",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 13.5,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "La ciudad que no podía parar de bailar",
+      "narration": "Si tiene razón, ahí está la clave. Prendió en gente desesperada que ya creía en la maldición. [pausa] El contagio necesita terreno.",
+      "imagePrompt": "Small campfire flames spreading over dry yellow grass at night, close-up of burning grass, sparks in the air, dark blue sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.1,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "La ciudad que no podía parar de bailar",
+      "narration": "Así que medio punto para Greene. Apartar el foco ayudó. Pero fíjate en el otro medio: a los enfermos no los abandonaron. Los llevaron a donde creían que podían curarlos.",
+      "imagePrompt": "A medieval nun holding the hand of an exhausted woman lying on a straw bed, chapel, yellow candle light, blue shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 13.0,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "El hermano que se saltó la ley",
+      "narration": "Tercera prueba. Volvemos a Arlés. Vincent van Gogh parece justo lo que la ley te pide evitar: sin éxito, inestable y siempre sin dinero.",
+      "imagePrompt": "Van Gogh style small bedroom in Arles, simple wooden bed, two straw chairs, blue walls, small window, yellow blanket, wooden floor, 1889",
+      "reuseImageOf": null,
+      "onScreenText": "Arlés, 1889",
+      "camera": "pan-right",
+      "estSeconds": 10.5,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "El hermano que se saltó la ley",
+      "narration": "En diciembre ha sufrido una crisis muy grave. Cuando vuelve a casa, el barrio tiene miedo. Y llega la petición de los vecinos.",
+      "imagePrompt": "Two 1880s French village women in shawls and white caps gossiping behind their hands, close view, small yellow house behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.7,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "El hermano que se saltó la ley",
+      "narration": "Él se lo cuenta a su hermano en una carta: lo tienen encerrado bajo llave, sin que nadie haya demostrado que sea culpable de nada.",
+      "imagePrompt": "19th century man with red beard in a white shirt and dark waistcoat writing a letter by candle in a stone cell, small barred window, centered",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.0,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "El hermano que se saltó la ley",
+      "narration": "Ese hermano se llama Theo. Y lleva más de ocho años saltándose la décima ley.",
+      "imagePrompt": "Portrait of a 1880s young gentleman with short reddish moustache and thin beard, dark blue suit, kind tired eyes, art gallery behind, centered",
+      "reuseImageOf": null,
+      "onScreenText": "Theo van Gogh",
+      "camera": "zoom-out",
+      "estSeconds": 5.9,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "El hermano que se saltó la ley",
+      "narration": "Theo vende cuadros en París. Cada mes le manda dinero, unos ciento cincuenta francos, y también material para pintar. Y recibe cartas. Más de seiscientas.",
+      "imagePrompt": "Pile of old yellowed handwritten envelopes with wax seals tied with string, 19th century coins, inkwell, dark blue table",
+      "reuseImageOf": null,
+      "onScreenText": "Más de 600 cartas",
+      "camera": "pan-right",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "El hermano que se saltó la ley",
+      "narration": "Un experto en poder le habría dicho: suéltalo, que te va a arrastrar. [pausa] Theo no lo suelta.",
+      "imagePrompt": "Close-up of two hands holding each other tightly, one pulling the other up from darkness, yellow light, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 7.4,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "El hermano que se saltó la ley",
+      "narration": "En mayo, Vincent ingresa en un hospital psiquiátrico, en Saint-Rémy. Y allí, entre crisis y crisis, pinta La noche estrellada.",
+      "imagePrompt": "Painter with straw hat seen from behind painting at an easel at night, sky full of swirling blue clouds and huge glowing yellow stars, dark cypress tree, village below",
+      "reuseImageOf": null,
+      "onScreenText": "Saint-Rémy, 1889",
+      "camera": "pan-left",
+      "estSeconds": 9.7,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "El hermano que se saltó la ley",
+      "narration": "No es un cuento con final feliz. Vincent muere en julio de mil ochocientos noventa. Y Theo, seis meses después, con treinta y tres años.",
+      "imagePrompt": "Quiet village cemetery with a stone wall, green ivy covering two graves, wheat field and crows, yellow evening sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.5,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "El hermano que se saltó la ley",
+      "narration": "Greene podría decir: ¿lo ves? Contagio. Es verdad que la pena lo hundió. Pero Theo ya tenía mala salud, y murió de una enfermedad propia, no de la de su hermano.",
+      "imagePrompt": "Empty old wooden armchair with a black coat and a top hat left on it, dark 19th century room, rain on a small window, one candle",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.4,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "El hermano que se saltó la ley",
+      "narration": "Queda su viuda, Johanna. Veintiocho años, un bebé y una casa llena de cuadros que casi nadie quiere. Le aconsejan dejarlos en París. [pausa] Ella se los lleva.",
+      "imagePrompt": "1890s young widow with brown hair in a bun, dark dress, holding a baby, many framed paintings leaning on the wall behind, yellow light, centered",
+      "reuseImageOf": null,
+      "onScreenText": "Johanna van Gogh-Bonger",
+      "camera": "zoom-in",
+      "estSeconds": 12.2,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "El hermano que se saltó la ley",
+      "narration": "Los presta, los expone, publica las cartas. En mil novecientos cinco reúne en Ámsterdam más de cuatrocientas ochenta obras. Y el vecino al que nadie quería acaba siendo uno de los pintores más queridos del mundo.",
+      "imagePrompt": "Edwardian ladies with large hats and long dresses and gentlemen in top hats admiring big paintings of sunflowers in a museum, seen from behind",
+      "reuseImageOf": null,
+      "onScreenText": "Ámsterdam, 1905",
+      "camera": "pan-left",
+      "estSeconds": 16.3,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "El hermano que se saltó la ley",
+      "narration": "Treinta vecinos cumplieron la ley. Dos personas se la saltaron. [pausa] ¿En qué lista te gustaría estar?",
+      "imagePrompt": "A sheet of paper with a feather pen and an ink bottle on a dark blue table, yellow light, close-up",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "¿Y qué dice la ciencia? En parte, da la razón a Greene. El investigador Will Felps coló a un actor en grupos de cuatro personas. A veces hacía de vago, a veces de borde y a veces de pesimista hundido.",
+      "imagePrompt": "Four students at a table, one young man in the middle slumped with his head lying on his arms on the table, the other three look at him worried, blue office",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 15.4,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "Según sus resultados, esos grupos rendían entre un treinta y un cuarenta por ciento peor. Y los demás acababan imitando al actor.",
+      "imagePrompt": "Four tired young office workers around a table all slouching with bored faces, blue office, dim yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "Entre un 30 y un 40 % peor",
+      "camera": "zoom-in",
+      "estSeconds": 9.9,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "Pero un grupo resistió. ¿Qué tenía? A alguien que hacía preguntas, escuchaba a todos y desactivaba cada conflicto. Una sola persona [pausa] frenó el contagio.",
+      "imagePrompt": "A calm smiling young man leaning forward listening to colleagues at a table, yellow light on him, blue office, centered",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.2,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "¿Y en internet? En dos mil doce, Facebook ocultó parte de los mensajes alegres o tristes a casi setecientas mil personas. El ánimo se contagiaba, sí. [pausa] Pero una pizca: más o menos, una palabra de cada mil.",
+      "imagePrompt": "Hundreds of people in the dark each looking down at a glowing yellow phone, dark blue background, seen from above",
+      "reuseImageOf": null,
+      "onScreenText": "Facebook, 2012",
+      "camera": "zoom-out",
+      "estSeconds": 16.2,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "Y ahora, el estudio que te prometí. Unos dos mil adolescentes, observados durante meses, y modelos parecidos a los que se usan para seguir una epidemia.",
+      "imagePrompt": "A group of teenagers with backpacks standing in a school corridor, blue lockers, yellow window light, centered",
+      "reuseImageOf": null,
+      "onScreenText": "Unos 2.000 adolescentes",
+      "camera": "pan-right",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "¿El resultado? Tener amigos con depresión no aumentaba el riesgo de deprimirse. [pausa] La depresión no se contagiaba.",
+      "imagePrompt": "Two teenage friends sitting side by side on school steps, one sad with head down, the other with an arm around his shoulders, centered, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.1,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "Lo que sí se extendía era lo contrario. Con suficientes amigos con buen ánimo, la probabilidad de caer se reducía a la mitad. Y la de recuperarse se duplicaba.",
+      "imagePrompt": "Group of happy teenagers laughing together in a park, yellow sunlight, blue clothes, centered",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.2,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "Dicho de otra forma: tu amigo triste no es un virus. [pausa] Y tú puedes ser parte de lo que le ayude.",
+      "imagePrompt": "Two candles close together, one burning candle lighting the wick of the other, two hands, dark blue background, warm yellow glow, simple",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 7.8,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "Entonces, ¿por qué nos apartamos? En los años sesenta, el psicólogo Melvin Lerner hizo que un grupo de mujeres viera cómo otra recibía descargas. Eran falsas, pero ellas no lo sabían.",
+      "imagePrompt": "1960s young woman sitting in a chair, scared face, electrodes and wires on her arms, old electric machine with dials beside her, yellow laboratory light, centered",
+      "reuseImageOf": null,
+      "onScreenText": "Años sesenta",
+      "camera": "pan-right",
+      "estSeconds": 14.1,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "Cuando creían que iba a seguir sufriendo, muchas la valoraban peor. Nos tranquiliza pensar que quien sufre algo habrá hecho. [pausa] Porque así no nos tocará a nosotros.",
+      "imagePrompt": "1960s woman with short bob hair and crossed arms looking down with contempt, stern cold face, blue shadow, yellow background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 13.0,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "¿Qué hacemos entonces con esta ley? Uno: distingue a quien está mal de quien te hace daño. El primero necesita compañía. El segundo, un límite.",
+      "imagePrompt": "Close-up of a calm woman in a blue jacket showing the palm of one hand to the viewer, stop gesture, serious face, plain yellow background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.0,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "Dos: no mires cuánto se queja. Mira qué hace cuando le ayudas. Quien quiere salir, aunque sea despacio, se mueve.",
+      "imagePrompt": "A man climbing slowly up a long stone staircase from a dark blue pit towards yellow light, seen from behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.7,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "Tres: ayuda con medida. Puedes dar una tarde o una llamada, no tu vida entera. Y si la situación te supera, acompáñale a buscar ayuda profesional.",
+      "imagePrompt": "Two people talking at a small cafe table with two cups of coffee, one listens carefully, yellow window light, blue interior",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.2,
+      "sfx": null
+    },
+    {
+      "id": 61,
+      "chapter": "¿Se contagia la tristeza?",
+      "narration": "Y cuatro: rodéate también de gente que te dé calma y alegría. No para huir de los demás. Para tener algo que repartir.",
+      "imagePrompt": "Friends having dinner around a table outdoors at night, yellow string lights, dark blue sky, laughing",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.1,
+      "sfx": null
+    },
+    {
+      "id": 62,
+      "chapter": "La persona que se queda",
+      "narration": "¿Recuerdas el nombre que te pedí que guardaras? Hazte una pregunta: ¿esa persona te hace daño, [pausa] o solo te incomoda verla sufrir?",
+      "imagePrompt": "Hand holding a smartphone in the dark, glowing yellow blank screen, thumb hesitating, dark blue bedroom at night, close-up",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 63,
+      "chapter": "La persona que se queda",
+      "narration": "Porque algún día la mala racha será tuya. Y ese día querrás a tu lado a alguien que no haya leído esta ley. [pausa] O que la haya leído hasta el final.",
+      "imagePrompt": "One person holding a yellow umbrella over a sad person sitting on a bench in heavy rain, two people only, night street, dark blue, centered",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 64,
+      "chapter": "La persona que se queda",
+      "narration": "Cuéntame en los comentarios: ¿te alejaste de alguien para protegerte, o alguien se quedó contigo cuando nadie más lo hizo? Y suscríbete a Mental Growth para no perderte la ley once.",
+      "imagePrompt": "Two friends walking away together on a road, arm over the shoulder, only two people, big yellow sunrise, long shadows, blue hills",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 13.9,
+      "sfx": null
+    }
+  ]
+}

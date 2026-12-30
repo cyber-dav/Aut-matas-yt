@@ -1,0 +1,35 @@
+{
+  "options": [
+    {
+      "text": "NO PODÍAN|*PARAR*",
+      "imagePrompt": "Extreme close-up face of a terrified exhausted medieval woman with white linen cap, wide open eyes, sweat, mouth open, yellow background",
+      "align": "left",
+      "crop": {
+        "x": 0.55,
+        "y": 0.45,
+        "zoom": 1.0
+      }
+    },
+    {
+      "text": "SUS VECINOS|*LO ECHARON*",
+      "imagePrompt": "Ilustración de la escena 3",
+      "align": "right",
+      "scene": 3,
+      "crop": {
+        "x": 0.58,
+        "y": 0.4,
+        "zoom": 1.15
+      }
+    },
+    {
+      "text": "TE ESTÁ|*HUNDIENDO*",
+      "imagePrompt": "Extreme close-up of a scared man's face half sunk in dark blue water, a dark hand grabbing his shoulder, wide eyes looking at the viewer, yellow sky",
+      "align": "left",
+      "crop": {
+        "x": 0.62,
+        "y": 0.45,
+        "zoom": 1.0
+      }
+    }
+  ]
+}
