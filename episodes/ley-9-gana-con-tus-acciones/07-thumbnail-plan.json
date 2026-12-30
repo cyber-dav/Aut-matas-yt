@@ -1,0 +1,7 @@
+{
+  "options": [
+    { "text": "GANASTE.|AHORA|*TE ODIA*", "imagePrompt": "Ilustración de la escena 7", "align": "left", "scene": 7, "crop": { "x": 0.42, "y": 0.45, "zoom": 1.1 } },
+    { "text": "TENÍA|RAZÓN.|*AZOTADO*", "imagePrompt": "Ilustración de la escena 26", "align": "right", "scene": 26, "crop": { "x": 0.5, "y": 0.35, "zoom": 1.3 } },
+    { "text": "SE BEBIÓ|UNA|*BACTERIA*", "imagePrompt": "Ilustración de la escena 48", "align": "left", "scene": 48, "crop": { "x": 0.58, "y": 0.35, "zoom": 1.2 } }
+  ]
+}
