@@ -23,9 +23,11 @@ const mock = () => process.env.PIPELINE_MOCK === "1";
 const ThumbPlan = z.object({
   options: z.array(
     z.object({
-      text: z.string().describe("2–4 palabras en MAYÚSCULAS, gancho de curiosidad, p. ej. «¿ASESINO O MITO?»"),
+      text: z.string().describe("2–5 palabras en MAYÚSCULAS que abran una amenaza, una contradicción o un secreto. «|» separa líneas y la línea del golpe va entre asteriscos, p. ej. «TU JEFE|*TE ENVIDIA*»"),
       imagePrompt: z.string().describe("Escena en inglés, un único sujeto potente y reconocible, composición que deje un lateral libre para el texto"),
       align: z.enum(["left", "right"]).describe("Lado donde va el texto (el sujeto en el lado contrario)"),
+      scene: z.number().int().optional().describe("Escena cuya ilustración se reutiliza como fondo, en vez de generar otra"),
+      crop: z.object({ x: z.number(), y: z.number(), zoom: z.number(), flip: z.boolean().optional() }).optional().describe("Con scene: punto (0–1) de la ilustración que debe quedar centrado en el lado sin texto, y ampliación"),
     }),
   ),
 });
@@ -52,7 +54,7 @@ export const thumbnailsStage: Stage = {
         cfg,
         ThumbPlan,
         channelSystem(cfg),
-        `Propón 3 miniaturas MUY distintas entre sí para el vídeo «${file.title}». Deben funcionar en móvil: texto de 2–4 palabras (≤ 18 caracteres si es posible), sin repetir el título, que genere curiosidad sin mentir. Escenas disponibles como inspiración:\n${file.scenes.filter((s) => !s.reuseImageOf).slice(0, 40).map((s) => `- ${s.imagePrompt}`).join("\n")}\nDevuelve exactamente 3 opciones.`,
+        `Propón 3 miniaturas MUY distintas entre sí para el vídeo «${file.title}». Deben funcionar en móvil: texto de 2–5 palabras, sin repetir el título, que se entienda sin contexto, hable de «tú» o de un hecho chocante y no prometa nada que el vídeo no cuente. Marca siempre el golpe con asteriscos y separa las líneas con «|». Escenas disponibles como inspiración:\n${file.scenes.filter((s) => !s.reuseImageOf).slice(0, 40).map((s) => `- ${s.imagePrompt}`).join("\n")}\nDevuelve exactamente 3 opciones.`,
       );
       plan = res.value;
       cost.add("thumbnails", { provider: "anthropic", description: "propuestas de miniatura", quantity: res.usage.outputTokens, unit: "tok salida", usd: llmCostUsd(cfg, res.usage) });
@@ -60,8 +62,10 @@ export const thumbnailsStage: Stage = {
     const provider = getImageProvider(cfg);
     const files: Record<string, string> = {};
     for (const [i, o] of plan.options.slice(0, 3).entries()) {
-      const img = join(paths.thumbsDir, `bg-${i + 1}.png`);
-      if (ctx.force || !existsSync(img)) {
+      const img = o.scene ? paths.image(o.scene) : join(paths.thumbsDir, `bg-${i + 1}.png`);
+      if (o.scene) {
+        if (!existsSync(img)) throw new Error(`La miniatura ${i + 1} usa la ilustración de la escena ${o.scene}, que no existe`);
+      } else if (ctx.force || !existsSync(img)) {
         const { usd } = await provider.generate({ prompt: buildImagePrompt(cfg, o.imagePrompt, cfg.images.thumbnailBoost), width: 1280 * 1.5, height: 720 * 1.5 }, img);
         cost.add("thumbnails", { provider: provider.name, description: `fondo miniatura ${i + 1}`, quantity: 1, unit: "imagen", usd });
       }
@@ -70,7 +74,7 @@ export const thumbnailsStage: Stage = {
     const serveUrl = await bundleWith(join(paths.cacheDir, "public-thumbs"), files);
     for (const [i, o] of plan.options.slice(0, 3).entries()) {
       const out = join(paths.thumbsDir, `thumb-${i + 1}.jpg`);
-      await renderThumb({ serveUrl, out, props: { image: `thumb/bg-${i + 1}.png`, text: o.text, channelName: cfg.channel.name, theme: cfg.theme, align: o.align } });
+      await renderThumb({ serveUrl, out, props: { image: `thumb/bg-${i + 1}.png`, text: o.text, channelName: cfg.channel.name, theme: cfg.theme, align: o.align, crop: o.crop } });
     }
     writeJson(join(paths.thumbsDir, "thumbnails.json"), plan);
     log.ok(`3 miniaturas en 07-thumbnail/: ${plan.options.map((o) => `«${o.text}»`).join(", ")}`);

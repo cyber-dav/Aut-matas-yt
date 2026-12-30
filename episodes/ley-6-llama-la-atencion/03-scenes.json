@@ -1,0 +1,750 @@
+{
+  "title": "Ley 6 del poder: llama la atención",
+  "chapters": [
+    {
+      "title": "El hombre que quemó una maravilla",
+      "firstSceneId": 1
+    },
+    {
+      "title": "Qué dice la sexta ley",
+      "firstSceneId": 5
+    },
+    {
+      "title": "El hombre de los cinco ladrillos",
+      "firstSceneId": 12
+    },
+    {
+      "title": "Dalí se queda sin aire",
+      "firstSceneId": 25
+    },
+    {
+      "title": "Mata Hari, víctima de su personaje",
+      "firstSceneId": 38
+    },
+    {
+      "title": "Lo que dice la psicología",
+      "firstSceneId": 51
+    },
+    {
+      "title": "Que te miren o que te vean",
+      "firstSceneId": 63
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "El hombre que quemó una maravilla",
+      "narration": "Año trescientos cincuenta y seis antes de Cristo. Una noche de verano arde el templo de Artemisa, en Éfeso, una de las siete maravillas del mundo antiguo.",
+      "imagePrompt": "Ancient Greek temple with tall white columns burning at night, huge yellow flames, dark blue sky, small people silhouettes in front",
+      "reuseImageOf": null,
+      "onScreenText": "Éfeso, 356 a. C.",
+      "camera": "zoom-in",
+      "estSeconds": 12.1,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "El hombre que quemó una maravilla",
+      "narration": "Detienen al culpable y le preguntan por qué lo ha hecho. No es un enemigo. No quería robar. [pausa] Confiesa que quería ser famoso.",
+      "imagePrompt": "Portrait of one thin ancient Greek man with short dark beard and white tunic, strange proud smile, head and shoulders centered, burning Greek temple with columns behind, night",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "El hombre que quemó una maravilla",
+      "narration": "La ciudad busca el peor castigo para alguien así: además de ejecutarlo, prohíbe pronunciar su nombre. Para siempre. [pausa] Se llamaba Eróstrato.",
+      "imagePrompt": "Ancient Greek old man with grey beard and white toga holding one finger in front of his closed lips, silence, serious eyes, dark blue background, yellow torch light",
+      "reuseImageOf": null,
+      "onScreenText": "Eróstrato",
+      "camera": "zoom-out",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "El hombre que quemó una maravilla",
+      "narration": "Han pasado casi dos mil cuatrocientos años y lo acabas de oír. ¿Ganó él? Esa es la pregunta de la sexta ley del poder: llama la atención a cualquier precio.",
+      "imagePrompt": "One man standing on a dark theatre stage in a single bright yellow spotlight, seen from behind, dark blue empty seats",
+      "reuseImageOf": null,
+      "onScreenText": "Ley 6",
+      "camera": "pan-right",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "Qué dice la sexta ley",
+      "narration": "Es la sexta de Las cuarenta y ocho leyes del poder, de Robert Greene. Y parte de una idea dura: lo que no se ve, no cuenta.",
+      "imagePrompt": "One lonely faceless white silhouette of a man standing in the middle of a street, crowd in dark blue suits walking past, seen from the front",
+      "reuseImageOf": null,
+      "onScreenText": "Robert Greene, 1998",
+      "camera": "zoom-in",
+      "estSeconds": 9.7,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "Qué dice la sexta ley",
+      "narration": "Puedes ser el mejor en lo tuyo. Pero si nadie se entera, para el mundo es como si no existieras.",
+      "imagePrompt": "A lonely violinist playing in an empty subway corridor, people walking past without looking, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 7.6,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "Qué dice la sexta ley",
+      "narration": "Greene propone dos caminos. El primero es el escándalo: rodea tu nombre de algo llamativo, aunque te critiquen. Según él, mejor que te ataquen a que te ignoren.",
+      "imagePrompt": "A smiling woman in a bright yellow coat walking through a crowd of people in dark blue clothes who point at her",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.6,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "Qué dice la sexta ley",
+      "narration": "El segundo es el misterio. No lo cuentes todo. Deja huecos, y que la gente los rellene con su imaginación.",
+      "imagePrompt": "Portrait of a mysterious woman, her face half hidden behind a black fan, dark blue background, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.3,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "Qué dice la sexta ley",
+      "narration": "Hoy esta ley parece escrita para tu móvil. Quien grita más fuerte sale primero. Y quien trabaja en silencio se pregunta si está haciendo el tonto.",
+      "imagePrompt": "Over the shoulder view of a person in bed at night holding a smartphone with a bright glowing yellow screen, dark blue room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "Qué dice la sexta ley",
+      "narration": "Vamos a ponerla a prueba con tres personas que lo apostaron todo a que las miraran: un hombre con cinco ladrillos, un pintor dentro de una escafandra y una bailarina con un pasado inventado.",
+      "imagePrompt": "A small stack of five red bricks on a dark blue table, an old round brass diving helmet next to it, yellow silk cloth",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 15.0,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "Qué dice la sexta ley",
+      "narration": "A una, la atención la hizo rica. A otro casi lo asfixia. [pausa] Y a la tercera la ayudó a llegar hasta un pelotón de fusilamiento.",
+      "imagePrompt": "A small stack of five red bricks on a dark blue table, an old round brass diving helmet next to it, yellow silk cloth",
+      "reuseImageOf": 10,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "Nueva York, años cuarenta del siglo diecinueve. Phineas Taylor Barnum, al que ya conocimos en la quinta ley, tiene un museo y un problema: necesita que la gente entre.",
+      "imagePrompt": "Portrait of a confident 1840s showman with curly dark hair, clean shaven, top hat, yellow waistcoat, holding a cane, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "Nueva York, década de 1840",
+      "camera": "pan-right",
+      "estSeconds": 13.1,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "Un día se le presenta un hombre que busca trabajo. Barnum le da cinco ladrillos y unas instrucciones muy raras.",
+      "imagePrompt": "Close-up of two hands holding one red brick, 1840s blue coat sleeves, cobblestone street, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.7,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "Tiene que dejar uno en cada esquina, caminar de una a otra con el quinto en la mano y cambiarlo por el que encuentre. Una y otra vez.",
+      "imagePrompt": "A small pile of red bricks on a grey city sidewalk, 1840s people with top hats looking down at it, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.5,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "Y una norma por encima de todas: cara seria, y ni una palabra. Si le preguntan, que se haga el sordo.",
+      "imagePrompt": "Portrait of a very serious 1840s working man with cap and grey sideburns holding a red brick against his chest, yellow background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "En media hora hay quinientas personas mirándolo. ¿Qué hace? ¿Es una apuesta? ¿Está loco? Nadie lo sabe. Y nadie se va.",
+      "imagePrompt": "Big 1840s crowd in top hats and bonnets on a city street staring at something in the center, seen from above, horse carriages",
+      "reuseImageOf": null,
+      "onScreenText": "500 curiosos en media hora",
+      "camera": "pan-right",
+      "estSeconds": 9.3,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "Al final de cada hora, el hombre entra muy digno en el museo. Y cada vez, una docena de curiosos o más compra una entrada solo para seguirlo.",
+      "imagePrompt": "1840s people in top hats queueing at the doors of a big museum building with flags, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "Aquello duró varios días, hasta que un policía se quejó. La multitud ya no dejaba pasar por la acera.",
+      "imagePrompt": "1840s policeman with a tall hat raising his hand in front of a dense crowd on a street, dark blue coat, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "Fíjate en el truco. Barnum no gritó. No insultó a nadie. Puso delante de la gente una pregunta sin respuesta [pausa] y cobró por acercarse a ella.",
+      "imagePrompt": "A half open door in a dark blue wall with bright yellow light coming out, one curious man looking in, seen from behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "La curiosidad funciona como un picor. Cuando ves que falta una pieza, necesitas encontrarla. Es el misterio de Greene, con cinco ladrillos.",
+      "imagePrompt": "Close-up of a hand holding the last yellow puzzle piece over a dark blue puzzle with one hole",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "Pero Barnum también probó el otro camino. En mil ochocientos cuarenta y dos anuncia que va a enseñar una sirena auténtica.",
+      "imagePrompt": "Drawing of a mermaid with a long blue fish tail and long hair covering her body, sitting on a sea rock, yellow sun, elegant poster",
+      "reuseImageOf": null,
+      "onScreenText": "1842",
+      "camera": "zoom-in",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "Envía cartas falsas a los periódicos. Un socio suyo se hace pasar por científico. Y reparte diez mil folletos.",
+      "imagePrompt": "1840s man with round glasses and fake beard in front of a mirror, a bottle of glue and a wig on the table, yellow candle",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.7,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "La gente esperaba una belleza del mar. Lo que había en la vitrina era el torso de un mono joven cosido a la cola de un pez.",
+      "imagePrompt": "Shocked 1840s people in top hats and bonnets looking down into a glass display case, faces lit by yellow light, dark blue room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.7,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "El hombre de los cinco ladrillos",
+      "narration": "¿Se hundió por aquello? No. Pero su nombre quedó unido para siempre a la palabra engaño. La atención se la llevó entera. [pausa] La confianza, no tanto.",
+      "imagePrompt": "1840s showman in top hat standing alone, his shadow on the wall has a very long nose, yellow light, dark blue wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.2,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "Segunda prueba. Londres, uno de julio de mil novecientos treinta y seis. En la gran exposición surrealista, un pintor español está a punto de dar una conferencia. Es Salvador Dalí.",
+      "imagePrompt": "Portrait of one single man, slicked back black hair, long thin black moustache pointing upwards, wide open crazy eyes, dark suit, plain yellow background, centered",
+      "reuseImageOf": null,
+      "onScreenText": "Londres, 1936",
+      "camera": "zoom-in",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "Y aparece vestido de buzo. Traje completo, zapatos de plomo y un casco de metal atornillado. En una mano, un taco de billar. A su lado, dos galgos rusos.",
+      "imagePrompt": "Vintage 1930s hard hat diver, big round copper helmet with small round windows, brown canvas suit, two slim white greyhounds, theatre curtain behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "Quiere explicar que se va a sumergir en las profundidades de la mente humana. La imagen es perfecta. [pausa] Solo falla un detalle.",
+      "imagePrompt": "Diver in an old brass helmet sinking in deep dark blue water, a giant human face silhouette below, one yellow light beam",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "Dentro del casco no se le oye. Y cada vez le cuesta más respirar.",
+      "imagePrompt": "Old round copper diving helmet seen from the front, one round glass window, a frightened man's face with moustache inside, sweat drops, dark blue background, close-up",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 5.1,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "Dalí hace gestos. Suda. Se marea. Y el público está encantado. Creen que forma parte del espectáculo.",
+      "imagePrompt": "1930s elegant audience sitting in rows laughing and applauding, seen from the stage, yellow light, dark blue hall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.0,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "Al final, sus amigos consiguen abrirle el casco. Unos cuentan que con una llave inglesa; el propio Dalí hablaba de martillazos.",
+      "imagePrompt": "Close-up of a hand with a big steel wrench turning a bolt on a round copper diving helmet, 1930s, yellow light, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.0,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "Guarda esta imagen, porque es la mejor advertencia sobre esta ley: un hombre pidiendo ayuda [pausa] y una sala entera aplaudiendo.",
+      "imagePrompt": "1930s elegant audience sitting in rows laughing and applauding, seen from the stage, yellow light, dark blue hall",
+      "reuseImageOf": 29,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.5,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "Cuando te acostumbras a que todo en ti sea un espectáculo, nadie distingue cuándo hablas en serio.",
+      "imagePrompt": "A sad man taking off a smiling white theatre mask in front of a mirror, dark blue dressing room, yellow bulbs",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 7.7,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "Aun así, a Dalí la fama le funcionó. Escaparates, cine, televisión, anuncios. Pocos pintores han sido tan reconocibles.",
+      "imagePrompt": "One elegant man with a long thin upturned black moustache in a dark suit, seen from the front, white camera flashes around him, black silhouettes of photographers",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "Sus antiguos compañeros se burlaron. André Breton cambió de orden las letras de su nombre y lo llamó Avida Dollars, algo así como «ávido de dólares».",
+      "imagePrompt": "Yellow banknotes falling like rain on a man with a pointed upturned moustache, arms open, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "Avida Dollars",
+      "camera": "pan-left",
+      "estSeconds": 11.7,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "¿Se enfadó? Todo lo contrario. Dijo en televisión que aquel mote tenía algo de mágico, porque la lluvia de dólares no había parado.",
+      "imagePrompt": "Yellow banknotes falling like rain on a man with a pointed upturned moustache, arms open, dark blue background",
+      "reuseImageOf": 34,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.3,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "Parece una victoria total de la sexta ley. Pero mira el orden. Cinco años antes de la escafandra, Dalí ya había pintado los relojes blandos de La persistencia de la memoria.",
+      "imagePrompt": "Surreal melting soft yellow pocket watch draped over the edge of a table like melted cheese, empty blue desert behind, close-up",
+      "reuseImageOf": null,
+      "onScreenText": "1931",
+      "camera": "pan-right",
+      "estSeconds": 13.6,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "Dalí se queda sin aire",
+      "narration": "La escafandra hizo que lo miraran. Los cuadros hicieron que siguieran mirando. [pausa] La atención abre la puerta, pero no amuebla la casa.",
+      "imagePrompt": "An open door in the middle of an empty dark blue room, bright yellow light coming through, wide view",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.2,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "Tercera prueba, y la más triste. París, marzo de mil novecientos cinco. En el museo Guimet, ante un público selecto, debuta una bailarina llamada Mata Hari.",
+      "imagePrompt": "1905 dancer with dark hair, golden headdress and long flowing yellow veils, dancing in a museum hall with columns, elegant audience",
+      "reuseImageOf": null,
+      "onScreenText": "París, 1905",
+      "camera": "pan-left",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "Dice que es una princesa de Java. Que creció en un templo y que allí aprendió danzas sagradas. París se vuelve loco por ella.",
+      "imagePrompt": "Portrait of a 1905 woman with dark hair, golden jewelled headdress and long earrings, mysterious look, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "Mata Hari",
+      "camera": "zoom-out",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "Casi todo es mentira. Se llama Margaretha Zelle y nació en los Países Bajos. Se había casado con un militar y había vivido unos años en las Indias.",
+      "imagePrompt": "Portrait of a plain Dutch woman around 1900 with dark hair in a bun and white high collar blouse, windmill in the distance",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.6,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "Venía de un matrimonio roto y de perder a un hijo. Y en vez de contar esa historia, se inventó otra mejor. Es difícil no entenderla.",
+      "imagePrompt": "1900s woman in a dark dress sitting alone on a bed next to an open suitcase, small room, yellow window light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "Según Greene, no triunfó por ser la más guapa ni la mejor bailarina. Triunfó porque era un enigma. Cada vez que hablaba de su pasado, el pasado cambiaba.",
+      "imagePrompt": "A 1905 woman in front of three mirrors, each mirror shows her in a different costume, dark blue room, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "Pero el misterio se gasta. Salen imitadoras. Pasan los años. Y los contratos empiezan a desaparecer.",
+      "imagePrompt": "Empty old theatre with dusty red seats, a yellow veil lying on the stage floor, dark blue shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 7.9,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "Entonces llega la Primera Guerra Mundial. Y una mujer que viaja por Europa, tiene amantes militares y miente sobre quién es, deja de parecer fascinante. [pausa] Parece sospechosa.",
+      "imagePrompt": "1916 elegant woman with big hat and fur collar on a train platform at night, soldiers watching her, yellow lamps, steam",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 14.4,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "No era del todo inocente. Aceptó dinero alemán, y también trabajó para los franceses. Pero, según la alemana que la instruyó, hablaba demasiado para ser espía.",
+      "imagePrompt": "Two hands exchanging a thick envelope under a cafe table, 1910s sleeves, dark blue, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.5,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "En febrero de mil novecientos diecisiete la detienen en París. La acusan de causar la muerte de cincuenta mil soldados.",
+      "imagePrompt": "1917 woman in dark coat and hat walking between two French policemen in a long corridor, seen from behind, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "1917",
+      "camera": "pan-left",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "En el juicio, el personaje que la hizo famosa declara contra ella. Si mintió sobre su origen, ¿sobre qué más miente? La princesa de Java condena a Margaretha.",
+      "imagePrompt": "1917 courtroom, a lonely woman in a dark dress standing before three military judges, her huge shadow wears a dancer headdress",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.4,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "La fusilan el quince de octubre. Tenía cuarenta y un años. Muchos historiadores creen que fue un chivo expiatorio, una culpable cómoda para una guerra que iba mal.",
+      "imagePrompt": "Bare trees and an old stone castle wall at cold dawn, one yellow veil on the ground, mist, empty",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "Y el fiscal admitió más tarde que, con aquellas pruebas, no había [pausa] ni para castigar a un gato.",
+      "imagePrompt": "Old French prosecutor with grey moustache sitting alone at a desk with a few papers, ashamed look, a black cat beside him, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.2,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "Mata Hari, víctima de su personaje",
+      "narration": "Mata Hari controló su misterio mientras el público quería soñar. Cuando el público tuvo miedo, el misterio lo rellenaron otros.",
+      "imagePrompt": "A black silhouette of a woman in a hat, many pointing hands around her, yellow background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.0,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y la ciencia? ¿De verdad es mejor que hablen de ti, aunque sea mal? Unos investigadores estudiaron las críticas de doscientos cuarenta libros en un gran periódico.",
+      "imagePrompt": "A tall pile of old books and a folded blank newspaper on a dark blue desk, yellow reading lamp",
+      "reuseImageOf": null,
+      "onScreenText": "240 libros",
+      "camera": "zoom-out",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Con los autores famosos, una mala crítica bajaba las ventas alrededor de un quince por ciento. Lo normal.",
+      "imagePrompt": "Famous old writer in a suit looking down sadly at a newspaper, a big pile of unsold books behind him, dark blue",
+      "reuseImageOf": null,
+      "onScreenText": "15 % menos",
+      "camera": "pan-right",
+      "estSeconds": 8.3,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Pero con los desconocidos, una mala crítica las subía un cuarenta y cinco por ciento. [pausa] Con el tiempo se olvida que era mala y se recuerda que el libro existe.",
+      "imagePrompt": "Surprised young woman writer holding her book, a line of people waiting to buy it, bookshop, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "45 % más",
+      "camera": "zoom-in",
+      "estSeconds": 13.3,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Así que Greene acierta a medias. Si nadie te conoce, casi cualquier foco ayuda. Si ya tienes un nombre, el escándalo se paga.",
+      "imagePrompt": "Simple old balance scale on a table, a yellow star on the left plate, a black stone on the right plate, plain dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Segundo dato, y este contradice a la cuarta ley. En un estudio con treinta y tres grupos, a quien más hablaba lo elegían más como líder.",
+      "imagePrompt": "Young woman standing and talking with open hands to a group of colleagues sitting at a round table, yellow light, blue room",
+      "reuseImageOf": null,
+      "onScreenText": "33 grupos",
+      "camera": "zoom-out",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y contaba el tiempo que hablaba, más que su inteligencia o su experiencia con la tarea. Es injusto. Pero conviene saberlo si eres de los que se callan una buena idea.",
+      "imagePrompt": "Shy young man sitting in the corner of a meeting, a glowing yellow light bulb hidden under his jacket, others talking",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 13.1,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y tercero: llamar la atención da prestigio solo si parece una elección. En otra investigación, un profesor con barba y camiseta parecía tener más nivel que uno con corbata.",
+      "imagePrompt": "Bearded professor in a yellow t-shirt teaching in front of an elegant university classroom, relaxed, dark blue wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 13.5,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Cuando rompes la norma a propósito, transmites seguridad. Cuando suplicas que te miren, transmites lo contrario. El propio Greene lo avisa: el ansia se nota.",
+      "imagePrompt": "Angry man shouting into a big yellow megaphone, close-up side view, plain dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.4,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Entonces, ¿qué hacemos? Uno: haz visible tu trabajo. Cuenta en qué estás, enseña resultados, firma lo que es tuyo. Eso no es presumir.",
+      "imagePrompt": "Craftswoman opening the shutters of her small workshop to the street, yellow light coming out, people stopping to look, blue evening",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Dos: abre con una pregunta, no con un grito. Los ladrillos llenaron la calle sin una sola palabra.",
+      "imagePrompt": "One single red brick on an empty sidewalk under a yellow spotlight, dark blue night street",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 7.7,
+      "sfx": null
+    },
+    {
+      "id": 61,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Tres: ten algo detrás de la puerta. Antes de buscar el foco, pregúntate qué van a encontrar cuando lleguen.",
+      "imagePrompt": "Painter woman working alone on a big canvas in a studio full of finished paintings, yellow window light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.4,
+      "sfx": null
+    },
+    {
+      "id": 62,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y cuatro: elige un personaje que puedas mantener el peor día de tu vida. Exagera algo verdadero. No te inventes una princesa de Java.",
+      "imagePrompt": "A woman holding a golden theatre mask in her hand, looking at her own real face in a mirror, dark blue room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.5,
+      "sfx": null
+    },
+    {
+      "id": 63,
+      "chapter": "Que te miren o que te vean",
+      "narration": "Volvamos a Éfeso. Eróstrato consiguió que recordemos su nombre. Y es lo único que consiguió. No sabemos con certeza ni quién era.",
+      "imagePrompt": "Ruins of an ancient Greek temple, one single tall column standing in a green blue field, yellow sunrise",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 64,
+      "chapter": "Que te miren o que te vean",
+      "narration": "En cambio, el templo se volvió a levantar, todavía más grande. Destruir te da un minuto de atención. [pausa] Construir te da algo que enseñar cuando te miren.",
+      "imagePrompt": "Ancient Greek builders raising a huge white marble column with ropes and wooden cranes, bright yellow sun, blue sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.7,
+      "sfx": null
+    },
+    {
+      "id": 65,
+      "chapter": "Que te miren o que te vean",
+      "narration": "Que te miren es fácil. Que te vean es otra cosa. Cuéntame en los comentarios: ¿has perdido alguna oportunidad por no hacerte notar? Y suscríbete a Mental Growth para no perderte la séptima ley.",
+      "imagePrompt": "A person standing on a hill at sunrise with a small lantern, a few people walking up towards the yellow light, seen from behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 15.2,
+      "sfx": null
+    }
+  ]
+}
