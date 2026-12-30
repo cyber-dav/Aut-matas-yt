@@ -468,8 +468,19 @@
         "at": "2026-12-30T11:44:43.679Z"
       }
     ],
-    "voice": [],
-    "thumbnails": []
+    "voice": [
+      {
+        "provider": "qwen3",
+        "description": "TTS qwen3 (clon de assets/voice/mental-growth.wav) (62 escenas)",
+        "quantity": 9137,
+        "unit": "caracteres",
+        "usd": 0,
+        "at": "2026-12-30T13:12:14.530Z"
+      }
+    ],
+    "music": [],
+    "shorts": [],
+    "metadata": []
   },
   "totalUsd": 0
 }
