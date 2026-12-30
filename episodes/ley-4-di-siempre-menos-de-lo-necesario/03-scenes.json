@@ -1,0 +1,732 @@
+{
+  "title": "Ley 4 del poder: di siempre menos de lo necesario",
+  "chapters": [
+    {
+      "title": "El chiste de los 500 millones",
+      "firstSceneId": 1
+    },
+    {
+      "title": "Qué dice la cuarta ley",
+      "firstSceneId": 5
+    },
+    {
+      "title": "Coriolano: el héroe que no sabía callar",
+      "firstSceneId": 11
+    },
+    {
+      "title": "El rey que decía «ya veré»",
+      "firstSceneId": 23
+    },
+    {
+      "title": "La frase del condenado",
+      "firstSceneId": 30
+    },
+    {
+      "title": "Diez segundos y un imperio",
+      "firstSceneId": 38
+    },
+    {
+      "title": "Lo que dice la psicología",
+      "firstSceneId": 48
+    },
+    {
+      "title": "¿Qué callas y por qué?",
+      "firstSceneId": 61
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "El chiste de los 500 millones",
+      "narration": "Londres, veintitrés de abril de mil novecientos noventa y uno. Un empresario sube al escenario del Royal Albert Hall. Lo escuchan unas seis mil personas.",
+      "imagePrompt": "A businessman in a dark suit seen from behind on a stage, centered, facing a huge round theatre full of people, one yellow spotlight",
+      "reuseImageOf": null,
+      "onScreenText": "Londres, 23 de abril de 1991",
+      "camera": "zoom-in",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "El chiste de los 500 millones",
+      "narration": "Se llama Gerald Ratner. Tiene más de dos mil joyerías y ha hecho fortuna vendiendo barato. Hoy quiere caer bien. Y cuenta un chiste.",
+      "imagePrompt": "Portrait of a smiling 1990s businessman with dark hair, dark suit and yellow tie, speaking at a microphone, centered, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "Gerald Ratner",
+      "camera": "pan-left",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "El chiste de los 500 millones",
+      "narration": "Dice que la gente le pregunta cómo puede vender tan barata una licorera con seis copas y bandeja. Y responde: porque es una porquería. [pausa] La sala se ríe.",
+      "imagePrompt": "A crystal decanter with small glasses on a silver tray, centered on a dark table, hard yellow light from above",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "El chiste de los 500 millones",
+      "narration": "En pocos días, su empresa pierde en bolsa unos quinientos millones de libras. ¿Se puede arruinar un imperio por una frase de más? Es la cuarta ley: di siempre menos de lo necesario.",
+      "imagePrompt": "A closed jewellery shop at night with an empty dark window display, one yellow street lamp, wet street, nobody",
+      "reuseImageOf": null,
+      "onScreenText": "Ley 4",
+      "camera": "pan-right",
+      "estSeconds": 14.0,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "Qué dice la cuarta ley",
+      "narration": "Es la cuarta de Las cuarenta y ocho leyes del poder, de Robert Greene. Y quizá la más fácil de entender. Lo difícil es cumplirla.",
+      "imagePrompt": "An old closed book on a dark blue table, a yellow ribbon tied around it, hard shadows",
+      "reuseImageOf": null,
+      "onScreenText": "Robert Greene, 1998",
+      "camera": "zoom-in",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "Qué dice la cuarta ley",
+      "narration": "La idea es esta: cuanto más hablas, más corriente pareces y más fácil es que digas una tontería. Quien habla poco obliga a los demás a llenar el hueco.",
+      "imagePrompt": "A talkative man with wide open mouth on the left, a calm silent woman with closed lips on the right, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "Qué dice la cuarta ley",
+      "narration": "Y ante el silencio, casi todos hacemos lo mismo: nos ponemos nerviosos, damos explicaciones y acabamos contando lo que no queríamos contar.",
+      "imagePrompt": "A nervous man sweating at a table, seen from the front, a silent dark silhouette sitting opposite him, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "Qué dice la cuarta ley",
+      "narration": "Seguro que te ha pasado. Dices tu precio, el otro se calla, [pausa] y tú mismo te haces la rebaja.",
+      "imagePrompt": "A salesman with a worried smile holding a blank yellow price tag, a silent customer in a dark coat in front of him",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.1,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "Qué dice la cuarta ley",
+      "narration": "Hoy la ponemos a prueba con un héroe de Roma, el rey Sol, un poeta condenado a muerte y el hombre de las joyerías.",
+      "imagePrompt": "A Roman helmet, a golden crown, a white quill and a diamond ring in a row on a dark blue table, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "Qué dice la cuarta ley",
+      "narration": "Y después, con la psicología. Porque hay un experimento que le da la razón a Greene, y otro [pausa] que se la quita por completo.",
+      "imagePrompt": "A Roman helmet, a golden crown, a white quill and a diamond ring in a row on a dark blue table, yellow light",
+      "reuseImageOf": 9,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "Coriolano: el héroe que no sabía callar",
+      "narration": "Roma, hacia el año cuatrocientos noventa antes de Cristo. Cayo Marcio es el soldado más temido de la ciudad. Lo llaman Coriolano, por la ciudad que ayudó a conquistar.",
+      "imagePrompt": "Portrait of a fierce Roman warrior in bronze armour and dark blue cape, centered, burning yellow city behind him",
+      "reuseImageOf": null,
+      "onScreenText": "Roma, hacia 490 a. C.",
+      "camera": "zoom-out",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "Coriolano: el héroe que no sabía callar",
+      "narration": "Una advertencia: los relatos que tenemos se escribieron siglos después. Algunos historiadores dudan incluso de que existiera. Pero la historia que cuenta Plutarco sigue siendo una lección.",
+      "imagePrompt": "A broken marble statue head of a Roman man lying among old parchment scrolls, yellow light, dark blue shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "Coriolano: el héroe que no sabía callar",
+      "narration": "Coriolano quiere ser cónsul, el cargo más alto. Y la costumbre manda presentarse ante el pueblo con una ropa sencilla que deja ver las cicatrices.",
+      "imagePrompt": "A Roman man in a simple white toga standing in an ancient forum, scars on his arm, crowd looking at him with respect",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "Coriolano: el héroe que no sabía callar",
+      "narration": "No necesita discursos. Diecisiete años de batallas hablan por él. La gente mira esas heridas y se avergüenza de no votarle.",
+      "imagePrompt": "Close-up of a strong arm with old scars, white cloth, yellow sunlight, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "17 años de batallas",
+      "camera": "pan-left",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "Coriolano: el héroe que no sabía callar",
+      "narration": "Greene cuenta que entonces dio un discurso arrogante, y que por eso perdió la elección. Pero en Plutarco ocurre otra cosa.",
+      "imagePrompt": "An empty ancient Roman speaker's platform with columns, long black shadows, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "Coriolano: el héroe que no sabía callar",
+      "narration": "El día de la votación aparece rodeado de senadores. Y el pueblo se asusta: ¿qué hará con tanto poder alguien tan cercano a los ricos? [pausa] No le votan.",
+      "imagePrompt": "A proud Roman general walking surrounded by old senators in white togas, a worried crowd in blue shadow in front",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "Coriolano: el héroe que no sabía callar",
+      "narration": "Hasta ahí, casi no ha hablado. El desastre viene después. Porque Coriolano está furioso, y ahora sí abre la boca.",
+      "imagePrompt": "Close-up of a furious Roman man shouting, open mouth, black shadows, vivid yellow background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "Coriolano: el héroe que no sabía callar",
+      "narration": "Llega a Roma un gran cargamento de trigo. Hay hambre. Y él pide al Senado que no se lo entregue barato al pueblo, y que le quite sus representantes.",
+      "imagePrompt": "Sacks of wheat piled in an ancient Roman harbour, hungry people waiting behind a rope, wooden ship",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "Coriolano: el héroe que no sabía callar",
+      "narration": "El pueblo estalla. Los tribunos lo citan para que se explique. Esperan una disculpa. Bastaría con unas pocas palabras humildes.",
+      "imagePrompt": "An angry ancient Roman crowd raising fists in front of a marble temple with columns, dark blue sky, yellow torches",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "Coriolano: el héroe que no sabía callar",
+      "narration": "Plutarco describe lo que oyeron: más una acusación que una disculpa. Y cuenta que el tono de voz y la cara mostraban desprecio.",
+      "imagePrompt": "A Roman nobleman in white toga pointing his finger with contempt from high marble stairs, seen from below",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "Coriolano: el héroe que no sabía callar",
+      "narration": "Lo juzgan y lo destierran para siempre. Se une a los enemigos de Roma y marcha contra su propia ciudad. Solo las súplicas de su madre lo detienen.",
+      "imagePrompt": "An old Roman woman in dark veil kneeling before a warrior in armour, military tents behind, yellow dawn",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "Coriolano: el héroe que no sabía callar",
+      "narration": "¿Lo perdió por hablar? En parte. [pausa] Pero sus palabras no inventaron el desprecio. Solo lo dejaron a la vista de todos.",
+      "imagePrompt": "An old Roman woman in dark veil kneeling before a warrior in armour, military tents behind, yellow dawn",
+      "reuseImageOf": 21,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "El rey que decía «ya veré»",
+      "narration": "Segunda prueba, y el ejemplo contrario. Versalles, segunda mitad del siglo diecisiete. Luis catorce, el rey Sol, tiene fama de hablar poco.",
+      "imagePrompt": "Louis XIV with long dark curly wig and blue royal cape sitting silent on a golden armchair, centered, calm serious face",
+      "reuseImageOf": null,
+      "onScreenText": "Versalles, siglo XVII",
+      "camera": "zoom-out",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "El rey que decía «ya veré»",
+      "narration": "Según el propio palacio de Versalles, en los consejos se reunía con cinco o seis ministros. Escuchaba con atención, hablaba poco y siempre decidía él.",
+      "imagePrompt": "Five ministers in black seventeenth-century clothes arguing around a table, a silent king with long curly wig listening at the end",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "El rey que decía «ya veré»",
+      "narration": "Y cuando alguien le pedía un favor, solía contestar dos palabras: [pausa] ya veré.",
+      "imagePrompt": "Close-up of closed lips and chin of a man with long dark curly wig and white lace collar, one finger raised, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "«Ya veré»",
+      "camera": "zoom-in",
+      "estSeconds": 5.5,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "El rey que decía «ya veré»",
+      "narration": "Ni sí, ni no. El que pedía se marchaba sin saber qué pensaba el rey. Y quien no sabe qué piensas, intenta adivinarlo y procura no molestarte.",
+      "imagePrompt": "A worried courtier in a blue baroque coat walking away alone through a long hall of mirrors, yellow candlelight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "El rey que decía «ya veré»",
+      "narration": "Pero hay una anécdota deliciosa. Un oficial que había perdido un brazo en la guerra le pide una pensión. El rey responde lo de siempre: ya veré.",
+      "imagePrompt": "An old seventeenth-century officer with one empty sleeve pinned to his coat, holding his hat, in a palace hall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "El rey que decía «ya veré»",
+      "narration": "Y el oficial replica: majestad, si yo le hubiera dicho ya veré a mi general cuando me mandó a la batería, todavía tendría el brazo.",
+      "imagePrompt": "An old seventeenth-century officer with one empty sleeve pinned to his coat, holding his hat, in a palace hall",
+      "reuseImageOf": 27,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "El rey que decía «ya veré»",
+      "narration": "Según cuentan, el rey le dio la pensión allí mismo. [pausa] Fíjate: esta vez ganó el que habló. Pero dijo una sola frase, y era la justa.",
+      "imagePrompt": "A king's hand with lace cuff giving a yellow velvet purse to an old soldier's hand, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "La frase del condenado",
+      "narration": "Tercera prueba. San Petersburgo, julio de mil ochocientos veintiséis. Cinco hombres van a morir por rebelarse contra el zar Nicolás primero.",
+      "imagePrompt": "A fortress with a tall thin golden spire beside a wide river at dawn, dark blue sky, black birds",
+      "reuseImageOf": null,
+      "onScreenText": "San Petersburgo, julio de 1826",
+      "camera": "pan-left",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "La frase del condenado",
+      "narration": "Uno de ellos es poeta. Se llama Kondrati Riléyev. Cuando llega el momento, las cuerdas se rompen, y tres de los condenados caen vivos al suelo.",
+      "imagePrompt": "Portrait of a young 1820s Russian poet with dark hair, high white collar and black coat, centered, sad calm face, dawn light",
+      "reuseImageOf": null,
+      "onScreenText": "Kondrati Riléyev",
+      "camera": "zoom-out",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "La frase del condenado",
+      "narration": "Muchos creían que aquello era una señal del cielo y que merecía el perdón. Según Greene, Riléyev se levanta y se burla: en Rusia no saben ni fabricar una cuerda.",
+      "imagePrompt": "One broken old rope lying on wooden planks, centered, yellow dawn light, long black shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "La frase del condenado",
+      "narration": "El mensajero se lo cuenta al zar, que estaba a punto de firmar el indulto. Y el zar contesta: pues demostremos lo contrario. [pausa] Una frase brillante le cuesta la vida.",
+      "imagePrompt": "A hand with a white quill stopped above a blank paper on a desk, centered, blue uniform sleeve with gold buttons, one yellow candle",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "La frase del condenado",
+      "narration": "Es una historia perfecta. Demasiado perfecta. Porque los relatos de aquella mañana no se ponen de acuerdo.",
+      "imagePrompt": "A magnifying glass over old handwritten letters on a dark desk, centered, yellow lamp light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 7.2,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "La frase del condenado",
+      "narration": "Una versión pone la queja en boca de Riléyev. Otra se la atribuye a su compañero Muraviov, y dice que Riléyev guardó silencio.",
+      "imagePrompt": "Two young men in black 1820s coats standing side by side, one speaking, one silent with closed lips, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "La frase del condenado",
+      "narration": "Y las fuentes que hemos consultado no hablan de ningún indulto a punto de firmarse. Las cuerdas se cambiaron y la condena se cumplió esa misma mañana.",
+      "imagePrompt": "A line of Russian soldiers in long dark coats seen from behind at dawn, fog, yellow sun low",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "La frase del condenado",
+      "narration": "Piénsalo. El hombre que se ha hecho famoso por hablar demasiado [pausa] quizá no dijo nada.",
+      "imagePrompt": "Portrait of a young 1820s Russian poet with dark hair, high white collar and black coat, centered, sad calm face, dawn light",
+      "reuseImageOf": 31,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 6.4,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "Diez segundos y un imperio",
+      "narration": "Volvamos a Londres, porque del último caso sí hay grabación. Gerald Ratner heredó en mil novecientos ochenta y cuatro un negocio familiar con poco más de cien tiendas.",
+      "imagePrompt": "A small old family jewellery shop on a London street in the 1980s, warm yellow window, rainy blue evening",
+      "reuseImageOf": null,
+      "onScreenText": "1984",
+      "camera": "pan-left",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "Diez segundos y un imperio",
+      "narration": "En seis años pasó de dos mil. Vendía joyas a gente que nunca había entrado en una joyería. La mitad del mercado británico era suyo.",
+      "imagePrompt": "A busy 1980s shopping street full of people with shopping bags, bright yellow shop windows, blue sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "Diez segundos y un imperio",
+      "narration": "Para el gran discurso pidió consejo. Alguien leyó el borrador y le sugirió meter algún chiste. A la gente le gustan tus chistes, le dijo.",
+      "imagePrompt": "A businessman in shirt sleeves reading a sheet of paper at a desk, an adviser leaning over his shoulder, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "Diez segundos y un imperio",
+      "narration": "Y era verdad. Aquellas bromas las había contado antes, y siempre funcionaban. Así que añadió dos. La licorera [pausa] y los pendientes.",
+      "imagePrompt": "A pair of small golden earrings on dark blue velvet, centered, sparkling yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "Diez segundos y un imperio",
+      "narration": "De los pendientes dijo que costaban menos que un sándwich de gambas. Y que, probablemente, el sándwich duraría más.",
+      "imagePrompt": "A sandwich on a white plate next to a pair of small golden earrings, dark blue table, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.1,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "Diez segundos y un imperio",
+      "narration": "En la sala, risas. Pero también había periodistas. A la mañana siguiente, sus clientes leyeron en la prensa lo que el dueño pensaba de lo que les vendía.",
+      "imagePrompt": "A woman at a breakfast table reading a big newspaper, shocked face, hand on her earring, blue kitchen",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "Diez segundos y un imperio",
+      "narration": "Ese era el problema. No insultó a una licorera. Se rio, sin querer, de quien la había comprado con ilusión para regalarla.",
+      "imagePrompt": "A sad woman holding a small open gift box with a ring, sitting alone on a sofa, yellow lamp, blue room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "Diez segundos y un imperio",
+      "narration": "Los clientes dejaron de entrar. Cerraron cientos de tiendas. En noviembre de mil novecientos noventa y dos, lo echaron de su propia empresa.",
+      "imagePrompt": "A man in a suit carrying a cardboard box walking out of a glass office building in the rain, seen from behind",
+      "reuseImageOf": null,
+      "onScreenText": "Noviembre de 1992",
+      "camera": "zoom-in",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "Diez segundos y un imperio",
+      "narration": "Hasta le quitaron el apellido: el grupo pasó a llamarse Signet. Y en el Reino Unido, hacer un Ratner significa hundir tu propio negocio con una frase.",
+      "imagePrompt": "A worker on a ladder removing big blank letters from a shop front, blue evening, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "Diez segundos y un imperio",
+      "narration": "¿Fue solo la frase? No del todo. Había una crisis, y las deudas eran enormes. Pero fíjate en algo: [pausa] con decir gracias y sentarse, le habría bastado.",
+      "imagePrompt": "An empty stage with one lonely microphone under a yellow spotlight, dark blue theatre, empty seats",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y qué dice la ciencia? Primero, un punto para Greene. Unos investigadores mostraron anuncios de medicamentos a más de tres mil personas.",
+      "imagePrompt": "A white medicine bottle and yellow pills on a dark blue table, a giant shadow behind, hard light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Si el anuncio citaba solo los efectos graves, daba miedo. Si añadía otros leves, como la boca seca, [pausa] el medicamento parecía menos peligroso.",
+      "imagePrompt": "Brass balance scales, one big black stone on one plate, many tiny yellow pebbles on the other, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "Efecto de dilución",
+      "camera": "zoom-in",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Más información, menos impacto. Se llama efecto de dilución. Tu mejor argumento pierde fuerza cuando lo rodeas de otros cinco mediocres.",
+      "imagePrompt": "One bright yellow drop of ink falling into a big glass of dark blue water, centered, close-up",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Segundo punto para Greene: el silencio al negociar. En un estudio del MIT, los acuerdos que beneficiaban a los dos aparecían más a menudo justo después de una pausa de al menos tres segundos.",
+      "imagePrompt": "Two people in suits facing each other in silence across a table, a big round clock on the wall between them, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "3 segundos de silencio",
+      "camera": "zoom-out",
+      "estSeconds": 14.5,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y no porque el otro se asustara. Callar daba tiempo para pensar. Quien hacía la pausa dejaba de pelear y empezaba a buscar soluciones.",
+      "imagePrompt": "A calm woman in a blue suit with closed eyes thinking, centered, yellow light around her head, dark background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Ahora, la otra cara. En otro experimento, bastó un silencio de cuatro segundos en una conversación para que la gente se sintiera más rechazada. Y ni siquiera notaban la pausa.",
+      "imagePrompt": "A lonely young man at a dinner table between friends who look away, blue shadow over him, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": "4 segundos",
+      "camera": "zoom-in",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y viene el golpe más duro. Se formaron treinta y tres grupos de estudiantes para resolver una misión. Al terminar, eligieron a sus líderes.",
+      "imagePrompt": "A group of young students around a table with a big map, one of them standing and talking, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "33 grupos",
+      "camera": "pan-left",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿A quién votaron? A los que más habían hablado. Y la inteligencia no lo explicaba. [pausa] Pesaba el tiempo que ocupaban.",
+      "imagePrompt": "One person standing on a chair talking with open arms, a group of people looking up at him, long shadows, yellow background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Así que callar siempre no te da poder. En un grupo nuevo, puede volverte invisible. Un rey puede permitirse el silencio porque todos saben ya quién es.",
+      "imagePrompt": "A transparent ghostly man sitting at an office meeting table, other people talking and ignoring him, blue room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Entonces, ¿qué hacemos? Uno: di lo importante y para. Una razón buena vale más que seis regulares.",
+      "imagePrompt": "A single yellow arrow stuck in the centre of a round target, dark blue wall, hard shadow",
+      "reuseImageOf": null,
+      "onScreenText": "1. Una buena razón y para",
+      "camera": "zoom-in",
+      "estSeconds": 7.2,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Dos: cuando digas tu precio o tu propuesta, cuenta hasta tres en silencio. No te rebajes tú solo.",
+      "imagePrompt": "A confident woman in a suit sitting silently with hands folded on a table, centered, a white paper in front of her",
+      "reuseImageOf": null,
+      "onScreenText": "2. Cuenta hasta tres",
+      "camera": "pan-left",
+      "estSeconds": 7.7,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Tres: si no sabes qué decir, pregunta. En las citas rápidas, quienes hacían más preguntas sobre lo que el otro contaba gustaban más.",
+      "imagePrompt": "A man and a woman talking at a small cafe table, she leans forward listening with interest, yellow lamp, blue night",
+      "reuseImageOf": null,
+      "onScreenText": "3. Pregunta",
+      "camera": "zoom-out",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y cuatro: antes de hacer una broma, piensa en quién la va a pagar. Si es alguien que confía en ti, guárdatela.",
+      "imagePrompt": "A man at a microphone covering his own mouth with his hand, centered, yellow spotlight, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "4. ¿Quién paga la broma?",
+      "camera": "pan-right",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 61,
+      "chapter": "¿Qué callas y por qué?",
+      "narration": "Queda la pregunta incómoda. Hay silencios que son fuerza y silencios que son castigo. Dejar de hablar a alguien para que sufra no es poder. [pausa] Es crueldad.",
+      "imagePrompt": "Two people sitting back to back on a long bench, large empty space between them, blue dusk, thin yellow horizon",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 62,
+      "chapter": "¿Qué callas y por qué?",
+      "narration": "Decir menos no es esconderse. Es elegir. Que cada palabra que salga de tu boca merezca haber roto el silencio.",
+      "imagePrompt": "A person seen from behind on a mountain top in silence, looking at a huge yellow sun over a dark blue valley",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 63,
+      "chapter": "¿Qué callas y por qué?",
+      "narration": "Cuéntame en los comentarios: ¿qué frase te habría gustado no decir nunca? Y suscríbete a Mental Growth para no perderte la quinta ley.",
+      "imagePrompt": "A person seen from behind on a mountain top in silence, looking at a huge yellow sun over a dark blue valley",
+      "reuseImageOf": 62,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.8,
+      "sfx": null
+    }
+  ]
+}
