@@ -1,0 +1,445 @@
+{
+  "currency": "USD",
+  "note": "Estimación a partir de config/channel.json → pricing",
+  "stages": {
+    "voice": [
+      {
+        "provider": "qwen3",
+        "description": "TTS qwen3 (clon de assets/voice/narrador.wav) (67 escenas)",
+        "quantity": 8766,
+        "unit": "caracteres",
+        "usd": 0,
+        "at": "2026-12-30T00:19:59.183Z"
+      }
+    ],
+    "images": [
+      {
+        "provider": "local-sdxl",
+        "description": "escena 1",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:21:01.599Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 2",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:21:31.783Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 3",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:22:02.978Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 5",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:22:33.457Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 6",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:23:03.752Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 7",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:23:33.584Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 8",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:24:05.414Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 9",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:24:35.460Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 10",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:25:06.287Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 11",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:25:37.507Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 12",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:26:09.830Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 13",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:26:43.660Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 14",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:27:13.208Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 15",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:27:44.491Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 16",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:28:14.895Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 17",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:28:45.208Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 19",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:29:15.804Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 20",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:29:45.566Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 21",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:30:16.039Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 22",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:30:46.542Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 23",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:31:17.716Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 25",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:31:54.880Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 26",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:32:27.272Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 27",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:33:04.060Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 28",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:33:50.889Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 30",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:34:31.693Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 32",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:35:02.703Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 33",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:35:44.942Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 34",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:36:22.339Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 35",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:36:59.358Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 36",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:37:32.301Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 37",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:38:06.524Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 39",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:38:41.427Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 40",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:39:26.251Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 41",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:40:03.269Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 42",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:40:38.463Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 43",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:41:11.906Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 44",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:41:43.660Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 46",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:42:15.793Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 47",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:42:46.451Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 49",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:43:19.852Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 50",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:43:52.370Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 52",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:44:24.149Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 53",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:44:55.574Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 54",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:45:26.253Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 56",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:46:00.093Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 58",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:46:35.401Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 59",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:47:17.494Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 60",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:47:50.473Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 61",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:48:21.685Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 63",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:48:56.194Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 64",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:49:29.777Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 66",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T00:50:00.093Z"
+      }
+    ],
+    "music": [],
+    "thumbnails": []
+  },
+  "totalUsd": 0
+}
