@@ -447,8 +447,26 @@
         "unit": "imagen",
         "usd": 0,
         "at": "2026-12-30T13:13:02.322Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "fondo miniatura 2",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T13:13:30.345Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "fondo miniatura 3",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T13:13:58.421Z"
       }
-    ]
+    ],
+    "metadata": [],
+    "shorts": []
   },
   "totalUsd": 0
 }
