@@ -1,0 +1,19 @@
+{
+  "options": [
+    {
+      "text": "UN RUMOR|*TE DESTRUYE*",
+      "imagePrompt": "Extreme close-up of a frightened man's face, a hand whispering into his ear from the dark, yellow light, face on the right side",
+      "align": "left"
+    },
+    {
+      "text": "EDISON|JUGÓ|*SUCIO*",
+      "imagePrompt": "Extreme close-up of a sinister 1880s inventor with grey hair and bow tie, clean shaven, lit from below by a glowing yellow light bulb",
+      "align": "right"
+    },
+    {
+      "text": "DEJA DE|*DEFENDERTE*",
+      "imagePrompt": "Extreme close-up of a young woman's calm serious face looking at the viewer, many black pointing fingers around her, yellow background",
+      "align": "left"
+    }
+  ]
+}

@@ -77,4 +77,14 @@ export interface ThumbnailProps {
   theme?: Theme;
   /** Posición del texto. */
   align: "left" | "right";
+  /** Encuadre de una ilustración existente; si falta, la imagen ocupa todo el fondo. */
+  crop?: ThumbCrop;
+}
+
+/** Coloca el punto (x, y) de la ilustración (0–1) en el centro del lado libre de texto. */
+export interface ThumbCrop {
+  x: number;
+  y: number;
+  zoom: number;
+  flip?: boolean;
 }
