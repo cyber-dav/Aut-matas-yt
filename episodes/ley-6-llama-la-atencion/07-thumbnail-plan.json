@@ -1,0 +1,37 @@
+{
+  "options": [
+    {
+      "text": "TE ESTÁN|*IGNORANDO*",
+      "imagePrompt": "Ilustración de la escena 5",
+      "align": "left",
+      "scene": 5,
+      "crop": {
+        "x": 0.5,
+        "y": 0.4,
+        "zoom": 1.2
+      }
+    },
+    {
+      "text": "SE ASFIXIABA|*Y APLAUDÍAN*",
+      "imagePrompt": "Ilustración de la escena 28",
+      "align": "right",
+      "scene": 28,
+      "crop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1.0
+      }
+    },
+    {
+      "text": "LO QUEMÓ|PARA SER|*FAMOSO*",
+      "imagePrompt": "Ilustración de la escena 2",
+      "align": "left",
+      "scene": 2,
+      "crop": {
+        "x": 0.5,
+        "y": 0.4,
+        "zoom": 1.0
+      }
+    }
+  ]
+}
