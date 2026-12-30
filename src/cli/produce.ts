@@ -1,3 +1,4 @@
+import { spawnSync } from "node:child_process";
 import { Command } from "commander";
 import { existsSync } from "node:fs";
 import { episodePaths } from "../core/paths.js";
@@ -27,6 +28,17 @@ main(async () => {
   }
   requireKeys(keysFor(stages.map((s) => s.name), slug));
   const ctx = makeCtx(slug, { force: opts.force });
-  for (const stage of stages) await runStage(stage, ctx);
+  for (const [i, stage] of stages.entries()) {
+    await runStage(stage, ctx);
+    const rest = stages[i + 1];
+    if (stage.name === "render" && rest) {
+      // Tras el render, este proceso conserva mucha memoria (navegador y bundle de Remotion) y el
+      // modelo de imágenes de las miniaturas puede no caber. Las fases restantes van en un proceso nuevo.
+      const args = [...process.execArgv, process.argv[1], slug, "--from", rest.name, ...(opts.force ? ["--force"] : [])];
+      const r = spawnSync(process.execPath, args, { stdio: "inherit", env: process.env });
+      if (r.status !== 0) throw new Error(`Las fases posteriores al render fallaron (código ${r.status ?? r.signal}).`);
+      return;
+    }
+  }
   console.log(`\n✓ Episodio producido. Revisa episodes/${slug}/QA.md, 06-render/video.mp4, 07-thumbnail/, 08-metadata.md y 09-shorts/.`);
 });
