@@ -1,0 +1,739 @@
+{
+  "title": "Ley 5 del poder: defiende tu reputación",
+  "chapters": [
+    {
+      "title": "El hombre que venció con su nombre",
+      "firstSceneId": 1
+    },
+    {
+      "title": "Qué dice la quinta ley",
+      "firstSceneId": 5
+    },
+    {
+      "title": "La ciudad de las puertas abiertas",
+      "firstSceneId": 12
+    },
+    {
+      "title": "El museo que Barnum compró con notas",
+      "firstSceneId": 26
+    },
+    {
+      "title": "Edison contra Westinghouse",
+      "firstSceneId": 38
+    },
+    {
+      "title": "Lo que dice la psicología",
+      "firstSceneId": 49
+    },
+    {
+      "title": "Reputación o carácter",
+      "firstSceneId": 62
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "El hombre que venció con su nombre",
+      "narration": "China, año doscientos veintiocho. Un ejército enorme avanza hacia una ciudad casi vacía. Dentro quedan unos pocos soldados y un hombre famoso por no arriesgarse jamás.",
+      "imagePrompt": "Huge ancient Chinese army with long spears marching towards a small walled Chinese city, seen from behind, yellow dusk sky",
+      "reuseImageOf": null,
+      "onScreenText": "China, año 228",
+      "camera": "zoom-in",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "El hombre que venció con su nombre",
+      "narration": "Podría huir. Podría cerrar las puertas. Y, según cuenta la historia, hace lo contrario: manda abrirlas de par en par, sube a la muralla y se pone a tocar música.",
+      "imagePrompt": "One lone old Chinese sage with long black beard and white robe playing a guqin zither, sitting on an ancient Chinese stone wall, pagoda roof behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "El hombre que venció con su nombre",
+      "narration": "El general enemigo lo reconoce. Mira las puertas abiertas, las calles en silencio. [pausa] Y ordena la retirada. No lo ha vencido un ejército. Lo ha vencido un nombre.",
+      "imagePrompt": "Ancient Chinese general on a black horse, centered, close view, worried face, looking up, blue armour, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 14.1,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "El hombre que venció con su nombre",
+      "narration": "¿Puede tu reputación pelear por ti? Eso promete la quinta ley del poder: casi todo depende de tu reputación. Defiéndela con tu vida.",
+      "imagePrompt": "Portrait of a confident man in a dark suit looking straight ahead, half of his face in black shadow, plain yellow wall, centered",
+      "reuseImageOf": null,
+      "onScreenText": "Ley 5",
+      "camera": "pan-right",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "Qué dice la quinta ley",
+      "narration": "Es la quinta de Las cuarenta y ocho leyes del poder, de Robert Greene. Y parte de una idea: la gente no te trata por lo que eres. Te trata por lo que cree que eres.",
+      "imagePrompt": "A poor man in grey clothes looks into a large mirror, in the mirror he is a proud king with a golden crown, dark blue room",
+      "reuseImageOf": null,
+      "onScreenText": "Robert Greene, 1998",
+      "camera": "zoom-in",
+      "estSeconds": 17.0,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "Qué dice la quinta ley",
+      "narration": "Nadie tiene tiempo de conocerte a fondo. Así que usa un atajo: lo que ha oído de ti. Tu nombre entra en la habitación antes que tú.",
+      "imagePrompt": "A long black shadow of a man entering a bright room through an open door, people at a table turning their heads",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "Qué dice la quinta ley",
+      "narration": "De ahí salen tres consejos. El primero: hazte famoso por una sola cualidad, y que se note. Puntual, generoso, implacable.",
+      "imagePrompt": "One person in a yellow coat standing in a crowd of grey blue people, seen from above",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "Qué dice la quinta ley",
+      "narration": "El segundo: para los ataques antes de que crezcan. Y el tercero, el más oscuro: [pausa] si quieres hundir a un rival, siembra dudas sobre su nombre y deja que la gente haga el resto.",
+      "imagePrompt": "A hand dropping one drop of black ink into a glass of clear water, dark blue background, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 17.0,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "Qué dice la quinta ley",
+      "narration": "Seguro que lo has visto. Un rumor en el trabajo. Una captura de pantalla fuera de contexto. Y la duda ya está ahí.",
+      "imagePrompt": "Office workers whispering behind their hands, a lonely young woman walking past them, blue office",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "Qué dice la quinta ley",
+      "narration": "Vamos a ponerla a prueba con tres historias: un músico en una muralla, un hombre que consiguió un museo burlándose de sus rivales, y una campaña para manchar el apellido de otro.",
+      "imagePrompt": "Still life of a black top hat beside one glowing antique light bulb and a long wooden zither, dark blue table, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 15.1,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "Qué dice la quinta ley",
+      "narration": "Y con una pregunta que esta ley no resuelve: [pausa] ¿qué pasa cuando defenderte te hunde más?",
+      "imagePrompt": "Still life of a black top hat beside one glowing antique light bulb and a long wooden zither, dark blue table, yellow light",
+      "reuseImageOf": 10,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "Volvamos a la muralla. El hombre se llama Zhuge Liang. Es el primer ministro del reino de Shu, y lo apodan el Dragón Dormido.",
+      "imagePrompt": "Portrait of a young ancient Chinese strategist with long black hair in a topknot, thin black beard, white robe, holding a white feather fan, calm smile",
+      "reuseImageOf": null,
+      "onScreenText": "Zhuge Liang",
+      "camera": "pan-right",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "Su fama es la de un estratega muy prudente. Alguien que, cuando parece débil, seguro que esconde algo.",
+      "imagePrompt": "Ancient Chinese general thinking alone in his tent at night, candle light, hand on his chin, map scroll on the table",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "En la novela más célebre sobre aquella época, le quedan dos mil quinientos hombres. Enfrente vienen ciento cincuenta mil, al mando de Sima Yi, su gran rival.",
+      "imagePrompt": "A sea of ancient Chinese soldiers with spears filling a valley, a tiny walled city far away on a hill",
+      "reuseImageOf": null,
+      "onScreenText": "2.500 contra 150.000",
+      "camera": "pan-left",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "Zhuge Liang esconde las banderas y ordena silencio. Unos soldados, vestidos de vecinos, barren la calle. Él se sienta en lo alto con dos muchachos y una cítara.",
+      "imagePrompt": "Two ancient Chinese peasants sweeping the ground with straw brooms before a huge open wooden city gate, empty silent street, pagoda roof, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "Sima Yi piensa: este hombre nunca se arriesga. Si la puerta está abierta, es que hay una trampa. [pausa] Y se marcha.",
+      "imagePrompt": "Ancient Chinese army retreating with horses across a dusty plain, seen from behind, big yellow sunset",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "Es la quinta ley en estado puro. Años de fama prudente le compran un solo farol. Y el farol funciona.",
+      "imagePrompt": "A poker player with face hidden in shadow holding two playing cards face down close to his chest, dark blue room, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "Solo hay un problema. [pausa] Que casi seguro no ocurrió nunca.",
+      "imagePrompt": "A poker player with face hidden in shadow holding two playing cards face down close to his chest, dark blue room, yellow lamp",
+      "reuseImageOf": 17,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 5.6,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "En el siglo quinto, un historiador llamado Pei Songzhi ya desmontó una versión anterior del relato. Según las crónicas, en esas fechas Sima Yi ni siquiera estaba destinado en ese frente.",
+      "imagePrompt": "Ancient Chinese historian with white beard sitting on the floor among piles of bamboo scrolls, holding a writing brush, night, one candle, wide view",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 14.6,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "Y un profesor actual, Yi Zhongtian, añade preguntas de sentido común. ¿Por qué no mandó exploradores? ¿Por qué no rodeó la ciudad y esperó?",
+      "imagePrompt": "Two ancient Chinese horsemen on a hill at night watching a distant Chinese walled city with pagoda roofs, one big yellow moon",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "Piénsalo. La fama de Zhuge Liang es tan grande que, después de muerto, le inventan victorias. La reputación no solo gana batallas. [pausa] También las escribe.",
+      "imagePrompt": "Crowd of people with yellow lanterns seen from behind in front of an ancient Chinese temple with pagoda roof at night, dark blue sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.7,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "Y lo que sí está documentado es casi mejor que la leyenda. Ese mismo año, doscientos veintiocho, Zhuge Liang sufre una derrota muy seria en un lugar llamado Jieting.",
+      "imagePrompt": "Broken ancient spears and a torn blue flag on an empty misty hill, yellow dawn",
+      "reuseImageOf": null,
+      "onScreenText": "Jieting, 228",
+      "camera": "pan-left",
+      "estSeconds": 13.7,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "Un oficial, Ma Su, no siguió sus instrucciones. Se pierde una posición clave, y todo el ejército tiene que retirarse.",
+      "imagePrompt": "Ancient Chinese soldiers trapped on top of a rocky mountain, thousands of enemy tents around the base",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "Podía echarle toda la culpa al oficial. Lo castigó con mucha dureza, sí. Pero además pidió un castigo para sí mismo: que lo rebajaran tres grados.",
+      "imagePrompt": "Ancient Chinese minister in white robe kneeling alone on a palace floor, his black hat on the ground before him",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "La ciudad de las puertas abiertas",
+      "narration": "La rebaja fue casi simbólica: siguió dirigiendo el gobierno. No defendió su nombre negando el error. Lo defendió [pausa] poniéndole su firma.",
+      "imagePrompt": "Close-up of a hand pressing a carved stone seal on white paper, yellow ink mark, dark blue table",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "El museo que Barnum compró con notas",
+      "narration": "Segunda prueba. Nueva York, mil ochocientos cuarenta y uno. Phineas Taylor Barnum tiene treinta y un años, mucho descaro y ningún dinero. Y quiere comprar un museo.",
+      "imagePrompt": "Portrait of a confident 1840s showman with curly dark hair, top hat and yellow waistcoat, clean shaven, city street behind",
+      "reuseImageOf": null,
+      "onScreenText": "Nueva York, 1841",
+      "camera": "pan-left",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "El museo que Barnum compró con notas",
+      "narration": "No uno cualquiera: el Museo Americano, en pleno Broadway. Negocia con el administrador y acuerdan un precio: doce mil dólares, a plazos.",
+      "imagePrompt": "Large 1840s museum building on a New York street corner, horse carriages, flags on the roof, blue sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "El museo que Barnum compró con notas",
+      "narration": "Pero el vendedor cambia de idea. La empresa de un museo rival, el de Peale, le ofrece quince mil. Y ya ha dejado mil de señal.",
+      "imagePrompt": "Two 1840s businessmen in top hats exchanging a bag of coins over a desk, a yellow oil lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "El museo que Barnum compró con notas",
+      "narration": "Barnum sospecha que el plan de esa empresa es vender acciones, no llevar un museo. Y ahí encuentra su punto débil: [pausa] quien vende acciones vive de la confianza.",
+      "imagePrompt": "Worried 1840s banker with grey whiskers sitting at a desk behind a pile of unsold blank papers, empty office, yellow oil lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 14.1,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "El museo que Barnum compró con notas",
+      "narration": "Así que visita las redacciones y empieza a publicar notas burlonas. Compara a los directivos con banqueros arruinados que enseñan monos disecados.",
+      "imagePrompt": "1840s newspaper office, a man in a top hat laughing next to a printing press, centered, papers flying in the air",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "El museo que Barnum compró con notas",
+      "narration": "Las acciones no despegan. Los directivos le ofrecen un empleo si deja de escribir. Barnum acepta con una sonrisa, y ellos se relajan. [pausa] Demasiado.",
+      "imagePrompt": "Close-up of two 1840s men in top hats shaking hands, the young one smiles slyly, the old one trusts him, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.2,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "El museo que Barnum compró con notas",
+      "narration": "No pagan en la fecha acordada, el veintiséis de diciembre. Al día siguiente, antes de las dos de la tarde, el museo ya es de Barnum.",
+      "imagePrompt": "A young man in a black top hat and blue coat standing at the open doors of a grand museum, arms open, triumphant smile, centered",
+      "reuseImageOf": null,
+      "onScreenText": "27 de diciembre de 1841",
+      "camera": "pan-right",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "El museo que Barnum compró con notas",
+      "narration": "¿Su primer acto como dueño? Escribir a esos mismos directivos para anunciarles que tienen entrada gratis. [pausa] Hasta nuevo aviso.",
+      "imagePrompt": "Furious old Victorian gentleman with white sideburns and top hat reading a small letter, red face, dark blue background, centered",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.9,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "El museo que Barnum compró con notas",
+      "narration": "Luego va a por el museo de Peale, que presume de ser más científico y ofrece sesiones de hipnosis. Barnum monta una parodia con una chica que finge estar en trance.",
+      "imagePrompt": "Victorian young woman in a white dress asleep in an armchair on a theatre stage, a hypnotist hand holding a swinging golden pocket watch before her",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 14.6,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "El museo que Barnum compró con notas",
+      "narration": "El público se ríe. Y cuando algo da risa, cuesta volver a tomarlo en serio. En mil ochocientos cuarenta y tres, la colección de Peale acaba en manos de... [pausa] Barnum.",
+      "imagePrompt": "Victorian young woman in a white dress asleep in an armchair on a theatre stage, a hypnotist hand holding a swinging golden pocket watch before her",
+      "reuseImageOf": 34,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 15.1,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "El museo que Barnum compró con notas",
+      "narration": "Punto para Greene. ¿O no? Fíjate en dos detalles. El primero: el museo de Peale ya arrastraba deudas desde la crisis de mil ochocientos treinta y siete.",
+      "imagePrompt": "Dark abandoned 1840s museum room, a stuffed owl under a glass dome covered with cobwebs, one candle, wide view",
+      "reuseImageOf": null,
+      "onScreenText": "La crisis de 1837",
+      "camera": "pan-right",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "El museo que Barnum compró con notas",
+      "narration": "Y el segundo: buena parte de esta historia la conocemos porque la contó el propio Barnum, en su autobiografía. [pausa] Un hombre que vivía de exagerar.",
+      "imagePrompt": "1840s showman in a top hat writing in a big book at a desk with a sly smile, yellow lamp, giant shadow behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.7,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "Edison contra Westinghouse",
+      "narration": "Tercera prueba. Estados Unidos, mil ochocientos ochenta y ocho. Pocos nombres brillan tanto como el de Thomas Edison, el hombre de la bombilla.",
+      "imagePrompt": "Portrait of a 40 year old Victorian inventor, smooth shaved face, short dark greying hair combed to the side, black coat, holding a glowing yellow light bulb",
+      "reuseImageOf": null,
+      "onScreenText": "Thomas Edison, 1888",
+      "camera": "pan-left",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "Edison contra Westinghouse",
+      "narration": "Su empresa vende corriente continua. Su rival, George Westinghouse, tiene un sistema que llega mucho más lejos: la corriente alterna.",
+      "imagePrompt": "Portrait of a 1880s industrialist with a big thick moustache and sideburns, black suit, electric generator behind him",
+      "reuseImageOf": null,
+      "onScreenText": "George Westinghouse",
+      "camera": "zoom-out",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "Edison contra Westinghouse",
+      "narration": "La empresa de Edison ataca donde más duele: el miedo. En febrero publica un folleto de ochenta y cuatro páginas. Lo titula «Una advertencia».",
+      "imagePrompt": "A frightened 1880s crowd in the street looking up at a dark tangle of electric wires with yellow sparks",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "Edison contra Westinghouse",
+      "narration": "Ese verano, un ingeniero llamado Harold Brown hace demostraciones públicas para probar que la alterna es mortal. En teoría, actúa por su cuenta.",
+      "imagePrompt": "Victorian engineer with a short beard on a theatre stage pointing at a big electric generator with yellow sparks, audience seen from behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "Edison contra Westinghouse",
+      "narration": "Y algo de razón tenía: aquel año hubo accidentes graves con los cables de Nueva York. Pero la campaña apuntaba a una empresa concreta: Westinghouse.",
+      "imagePrompt": "Looking up at a tall wooden pole overloaded with hundreds of tangled black electric wires, winter night sky, old brick houses, one yellow spark",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "Edison contra Westinghouse",
+      "narration": "Cuando el estado de Nueva York adopta la electricidad para ejecutar a los condenados, la prensa discute cómo llamarlo. Una de las propuestas [pausa] es convertir el apellido Westinghouse en un verbo.",
+      "imagePrompt": "An empty wooden chair in a dark prison room, one beam of yellow light from a small barred window",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 15.5,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "Edison contra Westinghouse",
+      "narration": "Cuesta imaginar un ataque más cruel a un nombre. Y entonces, en agosto de mil ochocientos ochenta y nueve, un periódico publica unas cartas robadas del despacho de Brown.",
+      "imagePrompt": "Bundle of old envelopes tied with a yellow ribbon inside an open wooden desk drawer, a black gloved hand reaching for them, lantern light, close-up",
+      "reuseImageOf": null,
+      "onScreenText": "Agosto de 1889",
+      "camera": "pan-right",
+      "estSeconds": 13.7,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "Edison contra Westinghouse",
+      "narration": "El experto independiente no parecía tan independiente. Según las cartas, había cobrado cinco mil dólares de la empresa de Edison. [pausa] Él siempre negó estar a sus órdenes.",
+      "imagePrompt": "Victorian gentleman in a black suit hiding his face behind his black hat, reporters pointing at him, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 13.7,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "Edison contra Westinghouse",
+      "narration": "¿Y el mercado? Siguió mirando los hechos. En mil ochocientos noventa y dos, la compañía de Edison se fusiona y nace General Electric. El apellido Edison desaparece del nombre.",
+      "imagePrompt": "Two workers on ladders removing a big blank yellow sign from an old brick factory facade, blue sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 13.7,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "Edison contra Westinghouse",
+      "narration": "Un año después, Westinghouse ilumina la Exposición Universal de Chicago. Y después lleva la electricidad del Niágara a la ciudad de Búfalo.",
+      "imagePrompt": "1893 world's fair at night, white classical palaces covered with thousands of yellow lights reflected in a lagoon",
+      "reuseImageOf": null,
+      "onScreenText": "Chicago, 1893",
+      "camera": "zoom-out",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "Edison contra Westinghouse",
+      "narration": "El ataque asustó y dio titulares. Pero no pudo contra algo que funcionaba mejor. Y parte del barro se quedó en las manos de quien lo lanzó.",
+      "imagePrompt": "A gentleman in a white shirt looking down at his own two hands dripping with black mud, yellow background, close-up",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y qué dice la ciencia? Que la reputación vale dinero, literalmente. Unos investigadores vendieron postales antiguas en internet, con una cuenta veterana y con otras recién creadas.",
+      "imagePrompt": "Old vintage postcards and a laptop computer on a dark blue desk, yellow desk lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Mismo vendedor, lotes equivalentes. Por comprar a la cuenta con buena fama, la gente estaba dispuesta a pagar un ocho por ciento más.",
+      "imagePrompt": "Two identical wrapped parcels side by side on a table, one with a shining yellow ribbon, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "8 % más",
+      "camera": "pan-left",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Un buen nombre es un tesoro. Pero también exageramos cuánto nos miran. En otro experimento, unos estudiantes entraban en una sala con una camiseta que les daba vergüenza.",
+      "imagePrompt": "One embarrassed young man standing, wearing a bright yellow t-shirt, everybody else wears dark blue and looks down at papers, classroom",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Calculaban que casi la mitad de los presentes se había fijado en ella. [pausa] En realidad, se fijó menos de una cuarta parte.",
+      "imagePrompt": "One embarrassed young man standing, wearing a bright yellow t-shirt, everybody else wears dark blue and looks down at papers, classroom",
+      "reuseImageOf": 51,
+      "onScreenText": "46 % frente a 23 %",
+      "camera": "pan-right",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Por eso, a veces, defenderse sale peor. En dos mil tres, la cantante Barbra Streisand reclama cincuenta millones de dólares porque su casa aparece en una web de fotos de la costa de California.",
+      "imagePrompt": "A big white villa on a cliff above the blue ocean, seen from the air, centered, yellow sun",
+      "reuseImageOf": null,
+      "onScreenText": "California, 2003",
+      "camera": "zoom-in",
+      "estSeconds": 16.1,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Antes de la demanda, esa foto se había descargado seis veces. Y dos de ellas eran de sus propios abogados. En el mes siguiente, la web recibió más de cuatrocientas veinte mil visitas.",
+      "imagePrompt": "A huge crowd of people holding up glowing phones at night, centered, yellow light, dark blue sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 15.6,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Perdió el caso y tuvo que pagar los gastos legales del fotógrafo. Hoy, intentar tapar algo y conseguir que lo vea todo el mundo se llama efecto Streisand.",
+      "imagePrompt": "A woman holding up a small dark blanket in front of a huge blinding yellow sun, light rays escaping on all sides, seen from behind, centered",
+      "reuseImageOf": null,
+      "onScreenText": "Efecto Streisand",
+      "camera": "zoom-out",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y si el fallo es real? Un estudio comparó pedir perdón con negarlo todo. Si era un error de competencia, disculparse reparaba mejor la confianza. Justo lo que hizo Zhuge Liang.",
+      "imagePrompt": "A young woman in a blue suit standing with her hand on her heart, speaking to three seated colleagues, modern office, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 14.6,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Pero si la acusación era de falta de honradez, funcionaba mejor negarla. Eso no es un permiso para mentir. Es un aviso: [pausa] un error se perdona. Una trampa, mucho menos.",
+      "imagePrompt": "A cracked blue porcelain vase repaired with golden yellow lines on a dark table, one missing piece beside it",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 15.1,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Entonces, ¿qué hacemos? Uno: elige por qué quieres que te recuerden, y demuéstralo en cosas pequeñas. La fama de cumplir se gana cuando nadie aplaude.",
+      "imagePrompt": "A craftswoman working alone late at night in a small workshop, yellow lamp, dark blue window",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Dos: antes de responder a un ataque, mide su tamaño. Si respondes a todo, haces publicidad de todo.",
+      "imagePrompt": "A tiny white mouse sitting in a beam of yellow light, its huge black shadow on the wall behind looks like a monster with claws",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Tres: si te has equivocado, dilo tú primero, y di también cómo lo vas a arreglar. Y si es mentira, responde con pruebas, sin insultos, y sigue a lo tuyo.",
+      "imagePrompt": "A woman calmly placing a folder of documents on a table in front of three people, blue meeting room, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 61,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y cuatro: cuando te llegue un rumor sobre otra persona, acuérdate de las cartas de Brown y pregúntate: [pausa] ¿quién gana si me lo creo?",
+      "imagePrompt": "Close-up of a young man's doubtful face lit by a glowing yellow phone in his hand, dark blue room, a whispering black silhouette behind him",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.2,
+      "sfx": null
+    },
+    {
+      "id": 62,
+      "chapter": "Reputación o carácter",
+      "narration": "Queda la parte incómoda. La ley te pide defender tu reputación con tu vida. Y hay gente que lo hace tan bien que acaba viviendo solo para eso.",
+      "imagePrompt": "An exhausted old man in work clothes polishing the feet of a giant golden statue of himself with a cloth, night, dark blue sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 63,
+      "chapter": "Reputación o carácter",
+      "narration": "Tu reputación es lo que cuentan de ti cuando no estás. Tu carácter es lo que haces cuando nadie lo va a contar. Cuida lo segundo, [pausa] y lo primero necesitará menos defensa.",
+      "imagePrompt": "An exhausted old man in work clothes polishing the feet of a giant golden statue of himself with a cloth, night, dark blue sky",
+      "reuseImageOf": 62,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 16.0,
+      "sfx": null
+    },
+    {
+      "id": 64,
+      "chapter": "Reputación o carácter",
+      "narration": "Cuéntame en los comentarios: ¿alguna vez un rumor te hizo daño, o te creíste uno que era falso? Y suscríbete a Mental Growth para no perderte la sexta ley.",
+      "imagePrompt": "A person walking alone towards a big yellow sunrise, seen from behind, a small honest shadow on the road",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 13.7,
+      "sfx": null
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "shorts": [
+    {
+      "firstSceneId": 1,
+      "lastSceneId": 4,
+      "hook": "VENCIÓ SIN LUCHAR",
+      "title": "El hombre que venció a un ejército con su nombre #Shorts"
+    },
+    {
+      "firstSceneId": 30,
+      "lastSceneId": 33,
+      "hook": "SE BURLÓ Y GANÓ",
+      "title": "Cómo Barnum consiguió un museo sin dinero #Shorts"
+    },
+    {
+      "firstSceneId": 53,
+      "lastSceneId": 55,
+      "hook": "QUISO TAPARLO",
+      "title": "El efecto Streisand: taparlo lo empeora #Shorts"
+    }
+  ]
+}
