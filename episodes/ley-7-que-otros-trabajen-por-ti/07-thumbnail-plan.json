@@ -1,0 +1,7 @@
+{
+  "options": [
+    { "text": "ELLA|PINTABA.|*ÉL FIRMABA*", "imagePrompt": "Painting of a sad girl with huge round eyes (escena 2)", "align": "left", "scene": 2, "crop": { "x": 0.51, "y": 0.45, "zoom": 1.15 } },
+    { "text": "TE ROBAN|*EL MÉRITO*", "imagePrompt": "Laughing boss at his desk (escena 14)", "align": "right", "scene": 14, "crop": { "x": 0.4, "y": 0.3, "zoom": 1.7 } },
+    { "text": "ESA IDEA|*ERA TUYA*", "imagePrompt": "Furious woman arguing with a man (escena 37)", "align": "left", "scene": 37, "crop": { "x": 0.3, "y": 0.3, "zoom": 1.8 } }
+  ]
+}
