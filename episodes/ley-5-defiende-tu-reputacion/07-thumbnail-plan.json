@@ -2,18 +2,35 @@
   "options": [
     {
       "text": "UN RUMOR|*TE DESTRUYE*",
-      "imagePrompt": "Extreme close-up of a frightened man's face, a hand whispering into his ear from the dark, yellow light, face on the right side",
-      "align": "left"
+      "imagePrompt": "Ilustración de la escena 48",
+      "align": "right",
+      "crop": {
+        "x": 0.45,
+        "y": 0.4,
+        "zoom": 1.05
+      },
+      "scene": 48
     },
     {
       "text": "EDISON|JUGÓ|*SUCIO*",
-      "imagePrompt": "Extreme close-up of a sinister 1880s inventor with grey hair and bow tie, clean shaven, lit from below by a glowing yellow light bulb",
-      "align": "right"
+      "imagePrompt": "Ilustración de la escena 38",
+      "align": "left",
+      "scene": 38,
+      "crop": {
+        "x": 0.53,
+        "y": 0.3,
+        "zoom": 1.5
+      }
     },
     {
       "text": "DEJA DE|*DEFENDERTE*",
       "imagePrompt": "Extreme close-up of a young woman's calm serious face looking at the viewer, many black pointing fingers around her, yellow background",
-      "align": "left"
+      "align": "left",
+      "crop": {
+        "x": 0.42,
+        "y": 0.45,
+        "zoom": 1.0
+      }
     }
   ]
 }
