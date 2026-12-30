@@ -1,0 +1,7 @@
+{
+  "options": [
+    { "text": "TU SILENCIO|LOS PONE|*NERVIOSOS*", "imagePrompt": "Close-up of a man with one finger on his lips (escena 6)", "align": "left", "scene": 6, "crop": { "x": 0.5, "y": 0.45, "zoom": 1.0 } },
+    { "text": "UN CHISTE.|*500 MILLONES*|PERDIDOS", "imagePrompt": "Smiling businessman at a microphone (escena 2)", "align": "right", "scene": 2, "crop": { "x": 0.52, "y": 0.35, "zoom": 1.25 } },
+    { "text": "HABLAS|*DEMASIADO*", "imagePrompt": "Furious man shouting (escena 17)", "align": "left", "scene": 17, "crop": { "x": 0.6, "y": 0.5, "zoom": 1.0 } }
+  ]
+}
