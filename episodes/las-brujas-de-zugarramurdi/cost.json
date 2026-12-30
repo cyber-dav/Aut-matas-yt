@@ -1,0 +1,83 @@
+{
+  "currency": "USD",
+  "note": "Estimación a partir de config/channel.json → pricing",
+  "stages": {
+    "voice": [
+      {
+        "provider": "qwen3",
+        "description": "TTS qwen3 (clon de assets/voice/narrador.wav) (68 escenas)",
+        "quantity": 9228,
+        "unit": "caracteres",
+        "usd": 0,
+        "at": "2026-12-30T12:02:35.003Z"
+      }
+    ],
+    "images": [
+      {
+        "provider": "local-sdxl",
+        "description": "escena 1",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T12:14:45.649Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 2",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T12:15:14.884Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 3",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T12:15:43.621Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 4",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T12:16:12.682Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 5",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T12:16:42.625Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 6",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T12:17:09.827Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 7",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T12:17:44.765Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 8",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T12:18:29.982Z"
+      }
+    ]
+  },
+  "totalUsd": 0
+}
