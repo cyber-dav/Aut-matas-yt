@@ -2,7 +2,20 @@
   "currency": "USD",
   "note": "Estimación a partir de config/channel.json → pricing",
   "stages": {
-    "music": []
+    "music": [],
+    "voice": [
+      {
+        "provider": "qwen3",
+        "description": "TTS qwen3 (clon de assets/voice/mental-growth.wav) (60 escenas)",
+        "quantity": 8543,
+        "unit": "caracteres",
+        "usd": 0,
+        "at": "2026-12-30T04:11:05.190Z"
+      }
+    ],
+    "thumbnails": [],
+    "metadata": [],
+    "shorts": []
   },
   "totalUsd": 0
 }
