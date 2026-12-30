@@ -1,0 +1,25 @@
+{
+  "currency": "USD",
+  "note": "Estimación a partir de config/channel.json → pricing",
+  "stages": {
+    "images": [
+      {
+        "provider": "local-sdxl",
+        "description": "escena 1",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T11:17:34.202Z"
+      },
+      {
+        "provider": "local-sdxl",
+        "description": "escena 2",
+        "quantity": 1,
+        "unit": "imagen",
+        "usd": 0,
+        "at": "2026-12-30T11:17:59.807Z"
+      }
+    ]
+  },
+  "totalUsd": 0
+}

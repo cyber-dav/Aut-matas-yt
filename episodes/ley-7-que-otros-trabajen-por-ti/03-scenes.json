@@ -1,0 +1,717 @@
+{
+  "title": "Ley 7 del poder: que otros trabajen por ti, pero llévate el mérito",
+  "chapters": [
+    {
+      "title": "La mujer que pintaba en secreto",
+      "firstSceneId": 1
+    },
+    {
+      "title": "Qué dice la séptima ley",
+      "firstSceneId": 5
+    },
+    {
+      "title": "Tesla y los 50.000 dólares",
+      "firstSceneId": 11
+    },
+    {
+      "title": "El taller de Rubens",
+      "firstSceneId": 23
+    },
+    {
+      "title": "Los ojos de Margaret Keane",
+      "firstSceneId": 35
+    },
+    {
+      "title": "Lo que dice la psicología",
+      "firstSceneId": 47
+    },
+    {
+      "title": "¿Quién sostiene tu éxito?",
+      "firstSceneId": 60
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "La mujer que pintaba en secreto",
+      "narration": "Honolulu, mil novecientos ochenta y seis. Un matrimonio divorciado se enfrenta en un tribunal. Los dos juran lo mismo: esos cuadros famosos los pinté yo.",
+      "imagePrompt": "A divorced man and woman in 1980s suits standing far apart in a courtroom, wooden judge bench between them, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "Honolulu, 1986",
+      "camera": "zoom-in",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "La mujer que pintaba en secreto",
+      "narration": "Son niños de ojos enormes y tristes. Han dado la vuelta al mundo en láminas, platos y tazas. Y durante años, el aplauso se lo llevó él.",
+      "imagePrompt": "A framed painting of a sad girl with huge round dark eyes, hanging alone on a dark blue wall, yellow spotlight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "La mujer que pintaba en secreto",
+      "narration": "El juez decide acabar con la discusión. Manda traer lienzos, pinceles y pintura. Y les dice, más o menos: [pausa] adelante, pinten.",
+      "imagePrompt": "Two empty white canvases on wooden easels side by side in a courtroom, brushes and paint jars, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "La mujer que pintaba en secreto",
+      "narration": "Uno de los dos termina su cuadro en cincuenta y tres minutos. El otro dice que le duele el hombro. ¿Se puede vivir del trabajo de otro? Es la séptima ley del poder.",
+      "imagePrompt": "Close-up of a woman's hand holding a thin paintbrush in front of a white canvas, yellow light, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "Ley 7",
+      "camera": "pan-right",
+      "estSeconds": 14.0,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "Qué dice la séptima ley",
+      "narration": "Así la resume Robert Greene en Las cuarenta y ocho leyes del poder: consigue que otros trabajen por ti, pero llévate siempre el mérito.",
+      "imagePrompt": "An old closed book on a dark blue table, a yellow ribbon tied around it, hard shadows",
+      "reuseImageOf": null,
+      "onScreenText": "Robert Greene, 1998",
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "Qué dice la séptima ley",
+      "narration": "Es una de las leyes más frías del libro. Dice que usar el talento, el tiempo y la energía de otros te ahorra años de esfuerzo. Y que, encima, te hace parecer brillante.",
+      "imagePrompt": "A smiling man in an elegant suit sitting on a golden armchair carried by tired workers in blue, seen from the side",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 14.0,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "Qué dice la séptima ley",
+      "narration": "Hay dos maneras de hacerlo. Una es esperar, como un buitre, a que otro termine la caza. La otra es contratar a gente con talento [pausa] y firmar tú.",
+      "imagePrompt": "A big black vulture perched on a dry branch, waiting, huge yellow sun behind, dark blue sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "Qué dice la séptima ley",
+      "narration": "Quizá lo has vivido. Preparas un trabajo durante semanas. Llega la reunión, y tu jefe dice: he tenido una idea. [pausa] Y es la tuya.",
+      "imagePrompt": "An office meeting, a proud boss in a suit standing and presenting, a shocked young woman employee sitting in the foreground",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "Qué dice la séptima ley",
+      "narration": "Hoy la ponemos a prueba con tres casos: un inventor que se sintió estafado, un pintor con una fábrica de cuadros y la mujer del tribunal de Honolulu.",
+      "imagePrompt": "A glowing light bulb, a painter's palette and a wooden judge gavel on a dark blue table, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "Qué dice la séptima ley",
+      "narration": "Y después, con la psicología. Porque robar una idea puede salir más caro que robar dinero. Y porque quizá tú también, [pausa] sin saberlo, te llevas méritos que no son tuyos.",
+      "imagePrompt": "A glowing light bulb, a painter's palette and a wooden judge gavel on a dark blue table, yellow light",
+      "reuseImageOf": 9,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "Tesla y los 50.000 dólares",
+      "narration": "Nueva York, mil ochocientos ochenta y cuatro. Un joven ingeniero acaba de cruzar el Atlántico para trabajar en la empresa de Thomas Edison. Se llama Nikola Tesla.",
+      "imagePrompt": "Portrait of a tall slim young man with black hair parted in the middle, thin moustache, 1880s dark suit, New York harbour behind",
+      "reuseImageOf": null,
+      "onScreenText": "Nueva York, 1884",
+      "camera": "zoom-out",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "Tesla y los 50.000 dólares",
+      "narration": "Su horario, según contó él, era de locos: desde las diez y media de la mañana hasta las cinco de la madrugada. Todos los días.",
+      "imagePrompt": "A tired young engineer with thin moustache working at night over blueprints, one yellow lamp, dark blue workshop",
+      "reuseImageOf": null,
+      "onScreenText": "De 10:30 a 5:00",
+      "camera": "pan-right",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "Tesla y los 50.000 dólares",
+      "narration": "Greene cuenta que Edison le ofreció cincuenta mil dólares si mejoraba sus dinamos. Una fortuna. Tesla se deja la piel durante meses y lo consigue.",
+      "imagePrompt": "A huge 1880s electric dynamo machine with copper coils in a dark workshop, yellow sparks",
+      "reuseImageOf": null,
+      "onScreenText": "50.000 dólares",
+      "camera": "zoom-in",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "Tesla y los 50.000 dólares",
+      "narration": "Y cuando va a cobrar, Edison se ríe: Tesla, usted no entiende el humor americano. [pausa] Le ofrece una pequeña subida, y la empresa se queda con las mejoras.",
+      "imagePrompt": "A laughing older businessman in an 1880s suit behind a big desk, a serious young man with thin moustache standing in front",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "Tesla y los 50.000 dólares",
+      "narration": "Es la séptima ley en una sola escena. Uno trabaja, otro firma. Y es una de las historias más repetidas sobre Tesla y Edison.",
+      "imagePrompt": "A long black shadow of a man in a top hat falling over a small workbench with tools, yellow wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "Tesla y los 50.000 dólares",
+      "narration": "Pero si vas a la fuente, la cosa cambia. En su autobiografía, Tesla no dice que la promesa se la hiciera Edison. Dice que se la hizo [pausa] el gerente.",
+      "imagePrompt": "An old open notebook and a magnifying glass on a dark desk, centered, yellow lamp light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "Tesla y los 50.000 dólares",
+      "narration": "La famosa frase del humor americano llegó en versiones posteriores. Tesla solo escribió que aquello resultó ser una broma pesada, que le dolió mucho y que dimitió.",
+      "imagePrompt": "A young man in an 1880s coat walking away alone from a brick factory at dawn, seen from behind, long shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "Tesla y los 50.000 dólares",
+      "narration": "Además, los historiadores ven raro ese dinero. La empresa no tenía tanto en caja, y aquel gerente era conocido por ser tacaño con los sueldos.",
+      "imagePrompt": "An open empty iron safe with a few coins inside, dark blue office, hard yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "Tesla y los 50.000 dólares",
+      "narration": "¿Y las patentes? Unos años después, Tesla vende las suyas a George Westinghouse. El contrato le da dos dólares y medio por cada caballo de potencia.",
+      "imagePrompt": "Two men in 1880s suits shaking hands over a desk with documents, big electric motor behind them, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "1888",
+      "camera": "zoom-out",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "Tesla y los 50.000 dólares",
+      "narration": "Cuando la empresa pasa apuros, Tesla acepta renunciar a esa parte. Más tarde le compran la patente por doscientos dieciséis mil dólares. Mucho dinero, pero sin porcentaje.",
+      "imagePrompt": "A man's hand tearing a sheet of paper in half, close-up, dark blue background, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "Tesla y los 50.000 dólares",
+      "narration": "Aquí nadie le roba la firma. La patente llevaba su nombre. Lo que pierde es el negocio. Son dos cosas distintas: que se sepa que lo hiciste tú, [pausa] y vivir de ello.",
+      "imagePrompt": "Brass balance scales, a golden medal on one plate and a pile of coins on the other, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 13.6,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "Tesla y los 50.000 dólares",
+      "narration": "Tesla murió en mil novecientos cuarenta y tres, solo, en la habitación de un hotel de Nueva York. Hoy su apellido es una unidad de medida. El mérito llegó. [pausa] Tarde.",
+      "imagePrompt": "An old thin man with white hair seen from behind, looking out of a hotel window at New York skyscrapers at night, yellow lights",
+      "reuseImageOf": null,
+      "onScreenText": "Nueva York, 1943",
+      "camera": "pan-left",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "El taller de Rubens",
+      "narration": "Segunda prueba. Amberes, principios del siglo diecisiete. Pedro Pablo Rubens es uno de los pintores más solicitados de Europa. Y tiene un problema: no da abasto.",
+      "imagePrompt": "Portrait of a 1620s Flemish painter with wide black hat, reddish beard and pointed moustache, white lace collar, holding a palette",
+      "reuseImageOf": null,
+      "onScreenText": "Amberes, siglo XVII",
+      "camera": "zoom-out",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "El taller de Rubens",
+      "narration": "Él mismo escribe que está tan cargado de encargos que no puede comprometerse durante años. ¿Su solución? Un taller lleno de pintores.",
+      "imagePrompt": "A big baroque painting workshop, several young painters working at large canvases, tall windows with yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "El taller de Rubens",
+      "narration": "Rubens dibuja la idea. Los ayudantes la pasan al lienzo y ponen las primeras capas de color. Él vuelve al final, y retoca las caras y los detalles que importan.",
+      "imagePrompt": "A painter's hand adding a final brushstroke of light to a painted face on a canvas, close-up, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "El taller de Rubens",
+      "narration": "Para los animales llama a especialistas. En un cuadro de Prometeo, el águila que lo ataca ni siquiera es suya. Es de otro pintor, Frans Snyders.",
+      "imagePrompt": "A huge eagle with open wings and sharp beak, dramatic, seen from the front, dark blue stormy sky, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "El taller de Rubens",
+      "narration": "Greene cuenta que, cuando venía un cliente importante, Rubens echaba a sus ayudantes y se ponía a pintar a toda velocidad. Así, el visitante creía que todo lo hacía él.",
+      "imagePrompt": "A baroque painter in a wide hat painting fast in front of an amazed rich nobleman, empty workshop behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "El taller de Rubens",
+      "narration": "Una fábrica de cuadros y un solo nombre. Punto para la ley. [pausa] ¿O no?",
+      "imagePrompt": "A big baroque painting workshop, several young painters working at large canvases, tall windows with yellow light",
+      "reuseImageOf": 24,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 6.0,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "El taller de Rubens",
+      "narration": "Porque un visitante de la época, Otto Sperling, contó lo contrario. En casa de Rubens vio una sala con muchos pintores jóvenes, cada uno con su cuadro.",
+      "imagePrompt": "A young traveller in a 1620s cloak standing at an open door, looking into a bright room full of painters, seen from behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "El taller de Rubens",
+      "narration": "Trabajaban sobre dibujos que el maestro había hecho antes con tiza. Nadie se los escondía. Rubens, mientras tanto, pintaba, dictaba una carta y escuchaba leer a Tácito.",
+      "imagePrompt": "A baroque painter in a wide hat painting at an easel while an old man reads aloud from a big book beside him, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "El taller de Rubens",
+      "narration": "Y hay una prueba mejor. En abril de mil seiscientos dieciocho, Rubens manda una lista de cuadros a un diplomático inglés, sir Dudley Carleton.",
+      "imagePrompt": "A hand with a white lace cuff writing a letter with a feather quill, close-up, one candle, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "Abril de 1618",
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "El taller de Rubens",
+      "narration": "En cada obra explica quién ha hecho qué. Esta, de mi mano, y el águila, de Snyders. Esta otra, del mejor de mis alumnos, y retocada por mí.",
+      "imagePrompt": "Several baroque paintings in golden frames leaning against a dark blue wall, yellow light from a window",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "El taller de Rubens",
+      "narration": "Y no costaba lo mismo. En otra carta explica que un cuadro hecho entero por él valdría el doble que uno de sus ayudantes. El cliente podía saber lo que compraba.",
+      "imagePrompt": "A rich merchant in a black 1620s hat counting golden coins on a table, a small painting beside him",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "El taller de Rubens",
+      "narration": "Así que el gran ejemplo de Greene enseña justo lo contrario. Se puede dirigir a veinte personas y firmar el resultado. La trampa no está en tener ayuda. [pausa] Está en esconderla.",
+      "imagePrompt": "Portrait of a 1620s Flemish painter with wide hat and pointed moustache smiling, arm around a young apprentice, warm yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "Los ojos de Margaret Keane",
+      "narration": "Tercera prueba, y volvemos con los niños de ojos grandes. San Francisco, años cincuenta. Margaret pinta. Su marido, Walter Keane, vende sus cuadros en un club nocturno.",
+      "imagePrompt": "A smiling charming man in a 1950s suit showing a painting to customers in a dark jazz club, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": "San Francisco, años 50",
+      "camera": "zoom-out",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "Los ojos de Margaret Keane",
+      "narration": "Una noche ella lo acompaña al club. Un desconocido se le acerca y le hace una pregunta muy inocente: [pausa] ¿usted también pinta?",
+      "imagePrompt": "A blonde woman with short 1950s hair sitting alone at a small table in a dark jazz club, worried face, yellow candle",
+      "reuseImageOf": null,
+      "onScreenText": "«¿Usted también pinta?»",
+      "camera": "pan-right",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "Los ojos de Margaret Keane",
+      "narration": "Ese también lo cambia todo. Margaret entiende que Walter lleva tiempo diciendo que los cuadros son suyos. Le exige que pare. Él se niega.",
+      "imagePrompt": "A blonde woman in a 1950s dress arguing with a man in a suit in a living room at night, hard black shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "Los ojos de Margaret Keane",
+      "narration": "Necesitamos el dinero, le dice. Y si ahora contamos la verdad, nos demandarán. Discuten durante casi un año. Al final, cede. [pausa] Y ese sí le costará diez años.",
+      "imagePrompt": "A sad blonde woman looking down, half her face in black shadow, plain yellow background, close-up portrait",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "Los ojos de Margaret Keane",
+      "narration": "El negocio se dispara. Se venden millones de láminas y postales. Las estrellas de Hollywood compran originales. Walter sale en las revistas como un genio.",
+      "imagePrompt": "A proud smiling man in a 1960s suit surrounded by photographers with flash cameras, bright yellow flashes",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "Los ojos de Margaret Keane",
+      "narration": "Mientras tanto, según contó ella, pintaba hasta dieciséis horas al día, con la puerta cerrada y las cortinas echadas. Y él amenazaba con hacerla matar si hablaba.",
+      "imagePrompt": "A woman painting alone in a small room with closed curtains, seen from behind, one yellow lamp, long shadows",
+      "reuseImageOf": null,
+      "onScreenText": "16 horas al día",
+      "camera": "pan-right",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "Los ojos de Margaret Keane",
+      "narration": "Fíjate en lo que necesita esta ley para funcionar: silencio. El que se lleva el mérito depende por completo del que lo calla. [pausa] Parece el fuerte. Y vive con miedo.",
+      "imagePrompt": "A nervous man in a 1960s suit looking over his shoulder, sweat on his face, giant dark shadow on a yellow wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "Los ojos de Margaret Keane",
+      "narration": "Se divorcian en mil novecientos sesenta y cinco. Cinco años después, Margaret lo cuenta en público: los cuadros los pinté yo. Y lo reta a pintar en una plaza de San Francisco.",
+      "imagePrompt": "A blonde woman speaking into a big vintage radio microphone, determined face, dark blue studio, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "1970",
+      "camera": "pan-left",
+      "estSeconds": 13.6,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "Los ojos de Margaret Keane",
+      "narration": "Ella va. La prensa también. Walter [pausa] no aparece. Pero sigue diciendo que el artista es él, y que ella miente.",
+      "imagePrompt": "An empty easel with a white canvas in the middle of a sunny city square, a crowd waiting around it",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "Los ojos de Margaret Keane",
+      "narration": "Hasta aquel juicio de Honolulu. Ella pinta un niño de ojos enormes delante del jurado, en cincuenta y tres minutos. Él, que se defiende a sí mismo, dice que le duele el hombro.",
+      "imagePrompt": "A blonde older woman painting at an easel in a courtroom, people watching in silence behind her, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "53 minutos",
+      "camera": "pan-right",
+      "estSeconds": 14.0,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "Los ojos de Margaret Keane",
+      "narration": "El jurado le da la razón a Margaret, y cuatro millones de dólares. No cobró nada: un tribunal superior anuló esa cantidad, aunque mantuvo que él la había difamado.",
+      "imagePrompt": "A wooden judge gavel hitting its base, close-up, hard black shadow, yellow light, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "Los ojos de Margaret Keane",
+      "narration": "Ella dijo que el dinero le daba igual. Quería que se supiera quién los había pintado. [pausa] Y hoy, el que casi nadie recuerda como pintor es él.",
+      "imagePrompt": "A smiling older woman with short white hair standing proudly in a bright art gallery, colourful blank frames, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y qué dice la ciencia? Primero, que robar ideas se paga. La investigadora Lillien Ellis contó a más de ochocientas personas la historia de un tal John, que robaba algo en el trabajo.",
+      "imagePrompt": "A man in a suit tiptoeing out of a dark office holding a glowing yellow light bulb under his jacket",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 14.0,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "Lo que dice la psicología",
+      "narration": "A unos les decía que había robado dinero. A otros, una idea. Y juzgaron peor [pausa] al que robó la idea.",
+      "imagePrompt": "A glowing light bulb and a bundle of banknotes side by side on a dark blue table, hard yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "Lo que dice la psicología",
+      "narration": "En otro experimento, el sesenta y cinco por ciento prefería trabajar con alguien que hubiera robado dinero antes que con un ladrón de ideas. Quien roba una idea parece mala persona.",
+      "imagePrompt": "A lonely man eating at an office canteen table, coworkers at another table turning their backs to him",
+      "reuseImageOf": null,
+      "onScreenText": "65 %",
+      "camera": "zoom-in",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Ahora, la parte incómoda. A finales de los setenta, dos psicólogos preguntaron a treinta y siete parejas cuánto hacía cada uno en casa: cocinar, limpiar, cuidar a los niños.",
+      "imagePrompt": "A man and a woman washing dishes together in a 1970s kitchen, both looking annoyed, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "37 parejas",
+      "camera": "pan-left",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Sumaron las respuestas. Y en veintisiete parejas, la suma daba más del cien por cien. [pausa] Los dos creían hacer más de lo que hacían.",
+      "imagePrompt": "Two people pulling a big yellow pie from opposite sides, both holding a huge slice, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "Más del 100 %",
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Pasaba hasta con lo malo, como empezar las discusiones. No era solo vanidad. Recordamos mejor nuestro esfuerzo, porque estábamos allí. El del otro casi no lo vemos.",
+      "imagePrompt": "A man looking at his own big reflection in a mirror, a woman working in blue shadow behind him, unnoticed",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Lo que dice la psicología",
+      "narration": "O sea, que a veces quien te quita el mérito no es un villano. [pausa] De verdad cree que lo hizo él.",
+      "imagePrompt": "An office meeting, a proud boss in a suit standing and presenting, a shocked young woman employee sitting in the foreground",
+      "reuseImageOf": 8,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y si haces lo contrario y lo repartes? Un equipo de investigadores hizo once estudios. Probaron a presumir solo de uno mismo, o a presumir y, además, reconocer el trabajo de otro.",
+      "imagePrompt": "Two smiling coworkers, a man and a woman, holding one golden trophy together, plain yellow background",
+      "reuseImageOf": null,
+      "onScreenText": "11 estudios",
+      "camera": "pan-left",
+      "estSeconds": 13.6,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Ganaba la segunda opción. Esa persona parecía igual de capaz y mucho más agradable. Repartir el mérito no te lo quita. [pausa] Te da más.",
+      "imagePrompt": "One candle lighting another candle in the dark, close-up, yellow flames, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Entonces, ¿qué hacemos? Uno: deja rastro. Manda tu idea por escrito, con fecha, antes de la reunión. A Margaret le hizo falta un juicio para demostrar que era ella.",
+      "imagePrompt": "A woman writing at a laptop at night, focused face, yellow desk lamp, dark blue room",
+      "reuseImageOf": null,
+      "onScreenText": "1. Deja rastro",
+      "camera": "pan-right",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Dos: si alguien presenta tu idea, no montes una escena. Di: me alegra que os guste mi propuesta, os cuento cómo sigue. Tranquilo, y delante de todos.",
+      "imagePrompt": "A calm confident black woman in a blue suit standing up in an office meeting, others looking at her, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "2. Reclama con calma",
+      "camera": "zoom-in",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Tres: si diriges a otros, haz como Rubens en aquella carta. Di quién ha hecho qué. Y paga por ello.",
+      "imagePrompt": "A boss in a suit pointing with an open hand to a smiling young employee, people applauding, yellow background",
+      "reuseImageOf": null,
+      "onScreenText": "3. Di quién hizo qué",
+      "camera": "pan-left",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y cuatro: cuando creas que lo has hecho casi todo tú, acuérdate de las parejas y pregunta: [pausa] ¿qué has hecho tú que yo no he visto?",
+      "imagePrompt": "A man and a woman talking calmly at a kitchen table with two coffee cups, warm yellow lamp, blue night",
+      "reuseImageOf": null,
+      "onScreenText": "4. Pregunta qué no ves",
+      "camera": "zoom-out",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "¿Quién sostiene tu éxito?",
+      "narration": "La séptima ley acierta en algo: nadie llega lejos solo. Pero se equivoca en el final. Un mérito robado hay que vigilarlo toda la vida.",
+      "imagePrompt": "A man alone at night guarding a golden trophy inside a glass case, tired face, long black shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 61,
+      "chapter": "¿Quién sostiene tu éxito?",
+      "narration": "Lo que sabes hacer no te lo puede quitar nadie. Walter tenía la fama. Margaret tenía las manos. [pausa] Y bastaron un lienzo y cincuenta y tres minutos.",
+      "imagePrompt": "A woman's hands stained with yellow and blue paint, holding brushes, close-up, dark background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 62,
+      "chapter": "¿Quién sostiene tu éxito?",
+      "narration": "Cuéntame en los comentarios: ¿alguna vez alguien se llevó el mérito de algo que hiciste tú? Y suscríbete a Mental Growth para no perderte la octava ley.",
+      "imagePrompt": "A woman's hands stained with yellow and blue paint, holding brushes, close-up, dark background",
+      "reuseImageOf": 61,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.5,
+      "sfx": null
+    }
+  ]
+}
