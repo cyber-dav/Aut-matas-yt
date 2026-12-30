@@ -1,11 +1,18 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
-import type { TimelineCue } from "../types";
+import type { Theme, TimelineCue } from "../types";
 
 export const SERIF = "'Cormorant Garamond', Georgia, serif";
 export const SANS = "'Source Sans 3', 'Helvetica Neue', Arial, sans-serif";
-export const ACCENT = "#9e1b1b";
-export const PAPER = "#efe4cf";
+// Colores del canal: los fija themeVars() en la raíz de cada composición; los valores de aquí son los de Folio enterrado.
+export const ACCENT = "var(--accent, #9e1b1b)";
+export const PAPER = "var(--paper, #efe4cf)";
+export const MUTED = "var(--muted, #c9b99a)";
+export const BACKGROUND = "var(--background, #0b0806)";
+export const HIGHLIGHT = "var(--highlight, #e33b2e)";
+
+export const themeVars = (t?: Theme) =>
+  (t ? { "--accent": t.accent, "--paper": t.paper, "--muted": t.muted, "--background": t.background, "--highlight": t.highlight } : {}) as React.CSSProperties;
 
 /** Subtítulos quemados: máx. 2 líneas, sombra marcada. `vertical` = estilo Shorts (grande y centrado). */
 export const Subtitles: React.FC<{ cues: TimelineCue[]; vertical?: boolean }> = ({ cues, vertical = false }) => {
@@ -48,7 +55,7 @@ export const Subtitles: React.FC<{ cues: TimelineCue[]; vertical?: boolean }> = 
 };
 
 /** Rótulo elegante (fecha/lugar) en la esquina superior izquierda. */
-export const Lower: React.FC<{ text: string; durationInFrames: number }> = ({ text, durationInFrames }) => {
+export const Lower: React.FC<{ text: string; durationInFrames: number; caption?: boolean }> = ({ text, durationInFrames, caption = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const visible = Math.min(durationInFrames, 5 * fps);
@@ -57,6 +64,26 @@ export const Lower: React.FC<{ text: string; durationInFrames: number }> = ({ te
     extrapolateRight: "clamp",
   });
   const lineW = interpolate(frame, [0, 20], [0, 120], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  if (caption) {
+    return (
+      <AbsoluteFill style={{ padding: "64px 80px", opacity, alignItems: "flex-start" }}>
+        <div
+          style={{
+            fontFamily: SANS,
+            fontWeight: 800,
+            fontSize: 42,
+            color: "#111",
+            backgroundColor: HIGHLIGHT,
+            border: "5px solid #111",
+            boxShadow: "8px 8px 0 #111",
+            padding: "8px 24px 10px",
+          }}
+        >
+          {text}
+        </div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{ padding: "70px 90px", opacity }}>
       <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>

@@ -1,0 +1,695 @@
+{
+  "title": "Ley 1 del poder: nunca le hagas sombra a tu amo",
+  "chapters": [
+    {
+      "title": "La nota en mitad de la fiesta",
+      "firstSceneId": 1
+    },
+    {
+      "title": "Qué dice la primera ley",
+      "firstSceneId": 5
+    },
+    {
+      "title": "El hombre que quiso deslumbrar",
+      "firstSceneId": 11
+    },
+    {
+      "title": "La trampa ya estaba puesta",
+      "firstSceneId": 22
+    },
+    {
+      "title": "Galileo: el halago y el golpe",
+      "firstSceneId": 34
+    },
+    {
+      "title": "Lo que la ley no te cuenta",
+      "firstSceneId": 48
+    },
+    {
+      "title": "¿Y si el amo eres tú?",
+      "firstSceneId": 58
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "La nota en mitad de la fiesta",
+      "narration": "Francia, verano de mil seiscientos sesenta y uno. En un palacio recién terminado, un hombre ofrece la fiesta más deslumbrante del reino. Su invitado de honor es el rey.",
+      "imagePrompt": "Night scene, a baroque French chateau glowing with golden windows, dark blue starry sky, 17th century nobles seen from behind walking to it between rows of candles",
+      "reuseImageOf": null,
+      "onScreenText": "Vaux-le-Vicomte, 1661",
+      "camera": "zoom-in",
+      "estSeconds": 13.7,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "La nota en mitad de la fiesta",
+      "narration": "En plena celebración, según cuenta un cronista de la época, alguien le hace llegar una nota. Es un aviso: esta noche van a detenerte.",
+      "imagePrompt": "A folded secret letter with a red wax seal on a dark wooden table, one lit candle beside it, black shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "La nota en mitad de la fiesta",
+      "narration": "La fiesta sigue. Era su mejor jugada, el regalo perfecto para ganarse al rey. [pausa] Diecinueve días después estará preso. Y no volverá a ser libre.",
+      "imagePrompt": "Portrait of a smiling 17th century French nobleman with long dark curls and lace collar, behind him on a yellow wall his big black shadow crossed by prison bars",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.7,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "La nota en mitad de la fiesta",
+      "narration": "¿De verdad se puede perder todo por brillar demasiado? Esta es la primera de las cuarenta y ocho leyes del poder: nunca le hagas sombra a tu amo.",
+      "imagePrompt": "A bright candle standing beside a golden throne, the throne half covered by a large dark shadow",
+      "reuseImageOf": null,
+      "onScreenText": "Ley 1",
+      "camera": "pan-right",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "Qué dice la primera ley",
+      "narration": "La frase abre un libro publicado en mil novecientos noventa y ocho: Las cuarenta y ocho leyes del poder, del escritor estadounidense Robert Greene.",
+      "imagePrompt": "An old leather-bound book opening on a dark wooden desk, warm light rising from its pages, chess pieces around it",
+      "reuseImageOf": null,
+      "onScreenText": "Robert Greene, 1998",
+      "camera": "zoom-in",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "Qué dice la primera ley",
+      "narration": "Ha vendido más de un millón de ejemplares solo en Estados Unidos. Y también ha recibido críticas muy duras. Luego hablaremos de ellas.",
+      "imagePrompt": "An old leather-bound book opening on a dark wooden desk, warm light rising from its pages, chess pieces around it",
+      "reuseImageOf": 5,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "Qué dice la primera ley",
+      "narration": "La idea central es sencilla. Quien está por encima de ti necesita sentirse por encima de ti. Si tu talento le hace dudar de sí mismo, deja de verte como una ayuda.",
+      "imagePrompt": "Worried old king with golden crown sitting on a throne, a huge black shadow of a standing man on the yellow wall behind him",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 15.1,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "Qué dice la primera ley",
+      "narration": "Empieza a verte como una amenaza. [pausa] Y lo más peligroso es que casi nunca te lo dirá.",
+      "imagePrompt": "Worried old king with golden crown sitting on a throne, a huge black shadow of a standing man on the yellow wall behind him",
+      "reuseImageOf": 7,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "Qué dice la primera ley",
+      "narration": "Para ponerla a prueba vamos a seguir a dos hombres brillantes que quisieron agradar a los poderosos. Greene habla de los dos.",
+      "imagePrompt": "Two men seen from behind at a fork in a stone corridor, one in rich court dress, one in a scholar's robe",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "Qué dice la primera ley",
+      "narration": "Pero nosotros vamos a mirar también lo que dicen los historiadores. Porque en las dos historias hay una parte que cambia la lección.",
+      "imagePrompt": "A magnifying glass resting on old handwritten manuscripts and a wax seal, a single candle burning beside them",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "El hombre que quiso deslumbrar",
+      "narration": "El primero se llama Nicolas Fouquet. Nació en París en mil seiscientos quince, y desde mil seiscientos cincuenta y tres dirige las finanzas de Francia.",
+      "imagePrompt": "Antique oval portrait of an elegant French minister in his forties, 1660, long dark hair, lace collar, confident gaze",
+      "reuseImageOf": null,
+      "onScreenText": "Nicolas Fouquet",
+      "camera": "zoom-out",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "El hombre que quiso deslumbrar",
+      "narration": "Es culto, encantador y generoso. A su alrededor se mueven escritores y artistas como La Fontaine. Tiene gusto, tiene contactos y tiene ambición.",
+      "imagePrompt": "A refined 1650s French salon, a minister surrounded by poets, painters and musicians, books and sketches on the tables",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "El hombre que quiso deslumbrar",
+      "narration": "Para dejar claro hasta dónde ha llegado, se construye un palacio: Vaux-le-Vicomte. Compra tres pueblos y los derriba para hacer sitio al castillo y a sus jardines.",
+      "imagePrompt": "Vast construction site of a French baroque chateau around 1658, scaffolding, hundreds of tiny workers, carts of stone",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "El hombre que quiso deslumbrar",
+      "narration": "Reúne allí a tres genios: el arquitecto Le Vau, el jardinero Le Nôtre y el pintor Le Brun. Hasta entonces, nunca habían trabajado juntos en un mismo proyecto.",
+      "imagePrompt": "Three seventeenth-century artists leaning over a large garden plan on a table, an architect, a gardener and a painter",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "El hombre que quiso deslumbrar",
+      "narration": "En marzo de mil seiscientos sesenta y uno muere el cardenal Mazarino, el primer ministro. Fouquet está convencido de que el puesto será para él.",
+      "imagePrompt": "Empty red throne chair alone in the middle of a dark stone hall, a beam of yellow light falling on it",
+      "reuseImageOf": null,
+      "onScreenText": "Marzo de 1661",
+      "camera": "zoom-out",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "El hombre que quiso deslumbrar",
+      "narration": "Pero el joven Luis catorce sorprende a toda la corte. No habrá otro primer ministro. [pausa] A partir de ahora, gobernará él.",
+      "imagePrompt": "Young Louis XIV, 22 years old, long brown curly hair, lace collar, blue coat, standing alone at the head of an empty long table",
+      "reuseImageOf": null,
+      "onScreenText": "Luis XIV",
+      "camera": "pan-right",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "El hombre que quiso deslumbrar",
+      "narration": "Era una señal clarísima. El rey ya no buscaba a alguien que brillara en su lugar. Fouquet la vio... y no la entendió.",
+      "imagePrompt": "Young Louis XIV, 22 years old, long brown curly hair, lace collar, blue coat, standing alone at the head of an empty long table",
+      "reuseImageOf": 16,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "El hombre que quiso deslumbrar",
+      "narration": "El diecisiete de agosto abre las puertas de Vaux para el rey y su corte. Quiere halagarlo con una noche que nadie pueda olvidar.",
+      "imagePrompt": "Golden royal carriages arriving at dusk at a grand baroque chateau, footmen with torches lining the avenue",
+      "reuseImageOf": null,
+      "onScreenText": "17 de agosto de 1661",
+      "camera": "pan-left",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "El hombre que quiso deslumbrar",
+      "narration": "Hay paseo por los jardines, un banquete espléndido y una comedia que Molière estrena esa misma noche. Después, el cielo se llena de fuegos artificiales.",
+      "imagePrompt": "Small outdoor theatre stage at night in a French baroque garden, two costumed actors under candle lights, yellow fireworks in a dark blue sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "El hombre que quiso deslumbrar",
+      "narration": "Todo es perfecto. Y ese es justo el problema. [pausa] Porque el protagonista de la noche no es el rey.",
+      "imagePrompt": "Close-up of a serious young man, Louis XIV, long brown curly hair, lace collar, cold stare, yellow fireworks exploding in the dark sky behind him",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.9,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "El hombre que quiso deslumbrar",
+      "narration": "El abate de Choisy cuenta en sus memorias que tanto lujo molestó a Luis catorce. Y que allí mismo habló de hacer devolver el dinero a toda aquella gente.",
+      "imagePrompt": "A young king whispering coldly to an older queen in dark dress, golden decorated ceiling above them",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 13.7,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "La trampa ya estaba puesta",
+      "narration": "Diecinueve días más tarde, el cinco de septiembre, la corte está en Nantes. Es el día del cumpleaños del rey.",
+      "imagePrompt": "The castle of Nantes by the Loire river at dawn, royal banners in the wind, musketeers on horseback",
+      "reuseImageOf": null,
+      "onScreenText": "Nantes, 5 de septiembre de 1661",
+      "camera": "pan-left",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "La trampa ya estaba puesta",
+      "narration": "Fouquet sale de una reunión con el monarca. Fuera le espera un oficial de los mosqueteros. [pausa] Se llama d'Artagnan. Sí, el de verdad, el que inspiró la novela.",
+      "imagePrompt": "A seventeenth-century musketeer officer with a feathered hat stepping in front of a richly dressed minister in a stone courtyard",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 14.1,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "La trampa ya estaba puesta",
+      "narration": "El proceso dura unos tres años. Lo acusan de quedarse con dinero público y de un delito contra el propio rey. Él se defiende y señala a Mazarino.",
+      "imagePrompt": "17th century nobleman with long dark curly hair and lace collar standing alone, seen from behind, facing a high bench of judges in black robes and white wigs",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "La trampa ya estaba puesta",
+      "narration": "De veintidós jueces, nueve piden su muerte. Los otros trece votan por el destierro. Puede marcharse de Francia, pero vivo.",
+      "imagePrompt": "Brass balance scales on a wooden table tipping to one side, stack of old legal papers with wax seals, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "13 votos contra 9",
+      "camera": "zoom-in",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "La trampa ya estaba puesta",
+      "narration": "Entonces ocurre algo insólito. El rey tiene poder para suavizar la condena. Y hace lo contrario: la convierte en prisión para siempre.",
+      "imagePrompt": "Red wax seal on an old parchment letter, a brass stamp beside it, comic book drawing, thick ink lines, dark blue table",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "La trampa ya estaba puesta",
+      "narration": "Lo encierran en la fortaleza de Pignerol, en los Alpes. Allí muere en mil seiscientos ochenta, sin haber recuperado la libertad.",
+      "imagePrompt": "A bleak stone fortress on an Alpine mountainside in winter, one small lit window in a tower",
+      "reuseImageOf": null,
+      "onScreenText": "Pignerol, 1680",
+      "camera": "zoom-out",
+      "estSeconds": 9.9,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "La trampa ya estaba puesta",
+      "narration": "¿Y su equipo de genios? Se lo queda el rey. Le Vau, Le Nôtre y Le Brun trabajarán en un palacio todavía mayor. [pausa] Se llamará Versalles.",
+      "imagePrompt": "Louis XIV with long wig and blue cape seen from behind, alone, looking at a huge palace with symmetrical gardens and fountains",
+      "reuseImageOf": null,
+      "onScreenText": "Versalles",
+      "camera": "pan-right",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "La trampa ya estaba puesta",
+      "narration": "Contada así, la moraleja parece redonda: un hombre organizó una fiesta demasiado buena y lo pagó con su vida entera.",
+      "imagePrompt": "Empty French formal garden at night after a party, overturned golden chairs, one last yellow firework spark falling in a black sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "La trampa ya estaba puesta",
+      "narration": "Pero falta una fecha. [pausa] El cuatro de mayo. Según la enciclopedia Larousse, ese día Luis catorce ya había decidido acabar con Fouquet.",
+      "imagePrompt": "An old calendar page and a quill on a desk, a hand holding a candle close to it",
+      "reuseImageOf": null,
+      "onScreenText": "4 de mayo de 1661",
+      "camera": "pan-left",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "La trampa ya estaba puesta",
+      "narration": "Es decir, más de tres meses antes de la fiesta. La propia web del castillo de Vaux lo reconoce: el rey ya lo tenía decidido antes de cruzar la puerta.",
+      "imagePrompt": "An old calendar page and a quill on a desk, a hand holding a candle close to it",
+      "reuseImageOf": 30,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "La trampa ya estaba puesta",
+      "narration": "Detrás estaba su gran rival, Colbert, que llevaba meses reuniendo cargos contra él. Hasta lo animaron a vender su cargo en el Parlamento, el que le daba protección.",
+      "imagePrompt": "A stern man in plain black seventeenth-century clothes writing in ledgers by night, stacks of documents around him",
+      "reuseImageOf": null,
+      "onScreenText": "Jean-Baptiste Colbert",
+      "camera": "pan-right",
+      "estSeconds": 13.2,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "La trampa ya estaba puesta",
+      "narration": "Así que la fiesta no creó el odio del rey. Lo confirmó. Fouquet encendió miles de velas para iluminar, sin saberlo, su propia caída.",
+      "imagePrompt": "Night, path of lit candles on dark ground leading to a black iron prison door with bars, glowing yellow light, dark blue shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "El segundo hombre hizo exactamente lo contrario. Y le salió de maravilla. [pausa] Al menos, la primera vez.",
+      "imagePrompt": "A bearded Renaissance astronomer on a balcony at night beside a long brass telescope, stars above the rooftops",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "Galileo Galilei da clases en Padua. Para llegar a fin de mes enseña en privado y aloja en su casa a unos veinte huéspedes de pago.",
+      "imagePrompt": "Bearded Renaissance professor in black robe with white ruff collar correcting papers by candlelight at a table with bread and wine, young students behind him",
+      "reuseImageOf": null,
+      "onScreenText": "Galileo Galilei, Padua",
+      "camera": "zoom-out",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "En enero de mil seiscientos diez apunta su telescopio a Júpiter. Y descubre que tiene lunas. Cuatro mundos que nadie había visto jamás.",
+      "imagePrompt": "Giant striped planet Jupiter with four small yellow moons in a row beside it, black starry sky, circular telescope view",
+      "reuseImageOf": null,
+      "onScreenText": "Enero de 1610",
+      "camera": "pan-right",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "Podría haberles puesto su propio nombre. [pausa] Pero hace algo mucho más astuto: se las regala a una familia.",
+      "imagePrompt": "Giant striped planet Jupiter with four small yellow moons in a row beside it, black starry sky, circular telescope view",
+      "reuseImageOf": 36,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "Las llama estrellas mediceas, por los cuatro hermanos Médici. Y dedica el libro al mayor, Cosme segundo, gran duque de Toscana, que había sido alumno suyo.",
+      "imagePrompt": "A bearded scholar bowing and presenting an open book to a young Italian grand duke on a throne, Florence, 1610",
+      "reuseImageOf": null,
+      "onScreenText": "Cosme II de Médici",
+      "camera": "pan-left",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "Fíjate en la jugada. El descubrimiento es de Galileo, pero la gloria apunta al duque. Su talento no lo tapa: lo ilumina.",
+      "imagePrompt": "Young Renaissance prince with ruff collar standing in golden light, four bright stars above his head, a bearded old scholar in the dark shadow behind him",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "Unos cuatro meses después, el profesor de los huéspedes ya es filósofo y matemático del gran duque. Un buen sueldo y ninguna obligación de dar clase.",
+      "imagePrompt": "Bearded Renaissance astronomer in a rich blue velvet robe with white ruff collar, study with a brass telescope and a big globe, yellow window light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "Fin de la historia feliz. O eso parece. Porque veintidós años más tarde, el mismo Galileo tropieza con la misma ley.",
+      "imagePrompt": "One old man with white hair and black robe seen from behind, alone in the centre of an immense empty marble corridor",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.9,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "El papa Urbano octavo lo admiraba. Antes de llegar al trono le había dedicado un poema en latín, y después lo recibió seis veces en audiencia.",
+      "imagePrompt": "A seventeenth-century pope and an old astronomer talking warmly in a Vatican garden",
+      "reuseImageOf": null,
+      "onScreenText": "Urbano VIII",
+      "camera": "pan-left",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "En mil seiscientos treinta y dos, Galileo publica un diálogo sobre los dos grandes sistemas del mundo. El papa le había pedido que incluyera su argumento favorito.",
+      "imagePrompt": "Three men in seventeenth-century dress debating around a table with a model of the planets",
+      "reuseImageOf": null,
+      "onScreenText": "El Diálogo, 1632",
+      "camera": "zoom-out",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "Y Galileo lo incluye. Pero lo pone en boca de Simplicio, el personaje que pierde todas las discusiones del libro.",
+      "imagePrompt": "Three men in seventeenth-century dress debating around a table with a model of the planets",
+      "reuseImageOf": 43,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "Los historiadores creen que no quiso burlarse. Da igual. [pausa] El papa se sintió ridiculizado, y así se lo repitió al embajador de Toscana.",
+      "imagePrompt": "17th century pope with pointed dark beard, red velvet cape and red cap, furious face, slamming a thick book shut on a desk",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "Un año después, Galileo es condenado por defender que la Tierra se mueve. En el juicio pesó, sobre todo, la doctrina. Pero su gran protector ya no estaba de su lado.",
+      "imagePrompt": "Old man with white beard in white robe kneeling on a marble floor, before him a row of seated cardinals in red robes, beam of yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "Roma, 1633",
+      "camera": "pan-left",
+      "estSeconds": 14.6,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "Galileo: el halago y el golpe",
+      "narration": "Pasará el resto de su vida bajo arresto domiciliario. Mismo hombre, mismo talento. Lo que cambió fue cómo se sintió el poderoso.",
+      "imagePrompt": "Old man with long white beard seen from behind, sitting at an open window, looking at a starry night sky over Tuscan hills with cypress trees",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "Lo que la ley no te cuenta",
+      "narration": "Vamos a separar la ley de la leyenda. Es mito que Fouquet cayera solo por una fiesta. Lo real es que la fiesta empeoró una situación que ya estaba perdida.",
+      "imagePrompt": "A theatre mask lying next to a pile of old legal documents, half lit, half in darkness",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "Lo que la ley no te cuenta",
+      "narration": "Y tampoco es una ley, como la de la gravedad. Jeffrey Pfeffer, profesor de Stanford, critica que el libro se apoya en casos sueltos y no en investigación sólida.",
+      "imagePrompt": "A castle built of playing cards, hearts and spades, balanced on a desk, collapsing on one side, blue wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 13.7,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "Lo que la ley no te cuenta",
+      "narration": "Entonces, ¿es mentira? No del todo. En dos mil dieciocho, tres investigadores estudiaron qué pasa cuando un jefe siente envidia de alguien de su equipo.",
+      "imagePrompt": "A modern office at dusk, a boss behind glass watching a bright young employee being congratulated",
+      "reuseImageOf": null,
+      "onScreenText": "Yu, Duffy y Tepper, 2018",
+      "camera": "pan-left",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "Lo que la ley no te cuenta",
+      "narration": "Vieron que esa envidia amenaza la autoestima del jefe. Y que a partir de ahí hay dos caminos: maltratar al empleado... o esforzarse por mejorar.",
+      "imagePrompt": "Crossroads with one lonely businessman seen from behind, left path dark with storm clouds, right path bright yellow sunshine",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Lo que la ley no te cuenta",
+      "narration": "¿De qué depende? De cómo ve a esa persona. Si la ve competente pero fría, es más probable el maltrato. Si la ve competente y cercana, que intente mejorar.",
+      "imagePrompt": "Two silhouettes of employees in an office, one with arms crossed in cold light, one offering a hand in warm light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 13.7,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Lo que la ley no te cuenta",
+      "narration": "Ese matiz lo cambia todo. [pausa] El problema no es que brilles. Es que tu luz le haga sentir pequeño.",
+      "imagePrompt": "Two silhouettes of employees in an office, one with arms crossed in cold light, one offering a hand in warm light",
+      "reuseImageOf": 52,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.9,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Lo que la ley no te cuenta",
+      "narration": "Así que no escondas tu talento. Cuida cómo lo presentas. Uno: antes de sorprender a tu jefe en público, cuéntaselo en privado.",
+      "imagePrompt": "Two people talking quietly in an empty meeting room before a presentation, chairs still empty",
+      "reuseImageOf": null,
+      "onScreenText": "1. Avisa antes en privado",
+      "camera": "pan-left",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Lo que la ley no te cuenta",
+      "narration": "Dos: comparte el mérito, pero solo el que sea verdad. Reconocer una ayuda real une. La adulación falsa se nota, y te convierte en alguien de quien nadie se fía.",
+      "imagePrompt": "A team around a table, one person gesturing towards another to share the applause",
+      "reuseImageOf": null,
+      "onScreenText": "2. Comparte el mérito real",
+      "camera": "zoom-out",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Lo que la ley no te cuenta",
+      "narration": "Tres: lee las señales. Si después de un éxito tuyo llegan el silencio, las bromas o las tareas menores, no lo ignores como hizo Fouquet.",
+      "imagePrompt": "An employee alone at a desk with a small trophy, colleagues turning their backs in the distance",
+      "reuseImageOf": null,
+      "onScreenText": "3. Lee las señales",
+      "camera": "pan-right",
+      "estSeconds": 11.8,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "Lo que la ley no te cuenta",
+      "narration": "Y cuatro: si para conservar tu sitio tienes que apagarte cada día, quizá no necesites más estrategia. Quizá necesites otro sitio.",
+      "imagePrompt": "One lone person seen from behind walking out of a dark tunnel towards a huge yellow sunrise over open fields",
+      "reuseImageOf": null,
+      "onScreenText": "4. No te apagues",
+      "camera": "zoom-in",
+      "estSeconds": 9.9,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "¿Y si el amo eres tú?",
+      "narration": "Hay una última forma de leer esta ley, y es la más incómoda. Dale la vuelta. [pausa] Imagina que el amo eres tú.",
+      "imagePrompt": "Office worker in a suit seen from behind facing a tall ornate mirror, in the mirror a king with a golden crown looks back",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "¿Y si el amo eres tú?",
+      "narration": "¿A quién has frenado alguna vez porque brillaba más que tú? El poder inseguro apaga velas. El que confía en sí mismo se rodea de luz.",
+      "imagePrompt": "One single tall lit candle in the dark, lighting a second candle that touches its flame, warm yellow glow, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "¿Y si el amo eres tú?",
+      "narration": "Cuéntame en los comentarios: ¿alguna vez has pagado el precio de brillar demasiado? Y suscríbete a Mental Growth para no perderte la segunda ley.",
+      "imagePrompt": "A long dark corridor lined with many closed doors, the first one open and glowing, the second slightly ajar",
+      "reuseImageOf": null,
+      "onScreenText": "Próximo episodio: ley 2",
+      "camera": "pan-right",
+      "estSeconds": 11.3,
+      "sfx": null
+    }
+  ]
+}

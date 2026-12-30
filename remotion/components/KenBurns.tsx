@@ -1,5 +1,6 @@
 import React from "react";
-import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { BACKGROUND } from "./Text";
 import type { Camera } from "../types";
 
 /**
@@ -8,6 +9,10 @@ import type { Camera } from "../types";
  */
 export const KenBurns: React.FC<{
   src: string;
+  /** Clip nacido de la imagen, que la releva en el segundo `videoFrom`. Comparten el movimiento de cámara. */
+  video?: string;
+  videoRate?: number;
+  videoFrom?: number;
   camera: Camera;
   durationInFrames: number;
   fade: number;
@@ -15,8 +20,10 @@ export const KenBurns: React.FC<{
   fadeOut?: boolean;
   /** Para vertical: la imagen 16:9 se recorta en el centro y se mueve más en horizontal. */
   vertical?: boolean;
-}> = ({ src, camera, durationInFrames, fade, fadeIn = true, fadeOut = true, vertical = false }) => {
+}> = ({ src, video, videoRate = 1, videoFrom = 0, camera, durationInFrames, fade, fadeIn = true, fadeOut = true, vertical = false }) => {
   const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const videoStart = Math.round(videoFrom * fps);
   const t = interpolate(frame, [0, durationInFrames], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
@@ -37,18 +44,27 @@ export const KenBurns: React.FC<{
   );
 
   return (
-    <AbsoluteFill style={{ opacity, overflow: "hidden", backgroundColor: "#0b0806" }}>
-      <Img
-        src={staticFile(src)}
-        style={{
-          position: "absolute",
-          width: "100%",
-          height: "100%",
-          objectFit: "cover",
-          scale: String(scale),
-          translate: `${x}% 0%`,
-        }}
-      />
+    <AbsoluteFill style={{ opacity, overflow: "hidden", backgroundColor: BACKGROUND }}>
+      <AbsoluteFill style={{ scale: String(scale), translate: `${x}% 0%` }}>
+        {/* En vertical, la imagen sobresale por los lados para que el paneo no enseñe el fondo. */}
+        <Img
+          src={staticFile(src)}
+          style={{ position: "absolute", width: vertical ? "130%" : "100%", maxWidth: "none", left: vertical ? "-15%" : 0, height: "100%", objectFit: "cover" }}
+        />
+        {video ? (
+          <Sequence from={videoStart}>
+            {/* Misma altura que la imagen: un clip algo menos ancho (832×480) no cambia de tamaño al relevarla. */}
+            <AbsoluteFill
+              style={{
+                alignItems: "center",
+                opacity: videoStart > 0 ? interpolate(frame, [videoStart, videoStart + 0.5 * fps], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 1,
+              }}
+            >
+              <OffthreadVideo src={staticFile(video)} playbackRate={videoRate} muted style={{ height: "100%", width: "auto", maxWidth: "none" }} />
+            </AbsoluteFill>
+          </Sequence>
+        ) : null}
+      </AbsoluteFill>
       {/* Viñeta para unificar el estilo y mejorar la legibilidad de subtítulos */}
       <AbsoluteFill
         style={{

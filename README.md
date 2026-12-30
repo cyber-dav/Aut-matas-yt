@@ -43,7 +43,7 @@ npm run stage -- <slug> images --scene 14 --cascade   # … y re-renderiza lo qu
 npm run stage -- <slug> voice --scene 7 --cascade
 ```
 
-Fases: `research`, `script`, `scenes` · `voice`, `images`, `music`, `mix`, `render`, `thumbnails`, `metadata`, `shorts`, `qa`.
+Fases: `research`, `script`, `scenes` · `voice`, `images`, `clips`, `music`, `mix`, `render`, `thumbnails`, `metadata`, `shorts`, `qa`.
 
 Cada fase es **idempotente**: si su salida existe, se salta (usa `--force` para rehacerla). Si algo falla, vuelve a lanzar el mismo comando y seguirá desde ahí. En imágenes y voz solo se regeneran las escenas que faltan.
 
@@ -58,6 +58,7 @@ episodes/<slug>/
   03-scenes.json       escenas: narración, prompt de imagen, cámara, rótulo, capítulo
   04-audio/            voz por escena, narration.wav, timestamps.json, music.mp3, mix.wav
   05-images/           ilustraciones 2048×1152
+  05-clips/            clips de vídeo de las escenas con videoPrompt
   06-render/           video.mp4 (H.264 + AAC, 1080p30), subtitles.srt, timeline.json
   07-thumbnail/        thumb-1..3.jpg (1280×720)
   08-metadata.md       5 títulos, descripción con capítulos reales y fuentes, etiquetas, hashtags
@@ -80,6 +81,7 @@ Se versionan en git los textos (brief, investigación, guion, escenas, metadatos
 
   Con cualquiera de los dos: Las `[pausa]` se convierten en silencios reales (`voice.pauseSeconds`) y se envían `previous_text`/`next_text` para que la entonación sea continua. A partir de los timestamps por carácter se calculan las palabras, los subtítulos y la duración real de cada escena. Al terminar avisa si el vídeo no cae entre 11:00 y 13:00 y propone cuántas palabras recortar o añadir.
 - **Imágenes**: interfaz `ImageProvider` (`src/providers/image/`). fal.ai es el proveedor por defecto; para cambiarlo, añade una clase y cámbialo en `config/channel.json`. La biblia de estilo y las prohibiciones se añaden a todos los prompts. Hay concurrencia limitada y reintentos.
+- **Clips de vídeo** (opcional, `src/providers/video/`): las escenas con `videoPrompt` en `03-scenes.json` se animan a partir de su ilustración. `clips.provider` en `config/channel.json` elige el origen. `local` (por defecto) importa clips hechos gratis en un PC con [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) (`sd-cli`) y Wan 2.2: la fase escribe `05-clips/jobs.json` (imagen, prompt, semilla y archivo de salida de cada escena, por `clipPriority`), se generan los `05-clips/NNN.webm` y al relanzarla los importa. Si falta alguno, esa escena usa la ilustración. Un clip más corto que su escena se ralentiza hasta 0,6× y antes se ve la ilustración de la que nace. `fal` usa fal.ai y es de pago: calcula el coste antes de empezar y se detiene sin gastar si supera `clips.maxUsdPerEpisode`. No se rehace en cascada; para repetir uno: `npm run stage -- <slug> clips --scene 14`. Las escenas sin `videoPrompt` siguen usando la ilustración con movimiento de cámara.
 - **Música**: ElevenLabs Music (instrumental, 5 min) en bucle con fundido cruzado. Si falla, usa una pista de `assets/music/`.
 - **Mezcla** (ffmpeg): la voz se normaliza en dos pasadas. La música baja **20 dB respecto a la voz** mientras se narra, con una envolvente calculada a partir de los tiempos reales, y suena más en la intro y la outro. El resultado final queda a **−14 LUFS**, con pico real ≤ −1,5 dBTP.
 - **Montaje** (Remotion, `remotion/`): Ken Burns según `camera`, fundidos de 0,5 s, subtítulos quemados de 2 líneas como máximo, rótulos de fecha/lugar, intro de 3 s y outro de 10 s con huecos para las tarjetas finales. Para previsualizar: `npm run studio`.
@@ -94,6 +96,8 @@ Con `voice.provider: "qwen3"`, `images.provider: "local"` y `music.provider: "sy
 - **Textos sin la API de Claude**: si en la carpeta del episodio existen `07-thumbnail-plan.json`, `08-metadata-plan.json` o `09-shorts-plan.json`, se usan en lugar de pedírselos a Claude. Las fases 1–3 (`01-research.md`, `02-script.md`, `03-scenes.json`) también pueden escribirse a mano; el piloto se hizo así.
 
 ## Configuración (`config/channel.json`)
+
+**Varios canales.** `config/channel.json` es el de Folio enterrado y la base de los demás. Cada canal nuevo tiene un `config/channels/<canal>.json` solo con lo que cambia (nombre, voz, estilo de imagen, colores en `theme`…). El episodio indica su canal en `channel` dentro de `00-brief.json`, o al crearlo: `npm run new -- "tema" --channel mental-growth`. Voz del canal: `npm run voice:design -- --channel mental-growth --seed 7`.
 
 Nombre del canal, voz (`voiceId`, modelo, estabilidad, velocidad), biblia de estilo visual, prompt base de la música, duración objetivo, rango de palabras, tipografías y colores (en `remotion/components/Text.tsx`) y precios para la estimación de costes.
 

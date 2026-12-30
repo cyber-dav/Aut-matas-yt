@@ -26,6 +26,8 @@ export function episodePaths(slug: string) {
     mix: join(dir, "04-audio", "mix.wav"),
     imagesDir: join(dir, "05-images"),
     image: (id: number) => join(dir, "05-images", `${pad(id)}.png`),
+    clipsDir: join(dir, "05-clips"),
+    clip: (id: number) => join(dir, "05-clips", `${pad(id)}.mp4`),
     renderDir: join(dir, "06-render"),
     video: join(dir, "06-render", "video.mp4"),
     subtitlesSrt: join(dir, "06-render", "subtitles.srt"),

@@ -13,6 +13,7 @@ import type { ShortProps, TimelineScene } from "../../remotion/types.js";
 import { loopMusic } from "./s6-audio.js";
 import { imageForScene } from "./s5-images.js";
 import { channelSystem } from "./prompts.js";
+import { clipForScene } from "./s5b-clips.js";
 import type { Stage, StageCtx } from "./types.js";
 
 const mock = () => process.env.PIPELINE_MOCK === "1";
@@ -69,7 +70,7 @@ export const thumbnailsStage: Stage = {
     const serveUrl = await bundleWith(join(paths.cacheDir, "public-thumbs"), files);
     for (const [i, o] of plan.options.slice(0, 3).entries()) {
       const out = join(paths.thumbsDir, `thumb-${i + 1}.jpg`);
-      await renderThumb({ serveUrl, out, props: { image: `thumb/bg-${i + 1}.png`, text: o.text, channelName: cfg.channel.name, align: o.align } });
+      await renderThumb({ serveUrl, out, props: { image: `thumb/bg-${i + 1}.png`, text: o.text, channelName: cfg.channel.name, theme: cfg.theme, align: o.align } });
     }
     writeJson(join(paths.thumbsDir, "thumbnails.json"), plan);
     log.ok(`3 miniaturas en 07-thumbnail/: ${plan.options.map((o) => `«${o.text}»`).join(", ")}`);
@@ -173,6 +174,7 @@ ${tooLong.length ? `- [ ] ⚠ Acorta los títulos de más de 60 caracteres.\n` :
 function readMusicNote(ctx: StageCtx): string {
   if (!existsSync(ctx.paths.musicMeta)) return "es de uso libre";
   const m = readJson<{ source: string; detail: string }>(ctx.paths.musicMeta);
+  if (m.source === "synth") return "es una pieza ambiental original creada por síntesis para este vídeo";
   return m.source === "elevenlabs" ? "se ha generado con ElevenLabs Music" : `procede de la Biblioteca de audio de YouTube (${m.detail})`;
 }
 
@@ -245,7 +247,11 @@ export const shortsStage: Stage = {
         const img = imageForScene(paths, s);
         const rel = `images/${basename(img)}`;
         files[rel] = img;
-        scenes.push({ id: s.id, image: rel, camera: s.camera, start: t.start - startT, end: i === b ? total : t.end - startT });
+        const end = i === b ? total : t.end - startT;
+        // 0,6 s: fundidos de entrada y salida del Short.
+        const clip = await clipForScene(ctx, s, end - (t.start - startT) + 0.6);
+        if (clip) files[`clips/${basename(clip.file)}`] = clip.file;
+        scenes.push({ id: s.id, image: rel, ...(clip ? { video: `clips/${basename(clip.file)}`, videoRate: clip.rate, videoFrom: clip.still } : {}), camera: s.camera, start: t.start - startT, end });
       }
       const words = ts.scenes.filter((s) => s.id >= ids[a] && s.id <= ids[b]).flatMap((s) => s.words);
       const cues = buildCues(words, -startT, 22, 2).filter((c) => c.start < voiceSecs + 0.5);
@@ -266,6 +272,7 @@ export const shortsStage: Stage = {
 
       const props: ShortProps = {
         channelName: cfg.channel.name,
+        theme: cfg.theme,
         fps: cfg.video.fps,
         totalSeconds: total,
         audio: "short.wav",

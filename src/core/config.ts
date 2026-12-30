@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
 import { ROOT } from "./paths.js";
@@ -10,6 +10,18 @@ const ChannelConfig = z.object({
     language: z.string(),
     audience: z.string(),
     tone: z.string(),
+    topic: z.string(),
+  }),
+  /** Colores del montaje, las miniaturas y los Shorts, y frase de la pantalla final. */
+  theme: z.object({
+    background: z.string(),
+    paper: z.string(),
+    muted: z.string(),
+    accent: z.string(),
+    highlight: z.string(),
+    outroText: z.string(),
+    /** Rótulos de fecha y lugar: texto fino o cartucho de cómic. */
+    labelStyle: z.enum(["line", "caption"]).default("line"),
   }),
   target: z.object({
     minutes: z.number(),
@@ -61,6 +73,15 @@ const ChannelConfig = z.object({
     negative: z.string(),
     thumbnailBoost: z.string(),
   }),
+  clips: z.object({
+    provider: z.enum(["local", "fal", "mock"]),
+    model: z.string(),
+    resolution: z.enum(["480P", "768P", "1080P"]),
+    usdPerSecond: z.number().positive(),
+    maxUsdPerEpisode: z.number().positive(),
+    concurrency: z.number().int().positive(),
+    motionStyle: z.string(),
+  }),
   music: z.object({
     provider: z.enum(["synth", "elevenlabs", "library"]),
     modelId: z.string(),
@@ -105,18 +126,37 @@ const ChannelConfig = z.object({
 
 export type ChannelConfig = z.infer<typeof ChannelConfig>;
 
-let cached: ChannelConfig | undefined;
+const cache = new Map<string, ChannelConfig>();
 
-/** Carga config/channel.json. PIPELINE_MOCK=1 sustituye voz, imágenes y música por generadores locales (sin APIs). */
-export function loadConfig(): ChannelConfig {
+type Json = Record<string, unknown>;
+const isObject = (v: unknown): v is Json => typeof v === "object" && v !== null && !Array.isArray(v);
+
+function merge(base: Json, over: Json): Json {
+  const out = { ...base };
+  for (const [k, v] of Object.entries(over)) out[k] = isObject(v) && isObject(out[k]) ? merge(out[k], v) : v;
+  return out;
+}
+
+/**
+ * Carga config/channel.json (Folio enterrado) y, si el episodio es de otro canal, le aplica encima
+ * config/channels/<canal>.json, que solo contiene lo que cambia. PIPELINE_MOCK=1 sustituye voz, imágenes y música por generadores locales (sin APIs).
+ */
+export function loadConfig(channel = ""): ChannelConfig {
+  const cached = cache.get(channel);
   if (cached) return cached;
-  const raw = JSON.parse(readFileSync(join(ROOT, "config", "channel.json"), "utf8"));
+  let raw: Json = JSON.parse(readFileSync(join(ROOT, "config", "channel.json"), "utf8"));
+  if (channel) {
+    const file = join(ROOT, "config", "channels", `${channel}.json`);
+    if (!existsSync(file)) throw new Error(`No existe la configuración del canal: config/channels/${channel}.json`);
+    raw = merge(raw, JSON.parse(readFileSync(file, "utf8")));
+  }
   const cfg = ChannelConfig.parse(raw);
   if (process.env.PIPELINE_MOCK === "1") {
     if (cfg.voice.provider === "elevenlabs") cfg.voice.provider = "mock"; // las voces locales (gratis) se mantienen
     if (cfg.images.provider === "fal") cfg.images.provider = "mock";
+    cfg.clips.provider = "mock"; // sin gráfica ni coste
     if (cfg.music.provider === "elevenlabs") cfg.music.provider = "library";
   }
-  cached = cfg;
+  cache.set(channel, cfg);
   return cfg;
 }

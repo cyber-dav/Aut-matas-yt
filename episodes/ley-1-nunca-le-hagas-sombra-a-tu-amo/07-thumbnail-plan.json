@@ -1,0 +1,19 @@
+{
+  "options": [
+    {
+      "text": "BRILLÓ DEMASIADO",
+      "imagePrompt": "A smiling French nobleman of 1661 holding a bright candelabra, behind him the huge dark shadow of a crowned king on the wall, subject on the right side of the frame, empty dark space on the left",
+      "align": "left"
+    },
+    {
+      "text": "NO ERA LA FIESTA",
+      "imagePrompt": "A stone-faced young French king in 1661 staring at the viewer, fireworks and a baroque palace glowing far behind him, subject on the left side of the frame, empty dark space on the right",
+      "align": "right"
+    },
+    {
+      "text": "TU JEFE LO NOTA",
+      "imagePrompt": "A small man standing in front of a tall golden throne, his shadow on the wall is a giant wearing a crown, subject on the right side of the frame, empty dark space on the left",
+      "align": "left"
+    }
+  ]
+}

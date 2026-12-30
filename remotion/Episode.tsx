@@ -3,7 +3,7 @@ import { AbsoluteFill, Easing, interpolate, Sequence, useCurrentFrame, useVideoC
 import { Audio } from "@remotion/media";
 import { staticFile } from "remotion";
 import { KenBurns } from "./components/KenBurns";
-import { ACCENT, Lower, PAPER, SERIF, SANS, Subtitles } from "./components/Text";
+import { ACCENT, BACKGROUND, Lower, MUTED, PAPER, SERIF, SANS, Subtitles, themeVars } from "./components/Text";
 import type { EpisodeProps } from "./types";
 
 export const Episode: React.FC<EpisodeProps> = (p) => {
@@ -13,7 +13,7 @@ export const Episode: React.FC<EpisodeProps> = (p) => {
   const outroFrom = Math.round((p.totalSeconds - p.outroSeconds) * fps);
 
   return (
-    <AbsoluteFill style={{ backgroundColor: "#0b0806" }}>
+    <AbsoluteFill style={{ ...themeVars(p.theme), backgroundColor: BACKGROUND }}>
       {p.scenes.map((s, i) => {
         // Cada escena se solapa con la siguiente durante el fundido.
         const from = Math.max(0, Math.round(s.start * fps) - (i === 0 ? 0 : Math.round(fade / 2)));
@@ -21,10 +21,10 @@ export const Episode: React.FC<EpisodeProps> = (p) => {
         const dur = Math.max(1, to - from);
         return (
           <Sequence key={s.id} from={from} durationInFrames={dur} name={`Escena ${s.id}`}>
-            <KenBurns src={s.image} camera={s.camera} durationInFrames={dur} fade={fade} />
+            <KenBurns src={s.image} video={s.video} videoRate={s.videoRate} videoFrom={s.videoFrom} camera={s.camera} durationInFrames={dur} fade={fade} />
             {s.onScreenText ? (
               <Sequence from={Math.round(fade / 2)} durationInFrames={dur} layout="none">
-                <Lower text={s.onScreenText} durationInFrames={dur} />
+                <Lower text={s.onScreenText} durationInFrames={dur} caption={p.theme?.labelStyle === "caption"} />
               </Sequence>
             ) : null}
           </Sequence>
@@ -36,7 +36,7 @@ export const Episode: React.FC<EpisodeProps> = (p) => {
       </Sequence>
 
       <Sequence from={outroFrom} durationInFrames={total - outroFrom} name="Outro">
-        <Outro channelName={p.channelName} image={p.outroImage} durationInFrames={total - outroFrom} />
+        <Outro text={p.theme?.outroText ?? "Sigue investigando con nosotros"} channelName={p.channelName} image={p.outroImage} durationInFrames={total - outroFrom} />
       </Sequence>
 
       <Subtitles cues={p.cues} />
@@ -54,12 +54,12 @@ const Intro: React.FC<{ channelName: string; title: string; durationInFrames: nu
   const spacing = interpolate(frame, [0, durationInFrames], [14, 22], { extrapolateRight: "clamp" });
   const line = interpolate(frame, [8, 40], [0, 360], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.bezier(0.16, 1, 0.3, 1) });
   return (
-    <AbsoluteFill style={{ backgroundColor: "#0b0806", opacity, justifyContent: "center", alignItems: "center", gap: 28 }}>
+    <AbsoluteFill style={{ backgroundColor: BACKGROUND, opacity, justifyContent: "center", alignItems: "center", gap: 28 }}>
       <div style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 110, color: PAPER, letterSpacing: spacing, textTransform: "uppercase" }}>
         {channelName}
       </div>
       <div style={{ width: line, height: 3, backgroundColor: ACCENT }} />
-      <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 46, color: "#c9b99a", maxWidth: 1400, textAlign: "center" }}>
+      <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 46, color: MUTED, maxWidth: 1400, textAlign: "center" }}>
         {title}
       </div>
     </AbsoluteFill>
@@ -67,7 +67,7 @@ const Intro: React.FC<{ channelName: string; title: string; durationInFrames: nu
 };
 
 /** Pantalla final: deja libre la zona de tarjetas de YouTube (vídeo y suscripción). */
-const Outro: React.FC<{ channelName: string; image: string; durationInFrames: number }> = ({ channelName, image, durationInFrames }) => {
+const Outro: React.FC<{ text: string; channelName: string; image: string; durationInFrames: number }> = ({ text, channelName, image, durationInFrames }) => {
   const frame = useCurrentFrame();
   const fadeIn = interpolate(frame, [0, 20], [0, 1], { extrapolateRight: "clamp" });
   return (
@@ -79,8 +79,8 @@ const Outro: React.FC<{ channelName: string; image: string; durationInFrames: nu
         <div style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 72, color: PAPER, letterSpacing: 10, textTransform: "uppercase" }}>
           {channelName}
         </div>
-        <div style={{ marginTop: 14, fontFamily: SANS, fontSize: 34, color: "#c9b99a" }}>
-          Sigue investigando con nosotros
+        <div style={{ marginTop: 14, fontFamily: SANS, fontSize: 34, color: MUTED }}>
+          {text}
         </div>
       </AbsoluteFill>
       {/* Huecos guía para las tarjetas finales (se verán solo como marcos tenues) */}

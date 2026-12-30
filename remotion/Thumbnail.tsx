@@ -1,14 +1,14 @@
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
-import { ACCENT, PAPER, SANS } from "./components/Text";
+import { ACCENT, HIGHLIGHT, PAPER, SANS, themeVars } from "./components/Text";
 import type { ThumbnailProps } from "./types";
 
 /** Miniatura 1280×720: ilustración contrastada + 2–4 palabras enormes, legibles en móvil. */
-export const Thumbnail: React.FC<ThumbnailProps> = ({ image, text, align }) => {
+export const Thumbnail: React.FC<ThumbnailProps> = ({ image, text, align, theme }) => {
   const words = text.trim().split(/\s+/);
   const fontSize = words.join(" ").length > 16 ? 108 : 132;
   return (
-    <AbsoluteFill style={{ backgroundColor: "#000" }}>
+    <AbsoluteFill style={{ ...themeVars(theme), backgroundColor: "#000" }}>
       <Img src={staticFile(image)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.25) saturate(1.1) brightness(0.95)" }} />
       <AbsoluteFill
         style={{
@@ -36,7 +36,7 @@ export const Thumbnail: React.FC<ThumbnailProps> = ({ image, text, align }) => {
               }}
             >
               {line.split(" ").map((w, j) => (
-                <span key={j} style={{ color: /[¿?!¡]/.test(w) || isAccentWord(w) ? "#e33b2e" : undefined }}>
+                <span key={j} style={{ color: /[¿?!¡]/.test(w) || isAccentWord(w) ? HIGHLIGHT : undefined }}>
                   {j > 0 ? " " : ""}
                   {w}
                 </span>

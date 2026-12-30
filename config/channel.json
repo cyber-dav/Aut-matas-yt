@@ -4,7 +4,16 @@
     "tagline": "Historia oscura y misterios de España, contados con rigor",
     "language": "es-ES",
     "audience": "adultos curiosos de 25 a 55 años",
-    "tone": "narrador documental, intrigante y riguroso; nunca sensacionalista ni morboso"
+    "tone": "narrador documental, intrigante y riguroso; nunca sensacionalista ni morboso",
+    "topic": "historia oscura y misterios históricos"
+  },
+  "theme": {
+    "background": "#0b0806",
+    "paper": "#efe4cf",
+    "muted": "#c9b99a",
+    "accent": "#9e1b1b",
+    "highlight": "#e33b2e",
+    "outroText": "Sigue investigando con nosotros"
   },
   "target": {
     "minutes": 12,
@@ -65,6 +74,16 @@
     "styleBibleEn": "hand-painted digital illustration in the style of an antique engraving, aged paper texture, dark palette of blacks and sepia with a single deep crimson accent, chiaroscuro lighting, unsettling atmosphere, no text, no letters, no watermark",
     "negative": "no gore, no blood, no corpses, no nudity, no photorealism, no modern objects, no text",
     "thumbnailBoost": "higher contrast, bold silhouette, strong rim light, dramatic composition, single clear focal subject, readable at small size"
+  },
+  "clips": {
+    "_nota": "Solo se usa en escenas con videoPrompt. provider local: clips hechos gratis en el PC con sd-cli (Wan 2.2), que se importan de 05-clips/NNN.webm. model, resolution y usdPerSecond son de provider fal. Precio de H3 Max Turbo a 768p según fal.ai (0,08 a 1080p); revísalo antes de producir",
+    "provider": "local",
+    "model": "minimax/h3-max-turbo/image-to-video",
+    "resolution": "768P",
+    "usdPerSecond": 0.04,
+    "maxUsdPerEpisode": 40,
+    "concurrency": 3,
+    "motionStyle": "Keep the exact art style, characters and lighting of the first frame. Slow, natural cinematic motion, one continuous shot. No text, no captions, nobody speaks."
   },
   "music": {
     "provider": "synth",
