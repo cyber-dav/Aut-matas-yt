@@ -1,0 +1,7 @@
+{
+  "options": [
+    { "text": "¿QUIÉN|LO DEJÓ|*ESCAPAR?*", "imagePrompt": "Napoleón (escena 2)", "align": "left", "scene": 2, "crop": { "x": 0.5, "y": 0.4, "zoom": 1.1 } },
+    { "text": "HAS PICADO|*EL ANZUELO*", "imagePrompt": "Rostro iluminado por un móvil (escena 63)", "align": "right", "scene": 63, "crop": { "x": 0.5, "y": 0.45, "zoom": 1.1 } },
+    { "text": "DEJA DE|*PERSEGUIR*", "imagePrompt": "Talleyrand (escena 12)", "align": "left", "scene": 12, "crop": { "x": 0.5, "y": 0.4, "zoom": 1.1 } }
+  ]
+}

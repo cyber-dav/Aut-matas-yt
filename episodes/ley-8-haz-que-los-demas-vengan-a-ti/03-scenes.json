@@ -1,0 +1,754 @@
+{
+  "title": "Ley 8 del poder: haz que los demás vengan a ti",
+  "chapters": [
+    {
+      "title": "El emperador que se escapó",
+      "firstSceneId": 1
+    },
+    {
+      "title": "Qué dice la octava ley",
+      "firstSceneId": 5
+    },
+    {
+      "title": "¿Le tendieron una trampa a Napoleón?",
+      "firstSceneId": 11
+    },
+    {
+      "title": "El arquitecto que se metió en la cama",
+      "firstSceneId": 23
+    },
+    {
+      "title": "El pañuelo de Wall Street",
+      "firstSceneId": 35
+    },
+    {
+      "title": "La flota que cruzó medio mundo",
+      "firstSceneId": 42
+    },
+    {
+      "title": "Lo que dice la psicología",
+      "firstSceneId": 51
+    },
+    {
+      "title": "¿Quién ha puesto el cebo?",
+      "firstSceneId": 63
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "El emperador que se escapó",
+      "narration": "Isla de Elba, veintiséis de febrero de mil ochocientos quince. El prisionero más peligroso de Europa sube a un barco. Y nadie lo detiene.",
+      "imagePrompt": "Napoleon seen from behind in grey coat and black bicorne hat, walking on a pier towards a sailing ship at night, yellow moon",
+      "reuseImageOf": null,
+      "onScreenText": "Isla de Elba, 26 de febrero de 1815",
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "El emperador que se escapó",
+      "narration": "Se llama Napoleón Bonaparte. Tiene siete barcos pequeños y unas mil personas. El inglés que debía vigilarlo está de viaje.",
+      "imagePrompt": "Portrait of Napoleon Bonaparte, black bicorne hat, dark blue uniform, centered, intense stare, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": "Napoleón Bonaparte",
+      "camera": "pan-left",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "El emperador que se escapó",
+      "narration": "Tres semanas después vuelve a gobernar Francia. Cien días más tarde lo pierde todo, y esta vez para siempre. [pausa] Demasiado fácil, ¿no?",
+      "imagePrompt": "An empty golden throne in a dark palace hall, a black bicorne hat lying on the floor, hard yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "El emperador que se escapó",
+      "narration": "¿Y si alguien le dejó la puerta abierta a propósito? ¿Y si la libertad era el cebo? Es la octava ley del poder: haz que los demás vengan a ti.",
+      "imagePrompt": "A half open iron prison door, bright yellow light coming through, long black shadow on a dark blue floor",
+      "reuseImageOf": null,
+      "onScreenText": "Ley 8",
+      "camera": "pan-right",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "Qué dice la octava ley",
+      "narration": "Es la octava de Las cuarenta y ocho leyes del poder, de Robert Greene. Y dice algo más: si hace falta, usa un cebo.",
+      "imagePrompt": "A big yellow cheese on a wooden mousetrap, centered, dark blue floor, giant hard shadow",
+      "reuseImageOf": null,
+      "onScreenText": "Robert Greene, 1998",
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "Qué dice la octava ley",
+      "narration": "La idea es sencilla. Quien persigue se cansa, improvisa y juega en campo ajeno. Quien espera descansa, prepara el terreno y elige el momento.",
+      "imagePrompt": "A calm spider waiting at the centre of a big white web, dark blue night, yellow moon behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "Qué dice la octava ley",
+      "narration": "Seguro que lo has vivido. Escribes tú, llamas tú, vas tú hasta su oficina. Y cuando por fin te sientas, [pausa] ya has perdido un poco.",
+      "imagePrompt": "A tired young man in a suit sitting alone on a chair in a long empty office corridor, waiting, blue shadows, yellow door",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "Qué dice la octava ley",
+      "narration": "Greene lo resume con un oso y un tarro de miel. El cazador no corre detrás del oso. Pone la miel, y espera.",
+      "imagePrompt": "A big brown bear sniffing a jar of yellow honey in a dark blue forest",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "Qué dice la octava ley",
+      "narration": "Hoy vamos a ponerla a prueba con cuatro historias: un emperador, un arquitecto que se mete en la cama, un pañuelo en Wall Street y una flota que da media vuelta al mundo.",
+      "imagePrompt": "An old chessboard seen from above, one yellow piece alone in front of many dark blue pieces, hard shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 14.0,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "Qué dice la octava ley",
+      "narration": "Y te aviso: una de ellas es de las más famosas del libro. [pausa] Y las pruebas apuntan justo en la dirección contraria.",
+      "imagePrompt": "An old chessboard seen from above, one yellow piece alone in front of many dark blue pieces, hard shadows",
+      "reuseImageOf": 9,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "¿Le tendieron una trampa a Napoleón?",
+      "narration": "Empecemos por el emperador. Congreso de Viena, otoño de mil ochocientos catorce. Los vencedores se reparten Europa, y Napoleón reina en una isla diminuta.",
+      "imagePrompt": "Diplomats in 1814 tailcoats around a big round table with a map, candle light, seen from above",
+      "reuseImageOf": null,
+      "onScreenText": "Viena, 1814",
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "¿Le tendieron una trampa a Napoleón?",
+      "narration": "En la sala hay un hombre que no se altera nunca: Talleyrand, el ministro francés. Sirvió a Napoleón, lo traicionó, y ahora trabaja para el nuevo rey.",
+      "imagePrompt": "Portrait of an old French diplomat with powdered white hair, high white collar and black coat, sly half smile, centered, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": "Talleyrand",
+      "camera": "pan-right",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "¿Le tendieron una trampa a Napoleón?",
+      "narration": "Según Greene, Talleyrand planeó la fuga. Quería que Napoleón volviera antes de tiempo, con una Francia agotada, para poder aplastarlo del todo.",
+      "imagePrompt": "An old hand with white lace cuff moving a black chess knight on a board, yellow candle light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "¿Le tendieron una trampa a Napoleón?",
+      "narration": "Es una historia magnífica. El cazador inmóvil, el oso que huele la miel. Solo falta una cosa. [pausa] Las pruebas.",
+      "imagePrompt": "An old hand with white lace cuff moving a black chess knight on a board, yellow candle light",
+      "reuseImageOf": 13,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 8.1,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "¿Le tendieron una trampa a Napoleón?",
+      "narration": "Porque esto es lo que Talleyrand hacía de verdad aquel otoño: pedir que se llevaran a Napoleón todavía más lejos. A las islas Azores, en mitad del Atlántico.",
+      "imagePrompt": "A tiny lonely green island in the middle of a huge dark blue ocean, seen from the sky, yellow sunset",
+      "reuseImageOf": null,
+      "onScreenText": "Octubre de 1814: ¿a las Azores?",
+      "camera": "zoom-out",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "¿Le tendieron una trampa a Napoleón?",
+      "narration": "Si quieres que alguien muerda el anzuelo, no pides que alejen el anzuelo. Y Napoleón se enteró de ese plan. Tenía espías.",
+      "imagePrompt": "A man in a dark cloak and hat whispering behind a stone column at night, yellow lantern",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "¿Le tendieron una trampa a Napoleón?",
+      "narration": "Además, Francia le debía dos millones de francos al año. No le pagó nunca. Se quedaba sin dinero, separado de su hijo y con miedo a que lo secuestraran.",
+      "imagePrompt": "An empty open wooden treasure chest with a few gold coins, dark blue room, candle",
+      "reuseImageOf": null,
+      "onScreenText": "2 millones al año, sin pagar",
+      "camera": "zoom-in",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "¿Le tendieron una trampa a Napoleón?",
+      "narration": "¿Y cuando llega la noticia a Viena? El siete de marzo, Metternich, el ministro austriaco, se la enseña a Talleyrand. Y en sus memorias cuenta la conversación.",
+      "imagePrompt": "Two diplomats in black 1815 tailcoats talking face to face by a tall window at dawn, one holding a letter",
+      "reuseImageOf": null,
+      "onScreenText": "Viena, 7 de marzo de 1815",
+      "camera": "pan-left",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "¿Le tendieron una trampa a Napoleón?",
+      "narration": "Talleyrand dice: desembarcará en Italia y se meterá en Suiza. Metternich responde: irá derecho a París. [pausa] El supuesto cerebro del plan no sabía adónde iba.",
+      "imagePrompt": "An old map of Europe on a table with a small black ship figure on it, a yellow candle, hard shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "¿Le tendieron una trampa a Napoleón?",
+      "narration": "Y a su rey le escribió que lo más probable era el norte de Italia. Se equivocó. Napoleón ya había pisado Francia el uno de marzo.",
+      "imagePrompt": "Napoleon in grey coat and black bicorne hat walking on a beach, few soldiers behind him, sunrise, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": "1 de marzo de 1815",
+      "camera": "pan-right",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "¿Le tendieron una trampa a Napoleón?",
+      "narration": "Así que la versión que mejor encaja es menos elegante. A Napoleón no lo atrajo un cebo. [pausa] Lo empujaron: sin dinero, amenazado y mal vigilado.",
+      "imagePrompt": "A small wooden sailing ship alone on rough dark blue waves at night, yellow light on the horizon",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "¿Le tendieron una trampa a Napoleón?",
+      "narration": "Y aquí hay una lección. Cuando algo sale bien, siempre aparece un genio que lo tenía todo planeado. A veces solo es alguien que supo aprovecharlo.",
+      "imagePrompt": "A small wooden sailing ship alone on rough dark blue waves at night, yellow light on the horizon",
+      "reuseImageOf": 21,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "El arquitecto que se metió en la cama",
+      "narration": "Segunda prueba, y esta es deliciosa. Florencia, hacia mil cuatrocientos veintitrés. La catedral lleva más de un siglo en obras y le falta lo más difícil: la cúpula.",
+      "imagePrompt": "Medieval Florence cathedral with an unfinished open dome under construction, wooden cranes, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": "Florencia, hacia 1423",
+      "camera": "zoom-out",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "El arquitecto que se metió en la cama",
+      "narration": "Filippo Brunelleschi dice que sabe cerrarla. Pero no se fían del todo, y le ponen un compañero: Lorenzo Ghiberti, su gran rival. Mismo cargo y mismo sueldo.",
+      "imagePrompt": "Portrait of a bald middle-aged Renaissance architect in a dark blue robe, clever stern face, centered, yellow background",
+      "reuseImageOf": null,
+      "onScreenText": "Filippo Brunelleschi",
+      "camera": "pan-right",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "El arquitecto que se metió en la cama",
+      "narration": "Brunelleschi está convencido de que el otro no sabe hacerlo. Podría quejarse. Podría discutir en cada reunión. [pausa] En lugar de eso, se mete en la cama.",
+      "imagePrompt": "A bald Renaissance man lying in bed with a white bandage around his head, blue blanket, candle light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "El arquitecto que se metió en la cama",
+      "narration": "Según cuenta Vasari, se venda la cabeza y se queja de un dolor en el costado. Justo cuando toca colocar una pieza clave: un enorme anillo de vigas de madera.",
+      "imagePrompt": "Huge wooden beams and ropes on top of an unfinished stone dome, medieval crane, dark blue sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.8,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "El arquitecto que se metió en la cama",
+      "narration": "La obra se para. Los maestros van a su casa a preguntarle qué hacen. Y él responde: tenéis a Lorenzo. Que haga algo él.",
+      "imagePrompt": "Three worried medieval builders with caps in hands standing next to a bed, yellow candle light, dark blue room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "El arquitecto que se metió en la cama",
+      "narration": "Fíjate en la jugada. No ataca a su rival. No dice una mala palabra. Solo se aparta, y deja que el hueco hable.",
+      "imagePrompt": "An empty wooden stool and architect tools on a table in a Renaissance workshop, yellow light from the window",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "El arquitecto que se metió en la cama",
+      "narration": "Ghiberti coloca unas cuantas vigas. Entonces Brunelleschi se cura de golpe, sube a la obra, dice que aquello está mal hecho y lo rehace.",
+      "imagePrompt": "A bald Renaissance architect in a dark blue robe standing on a high scaffold pointing down, city roofs below, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "El arquitecto que se metió en la cama",
+      "narration": "Greene remata la historia con el despido de Ghiberti. Y aquí toca abrir los archivos de la catedral, porque se conservan las cuentas.",
+      "imagePrompt": "Old thick leather account books piled on a dark wooden table, one yellow candle, hard shadows",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "El arquitecto que se metió en la cama",
+      "narration": "En mil cuatrocientos veintisiete, Ghiberti seguía cobrando como supervisor de la cúpula. No lo echaron. Pero hay un detalle mejor.",
+      "imagePrompt": "Two piles of gold coins on a dark blue cloth, one small and one very tall, hard yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "1427: Ghiberti sigue cobrando",
+      "camera": "zoom-out",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "El arquitecto que se metió en la cama",
+      "narration": "Los dos empezaron con treinta y seis florines al año. Ghiberti se quedó en treinta y seis. [pausa] Brunelleschi subió a cien.",
+      "imagePrompt": "Two piles of gold coins on a dark blue cloth, one small and one very tall, hard yellow light",
+      "reuseImageOf": 31,
+      "onScreenText": "36 florines frente a 100",
+      "camera": "pan-right",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "El arquitecto que se metió en la cama",
+      "narration": "Y ojo: la escena de la cama viene de un biógrafo que lo admiraba, y puede estar adornada. Pero la idea funciona por algo: él era realmente imprescindible.",
+      "imagePrompt": "The huge finished red brick dome of Florence cathedral above the city roofs, yellow sunset",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "El arquitecto que se metió en la cama",
+      "narration": "Si te apartas y todo sigue igual, no has puesto un cebo. [pausa] Has dado una pista.",
+      "imagePrompt": "An empty office chair at a desk, people working normally behind it, blue room, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 6.8,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "El pañuelo de Wall Street",
+      "narration": "Tercera prueba, y la más tramposa. Nueva York, siglo diecinueve. Daniel Drew empezó vendiendo ganado y acabó como uno de los especuladores más temidos de la bolsa.",
+      "imagePrompt": "Portrait of an old wrinkled nineteenth-century businessman with black top hat and shabby black coat, sly eyes, centered, yellow background",
+      "reuseImageOf": null,
+      "onScreenText": "Daniel Drew",
+      "camera": "zoom-out",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "El pañuelo de Wall Street",
+      "narration": "Cuentan que un día entró en un club lleno de inversores. Parecía nervioso. Sacó un pañuelo para secarse la frente, y se le cayó un papelito.",
+      "imagePrompt": "A small folded white paper falling from a big red handkerchief to the floor, black shoes, dark wooden room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "El pañuelo de Wall Street",
+      "narration": "Lo recogieron en cuanto salió. Era una orden de comprar ciertas acciones. Un soplo de oro. Corrieron a comprarlas. [pausa] Y se las vendía él.",
+      "imagePrompt": "Greedy nineteenth-century businessmen in top hats bending down to look at a small paper on the floor, yellow gas lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "El pañuelo de Wall Street",
+      "narration": "No hemos encontrado un documento de la época que lo confirme, y sobre Drew circula hasta un diario falso. Tómalo como una anécdota.",
+      "imagePrompt": "A magnifying glass over an old closed diary on a dark desk, yellow lamp light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.8,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "El pañuelo de Wall Street",
+      "narration": "Pero explica el cebo perfecto: no parece un regalo. Parece un descuido. Nadie desconfía de lo que cree haber descubierto solo.",
+      "imagePrompt": "A shiny gold coin lying on a dark empty street at night, a thin thread tied to it, yellow street lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "El pañuelo de Wall Street",
+      "narration": "¿Y cómo acabó el rey de los cebos? En mil ochocientos setenta, sus propios socios lo atraparon en una maniobra de bolsa. Perdió un millón y medio de dólares.",
+      "imagePrompt": "An old man in black top hat sitting alone on stairs with head in his hands, blue shadows, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": "1870",
+      "camera": "pan-right",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "El pañuelo de Wall Street",
+      "narration": "Seis años después estaba arruinado. Quien vive de poner trampas [pausa] acaba rodeado de gente que también sabe ponerlas.",
+      "imagePrompt": "An old man in black top hat sitting alone on stairs with head in his hands, blue shadows, yellow lamp",
+      "reuseImageOf": 40,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 7.7,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "La flota que cruzó medio mundo",
+      "narration": "Última prueba. Octubre de mil novecientos cuatro. Rusia y Japón están en guerra, y el zar envía su flota del Báltico al otro lado del planeta.",
+      "imagePrompt": "A long line of 1900s grey steel battleships with black smoke on a dark blue sea, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": "Octubre de 1904",
+      "camera": "pan-left",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "La flota que cruzó medio mundo",
+      "narration": "Son unos treinta y tres mil kilómetros. Más de siete meses. Cargan carbón en alta mar, con calor, enfermedades y comida en mal estado.",
+      "imagePrompt": "Exhausted sailors covered in coal dust carrying sacks on the deck of an old steel warship, hot yellow sun",
+      "reuseImageOf": null,
+      "onScreenText": "33.000 kilómetros",
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "La flota que cruzó medio mundo",
+      "narration": "La primera noche de nervios llega pronto. En el mar del Norte confunden unos pesqueros ingleses con torpederos japoneses, y abren fuego. Están a medio mundo de Japón.",
+      "imagePrompt": "Small fishing boats in fog at night lit by a strong yellow searchlight from a big dark warship",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "La flota que cruzó medio mundo",
+      "narration": "Greene cuenta que Japón los atrajo con rumores falsos. En las fuentes que hemos consultado, el motivo es otro: iban a salvar la base de Port Arthur.",
+      "imagePrompt": "A fortified harbour with old cannons on a hill above the sea, dark blue dusk, yellow explosions of light far away",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "La flota que cruzó medio mundo",
+      "narration": "Y en enero, a mitad de viaje, Port Arthur se rinde. Ya no hay nada que salvar. [pausa] Y aun así, siguen adelante.",
+      "imagePrompt": "A Russian admiral with grey beard and dark blue uniform reading a telegram on a ship bridge, worried, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": "Port Arthur se rinde",
+      "camera": "pan-left",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "La flota que cruzó medio mundo",
+      "narration": "Mientras tanto, el almirante japonés Togo hace lo más difícil. Esperar. Repara sus barcos, entrena a sus artilleros y vigila el mar.",
+      "imagePrompt": "A Japanese admiral with short grey beard, dark blue uniform and white cap, standing calm on a ship deck, sea behind, yellow sun",
+      "reuseImageOf": null,
+      "onScreenText": "Almirante Togo",
+      "camera": "zoom-out",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "La flota que cruzó medio mundo",
+      "narration": "El veintisiete de mayo de mil novecientos cinco, de madrugada y con niebla, un barco japonés ve unas luces. Son las de un buque hospital ruso.",
+      "imagePrompt": "A white ship with bright yellow lights in thick fog on a dark blue sea at night, seen from far away",
+      "reuseImageOf": null,
+      "onScreenText": "Tsushima, 27 de mayo de 1905",
+      "camera": "pan-right",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "La flota que cruzó medio mundo",
+      "narration": "En dos días, Rusia pierde sus once acorazados. Mueren más de cuatro mil marinos rusos. Del lado japonés, ciento diecisiete.",
+      "imagePrompt": "A big steel battleship tilting on the horizon under black smoke, dark blue sea, yellow sunset",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 8.5,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "La flota que cruzó medio mundo",
+      "narration": "No hizo falta un cebo brillante. Un bando llegaba agotado, con los cascos sucios. El otro estaba en casa. [pausa] Ahí sí: punto para Greene.",
+      "imagePrompt": "A big steel battleship tilting on the horizon under black smoke, dark blue sea, yellow sunset",
+      "reuseImageOf": 49,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y en una oficina, funciona igual? Unos investigadores dejaron a unos estudiantes decorar un despacho durante veinte minutos. Su cartel, su silla, su llave.",
+      "imagePrompt": "A young woman decorating a small office with plants and a yellow chair, blue wall, smiling",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Después negociaron allí el precio de un café con un visitante. ¿Resultado? Los que jugaban en casa salían claramente mejor parados.",
+      "imagePrompt": "Two young people facing each other across a desk, a bag of coffee between them, yellow light, blue wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.9,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Uno de los autores habla de llevarse entre un sesenta y un ciento sesenta por ciento más. Y solo habían pasado veinte minutos en ese despacho.",
+      "imagePrompt": "Two young people facing each other across a desk, a bag of coffee between them, yellow light, blue wall",
+      "reuseImageOf": 52,
+      "onScreenText": "Entre un 60 y un 160 % más",
+      "camera": "zoom-in",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Pero hay truco. Cuando a los visitantes les hacían creer que eran grandes negociadores, la ventaja casi desaparecía. [pausa] Pesaba la confianza, no solo la silla.",
+      "imagePrompt": "A confident woman in a blue suit entering a bright yellow doorway, seen from the front, long shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y el cebo? Otro experimento. Una mesa con bolígrafos trucados: unos dan calambre, otros no. Si la gente sabe cuáles son, prueba unos tres.",
+      "imagePrompt": "Many yellow pens lined up on a dark blue table, a hand reaching for one, small electric spark",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Si no lo sabe, prueba unos cinco. Se arriesgan a un calambre solo por resolver la duda. La curiosidad es un cebo [pausa] incluso cuando duele.",
+      "imagePrompt": "Many yellow pens lined up on a dark blue table, a hand reaching for one, small electric spark",
+      "reuseImageOf": 55,
+      "onScreenText": "3 bolígrafos frente a 5",
+      "camera": "pan-right",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y hacerse el difícil en el amor? Un estudio encontró algo curioso: si la otra persona ya está interesada, te desea más, pero le gustas menos.",
+      "imagePrompt": "A woman looking away while a man holding one yellow flower waits behind her, dark blue evening street",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y si no estaba interesada, pierdes las dos cosas. Hacerse esperar no crea el interés. [pausa] Solo juega con el que ya había.",
+      "imagePrompt": "A single yellow flower abandoned on a park bench at night, dark blue shadows, nobody",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Entonces, ¿qué hacemos? Uno: elige el terreno. Tu despacho, tu horario o, al menos, un sitio neutral. Y si te toca ir de visita, prepárate el doble.",
+      "imagePrompt": "Two armchairs facing each other in an elegant room, one lit in yellow, the other in blue shadow",
+      "reuseImageOf": null,
+      "onScreenText": "1. Elige el terreno",
+      "camera": "zoom-out",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Dos: que el cebo sea de verdad. Un trabajo bien hecho, una buena idea compartida gratis. Eso atrae a la gente y no la hace sentirse engañada.",
+      "imagePrompt": "A craftsman at his workbench with one bright lamp, people outside looking through the shop window, blue night",
+      "reuseImageOf": null,
+      "onScreenText": "2. Un cebo de verdad",
+      "camera": "pan-right",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 61,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Tres: si algo te llega demasiado fácil, un chollo, un secreto, un descuido, pregúntate a quién se le ha caído el pañuelo.",
+      "imagePrompt": "A shiny gift box with yellow ribbon alone in the middle of a dark blue empty room, giant shadow like a claw",
+      "reuseImageOf": null,
+      "onScreenText": "3. ¿A quién se le ha caído?",
+      "camera": "zoom-in",
+      "estSeconds": 9.4,
+      "sfx": null
+    },
+    {
+      "id": 62,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y cuatro: no conviertas la espera en excusa. El propio Greene admite que a veces conviene golpear primero. Si nadie sabe que existes, nadie va a venir.",
+      "imagePrompt": "A runner starting to sprint on a road towards a huge yellow sun, seen from behind, dark blue ground",
+      "reuseImageOf": null,
+      "onScreenText": "4. Esperar no es esconderse",
+      "camera": "pan-left",
+      "estSeconds": 11.5,
+      "sfx": null
+    },
+    {
+      "id": 63,
+      "chapter": "¿Quién ha puesto el cebo?",
+      "narration": "Queda la pregunta incómoda. Cada notificación, cada oferta que caduca esta noche, es un tarro de miel. Alguien está esperando quieto a que tú te muevas.",
+      "imagePrompt": "Close-up of a young man's face lit by a phone in the dark, yellow light on his face, blue room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 64,
+      "chapter": "¿Quién ha puesto el cebo?",
+      "narration": "El poder no está en quedarse inmóvil. Está en saber por qué te mueves: [pausa] porque tú quieres, o porque alguien ha puesto la miel.",
+      "imagePrompt": "A person seen from behind at a crossroads of two paths, dark blue field, huge yellow sun",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 65,
+      "chapter": "¿Quién ha puesto el cebo?",
+      "narration": "Cuéntame en los comentarios: ¿cuál es el mejor cebo en el que has picado? Y suscríbete a Mental Growth para no perderte la novena ley.",
+      "imagePrompt": "A person seen from behind at a crossroads of two paths, dark blue field, huge yellow sun",
+      "reuseImageOf": 64,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.6,
+      "sfx": null
+    }
+  ]
+}
