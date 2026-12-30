@@ -1,0 +1,739 @@
+{
+  "title": "Ley 9 del poder: gana con tus acciones, no discutas",
+  "chapters": [
+    {
+      "title": "La nariz del David",
+      "firstSceneId": 1
+    },
+    {
+      "title": "Qué dice la novena ley",
+      "firstSceneId": 6
+    },
+    {
+      "title": "Miguel Ángel y el puñado de polvo",
+      "firstSceneId": 13
+    },
+    {
+      "title": "El ingeniero que quiso tener razón",
+      "firstSceneId": 25
+    },
+    {
+      "title": "El médico que tenía los datos",
+      "firstSceneId": 38
+    },
+    {
+      "title": "Lo que dice la psicología",
+      "firstSceneId": 51
+    },
+    {
+      "title": "Razón o resultado",
+      "firstSceneId": 62
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "La nariz del David",
+      "narration": "Florencia, año mil quinientos cuatro. Un escultor está a punto de terminar la estatua más famosa del mundo. Y el hombre que manda en la ciudad se planta delante y le dice: la nariz es demasiado gruesa.",
+      "imagePrompt": "Close-up of the colossal white marble head of a young man with curly hair, looming over a small Renaissance nobleman in a blue robe who points up at it",
+      "reuseImageOf": null,
+      "onScreenText": "Florencia, 1504",
+      "camera": "zoom-in",
+      "estSeconds": 16.0,
+      "sfx": null
+    },
+    {
+      "id": 2,
+      "chapter": "La nariz del David",
+      "narration": "El escultor se llama Miguel Ángel. Sabe que la nariz está bien. Podría explicarlo. Podría enfadarse. Y no dice ni una palabra.",
+      "imagePrompt": "Portrait of a bearded young Renaissance sculptor with messy dark hair, lips pressed together, dusty white work shirt, plain yellow wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.0,
+      "sfx": null
+    },
+    {
+      "id": 3,
+      "chapter": "La nariz del David",
+      "narration": "Sube al andamio con un cincel. A escondidas, coge un puñado de polvo de mármol. Finge que trabaja, y deja caer el polvo poco a poco. [pausa] No ha tocado nada.",
+      "imagePrompt": "Close-up of a hand letting white marble dust fall through its fingers, wooden scaffolding, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.6,
+      "sfx": null
+    },
+    {
+      "id": 4,
+      "chapter": "La nariz del David",
+      "narration": "Mírela ahora, le dice. Y el gobernante responde: así me gusta más. Le ha dado usted la vida.",
+      "imagePrompt": "Proud Renaissance nobleman in a blue robe looking up with a satisfied smile, hands open, workshop, yellow light from a window",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 7.3,
+      "sfx": null
+    },
+    {
+      "id": 5,
+      "chapter": "La nariz del David",
+      "narration": "¿Se puede ganar una discusión sin abrir la boca? Eso promete la novena ley del poder: gana con tus actos, nunca con tus argumentos.",
+      "imagePrompt": "Two men facing each other across a table, one shouting, the other one calm and silent with folded hands, dark blue room, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 6,
+      "chapter": "Qué dice la novena ley",
+      "narration": "Es la novena de Las cuarenta y ocho leyes del poder, de Robert Greene. Y empieza con una idea incómoda: cuando ganas una discusión, casi siempre pierdes algo.",
+      "imagePrompt": "A lone man in a suit standing on a winner podium in an empty dark blue room, yellow spotlight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.5,
+      "sfx": null
+    },
+    {
+      "id": 7,
+      "chapter": "Qué dice la novena ley",
+      "narration": "El otro puede callarse. Puede darte la razón. Pero se queda con la espina clavada. [pausa] Y las espinas se cobran más tarde.",
+      "imagePrompt": "Close-up of a silent resentful man looking sideways, half of his face in black shadow, plain yellow wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.9,
+      "sfx": null
+    },
+    {
+      "id": 8,
+      "chapter": "Qué dice la novena ley",
+      "narration": "Además, las palabras son baratas. Todo el mundo sabe que, en plena pelea, decimos cualquier cosa con tal de ganar.",
+      "imagePrompt": "Two angry people shouting at each other face to face in profile, black and blue silhouettes, bright yellow background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.0,
+      "sfx": null
+    },
+    {
+      "id": 9,
+      "chapter": "Qué dice la novena ley",
+      "narration": "Por eso Greene propone cambiar de terreno. No lo expliques: enséñalo. Que lo vean, que lo toquen, que lleguen solos a la conclusión.",
+      "imagePrompt": "A craftsman showing a finished wooden chair to two surprised customers in a workshop, blue shadows, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.5,
+      "sfx": null
+    },
+    {
+      "id": 10,
+      "chapter": "Qué dice la novena ley",
+      "narration": "Seguro que te suena. Esa cena en la que tenías razón, lo demostraste con el móvil en la mano, y el resto de la noche nadie te habló.",
+      "imagePrompt": "Family dinner table in silence, a young man holding up his phone, the others looking away, dark blue room, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.5,
+      "sfx": null
+    },
+    {
+      "id": 11,
+      "chapter": "Qué dice la novena ley",
+      "narration": "Vamos a ponerla a prueba con tres historias: un escultor que se calló, un ingeniero que se explicó demasiado, y un médico que tenía los mejores resultados del hospital.",
+      "imagePrompt": "Still life of a stone chisel, a wooden ruler and a white porcelain wash bowl on a dark blue table, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 13.3,
+      "sfx": null
+    },
+    {
+      "id": 12,
+      "chapter": "Qué dice la novena ley",
+      "narration": "Y con una pregunta que esta ley no quiere hacerse: [pausa] ¿qué pasa cuando los hechos están de tu parte y aun así nadie te cree?",
+      "imagePrompt": "A man seen from behind standing alone before a huge closed blue door, long black shadow, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.2,
+      "sfx": null
+    },
+    {
+      "id": 13,
+      "chapter": "Miguel Ángel y el puñado de polvo",
+      "narration": "Volvamos a Florencia. Tres años antes, a Miguel Ángel le entregan un problema: un bloque de mármol gigantesco que nadie quiere tocar.",
+      "imagePrompt": "A huge rough block of white marble lying in an old Italian courtyard, a tiny man standing before it, blue sky",
+      "reuseImageOf": null,
+      "onScreenText": "Florencia, 1501",
+      "camera": "zoom-in",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 14,
+      "chapter": "Miguel Ángel y el puñado de polvo",
+      "narration": "Dos escultores habían pasado ya por ese encargo. La piedra llevaba unos veinticinco años abandonada. Él tiene veintiséis.",
+      "imagePrompt": "Abandoned rough marble block covered with weeds and ivy in a walled yard, rain, dark blue sky, one yellow window",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 9.6,
+      "sfx": null
+    },
+    {
+      "id": 15,
+      "chapter": "Miguel Ángel y el puñado de polvo",
+      "narration": "De ahí sale el David: más de cinco metros de altura. Una comisión de treinta ciudadanos discute dónde colocarlo. Entre ellos están Leonardo da Vinci y Botticelli.",
+      "imagePrompt": "Group of old Renaissance men in long robes and hats arguing around a table with a floor plan, big window, blue and yellow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 16,
+      "chapter": "Miguel Ángel y el puñado de polvo",
+      "narration": "Entonces llega la visita de Piero Soderini, la máxima autoridad de la ciudad. Es quien paga. Y quiere opinar.",
+      "imagePrompt": "Renaissance nobleman in a blue robe and black cap entering a sculptor workshop through a big door, sunlight behind him, long shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 8.7,
+      "sfx": null
+    },
+    {
+      "id": 17,
+      "chapter": "Miguel Ángel y el puñado de polvo",
+      "narration": "Fíjate en la trampa. Si Miguel Ángel discute, deja en ridículo a su cliente. Si obedece, estropea su obra. Los dos caminos son malos.",
+      "imagePrompt": "A man standing at a fork between two dark roads, seen from behind, yellow sky, black trees",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 18,
+      "chapter": "Miguel Ángel y el puñado de polvo",
+      "narration": "Así que inventa un tercero: le da al otro la sensación de haber sido escuchado. Soderini se va contento. Y la nariz [pausa] sigue intacta.",
+      "imagePrompt": "Close-up profile of a colossal white marble face with a strong nose, a small chisel resting on the scaffold beside it, yellow background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.0,
+      "sfx": null
+    },
+    {
+      "id": 19,
+      "chapter": "Miguel Ángel y el puñado de polvo",
+      "narration": "Es la novena ley en estado puro. Solo hay un problema: que quizá no pasó así.",
+      "imagePrompt": "An old open book with blank pages on a dark blue desk, one candle, a black question-shaped shadow of smoke on the wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 6.1,
+      "sfx": null
+    },
+    {
+      "id": 20,
+      "chapter": "Miguel Ángel y el puñado de polvo",
+      "narration": "La historia la cuenta Giorgio Vasari, pintor y biógrafo. La publicó en mil quinientos cincuenta, casi medio siglo después. Y cuando se terminó el David, él ni siquiera había nacido.",
+      "imagePrompt": "Renaissance writer with a long beard and black velvet clothes writing with a quill at a desk, candle, dark blue study",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 14.4,
+      "sfx": null
+    },
+    {
+      "id": 21,
+      "chapter": "Miguel Ángel y el puñado de polvo",
+      "narration": "Vasari adoraba a Miguel Ángel, y la anécdota tiene moraleja: el artista es un genio y el político no entiende nada. [pausa] Demasiado redonda.",
+      "imagePrompt": "A puppet theatre stage with two wooden marionettes, one noble and one artist, yellow curtain, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 22,
+      "chapter": "Miguel Ángel y el puñado de polvo",
+      "narration": "Con otro ejemplo famoso pasa algo parecido. Se cuenta que el arquitecto Christopher Wren tuvo que añadir columnas que no hacían falta, y las dejó sin tocar el techo.",
+      "imagePrompt": "Looking up at tall white stone columns inside a dark hall, a thin gap of yellow light between the columns and the ceiling",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 13.1,
+      "sfx": null
+    },
+    {
+      "id": 23,
+      "chapter": "Miguel Ángel y el puñado de polvo",
+      "narration": "En el ayuntamiento de Windsor hay columnas así. Pero hay muy pocas pruebas de que Wren participara en ese edificio.",
+      "imagePrompt": "Old English brick town hall with white stone columns on a street corner, blue sky, yellow sunlight",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.1,
+      "sfx": null
+    },
+    {
+      "id": 24,
+      "chapter": "Miguel Ángel y el puñado de polvo",
+      "narration": "Qué curioso. La ley que presume de hechos [pausa] se apoya en dos historias muy bien contadas. O sea, en palabras.",
+      "imagePrompt": "Old English brick town hall with white stone columns on a street corner, blue sky, yellow sunlight",
+      "reuseImageOf": 23,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 9.0,
+      "sfx": null
+    },
+    {
+      "id": 25,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "Segunda prueba. Más de cien años antes de Cristo. Un cónsul romano, Publio Craso Muciano, prepara el asedio de Leucas, una ciudad de Asia Menor.",
+      "imagePrompt": "Roman commander with a blue cloak standing on a hill looking at a distant walled coastal city, army tents, yellow dusk",
+      "reuseImageOf": null,
+      "onScreenText": "Asia Menor, hacia 131 a. C.",
+      "camera": "zoom-in",
+      "estSeconds": 11.4,
+      "sfx": null
+    },
+    {
+      "id": 26,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "Craso lo tiene todo. Es riquísimo, noble, buen orador, experto en leyes y jefe de los sacerdotes de Roma. [pausa] No está acostumbrado a que le corrijan.",
+      "imagePrompt": "Portrait of a stern clean-shaven old Roman general, silver armour, blue cloak, looking down at the viewer, plain yellow background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.1,
+      "sfx": null
+    },
+    {
+      "id": 27,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "Necesita un ariete para tirar la muralla. Y recuerda que, en una ciudad aliada, vio dos mástiles de barco. Pide que le envíen el más grande.",
+      "imagePrompt": "Two tall wooden ship masts of different size standing in an ancient Greek harbour, blue sea, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 28,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "El encargo llega al ingeniero jefe. Pregunta para qué es. Y cuando se entera, piensa: el grande no conviene. El pequeño es mejor para un ariete, y más fácil de llevar.",
+      "imagePrompt": "Ancient Greek engineer with a short beard measuring a long wooden beam in a shipyard, blue tunic, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 13.3,
+      "sfx": null
+    },
+    {
+      "id": 29,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "Puede que tenga toda la razón. Así que manda el pequeño. Sin avisar.",
+      "imagePrompt": "Oxen pulling a wooden cart with one long wooden beam along a dusty road, seen from behind, yellow sunset",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 5.4,
+      "sfx": null
+    },
+    {
+      "id": 30,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "Craso lo hace llamar. Le pregunta por qué no ha traído lo que pidió. Y el ingeniero empieza a explicarse. Da motivos. Da razones. Se defiende.",
+      "imagePrompt": "Ancient Greek engineer in a blue tunic explaining with open hands before a seated angry Roman commander inside a tent, yellow oil lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 31,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "Craso no escucha ninguna. Ordena que lo azoten.",
+      "imagePrompt": "Close-up of a Roman commander's fist hitting a wooden table, black shadow, yellow oil lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 3.7,
+      "sfx": null
+    },
+    {
+      "id": 32,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "¿Por qué tanta dureza? Porque para él ya no se hablaba de madera. Si cada orden se contesta con una opinión, piensa Craso, nadie manda.",
+      "imagePrompt": "Giant black shadow of a Roman commander covering a small man standing alone, yellow wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.7,
+      "sfx": null
+    },
+    {
+      "id": 33,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "Greene lo usa como aviso: el ingeniero se empeñó en tener razón delante de quien solo quería obediencia. Cada argumento lo hundía un poco más.",
+      "imagePrompt": "A man in a blue tunic sinking to his waist in black quicksand while talking and raising one finger, yellow sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 34,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "Pero mira la escena otra vez. El ingeniero no empezó discutiendo. Empezó actuando. Hizo lo que creía mejor [pausa] y no se lo contó a nadie.",
+      "imagePrompt": "A man in a blue tunic sinking to his waist in black quicksand while talking and raising one finger, yellow sky",
+      "reuseImageOf": 33,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 35,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "Ahí la ley se queda corta. Un acto sin explicación también es un mensaje. Y el otro lo lee como quiere. El ingeniero envió una solución. Craso recibió una desobediencia.",
+      "imagePrompt": "A man handing a closed box to another man whose shadow on the wall recoils in fear, dark blue room, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 13.4,
+      "sfx": null
+    },
+    {
+      "id": 36,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "Una frase a tiempo quizá le habría salvado la espalda: le mando el que me pide, pero el pequeño le va a servir mejor. Usted decide.",
+      "imagePrompt": "A messenger handing a rolled parchment to a Roman officer on horseback, seaside road, blue sky, yellow cloak",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.4,
+      "sfx": null
+    },
+    {
+      "id": 37,
+      "chapter": "El ingeniero que quiso tener razón",
+      "narration": "Aulo Gelio, que recoge el caso, no nos dice si el mástil pequeño servía. A Craso le fue mal: lo derrotaron y murió en la retirada. Al final, nadie recuerda quién tenía razón en lo del palo.",
+      "imagePrompt": "One broken wooden beam and a fallen Roman helmet half buried on an empty beach, blue sea, yellow dawn",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 15.0,
+      "sfx": null
+    },
+    {
+      "id": 38,
+      "chapter": "El médico que tenía los datos",
+      "narration": "Tercera prueba, y la más dura. Viena, mil ochocientos cuarenta y siete. En el hospital general hay dos salas de partos. Y las mujeres suplican que no les toque la primera.",
+      "imagePrompt": "Long 1840s hospital ward with rows of white beds, a pregnant woman in a blue shawl standing worried at the door, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": "Viena, 1847",
+      "camera": "pan-left",
+      "estSeconds": 13.6,
+      "sfx": null
+    },
+    {
+      "id": 39,
+      "chapter": "El médico que tenía los datos",
+      "narration": "En la primera, atendida por médicos y estudiantes, mueren casi diez de cada cien madres. En la segunda, la de las comadronas, menos de cuatro.",
+      "imagePrompt": "Two identical closed hospital doors side by side in a dark blue corridor, one lit by yellow light, the other in black shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 11.3,
+      "sfx": null
+    },
+    {
+      "id": 40,
+      "chapter": "El médico que tenía los datos",
+      "narration": "Un médico joven, Ignaz Semmelweis, no puede dormir. Hasta que un amigo suyo se corta con un bisturí durante una autopsia y muere con los mismos síntomas que ellas.",
+      "imagePrompt": "Portrait of a tired 1840s doctor, balding, thick moustache, black coat, awake at night at his desk, yellow candle",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.9,
+      "sfx": null
+    },
+    {
+      "id": 41,
+      "chapter": "El médico que tenía los datos",
+      "narration": "Entonces lo ve. Los estudiantes pasan de las autopsias a los partos. Algo viaja en sus manos.",
+      "imagePrompt": "Close-up of two open hands in black sleeves with a strange yellow glow on the palms, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 7.4,
+      "sfx": null
+    },
+    {
+      "id": 42,
+      "chapter": "El médico que tenía los datos",
+      "narration": "A mediados de mayo obliga a todos a lavarse con una solución de cloro. En abril morían dieciocho de cada cien. En junio, [pausa] dos.",
+      "imagePrompt": "Close-up of hands being washed in a white porcelain bowl of water, black sleeves, blue room, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 10.6,
+      "sfx": null
+    },
+    {
+      "id": 43,
+      "chapter": "El médico que tenía los datos",
+      "narration": "Para. Piénsalo. No es un argumento. Es un acto, repetido cada día, con un resultado que cualquiera puede contar. Según la novena ley, debería haber ganado.",
+      "imagePrompt": "A young mother in a white bed holding a baby wrapped in a yellow blanket, blue hospital room, morning light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 12.3,
+      "sfx": null
+    },
+    {
+      "id": 44,
+      "chapter": "El médico que tenía los datos",
+      "narration": "Y perdió. Nadie sabía explicar por qué funcionaba, porque aún no se aceptaba que los microbios causaran enfermedades. Y a muchos médicos les ofendía oír que sus manos eran el problema.",
+      "imagePrompt": "Group of offended 1850s gentlemen doctors with top hats and grey beards crossing their arms, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 14.6,
+      "sfx": null
+    },
+    {
+      "id": 45,
+      "chapter": "El médico que tenía los datos",
+      "narration": "Semmelweis tampoco ayudó. Tardó más de diez años en publicar su explicación completa. Y cuando le llovieron las críticas, pasó al ataque.",
+      "imagePrompt": "Angry 1860s balding doctor with moustache writing a letter furiously at night, crumpled papers around, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 10.9,
+      "sfx": null
+    },
+    {
+      "id": 46,
+      "chapter": "El médico que tenía los datos",
+      "narration": "En una carta abierta, le escribe a un profesor: en esta masacre, usted ha participado. [pausa] Tenía razón en lo esencial. Y no convenció a casi nadie.",
+      "imagePrompt": "An old professor with white whiskers reading a letter, shocked face, dark blue library, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 12.0,
+      "sfx": null
+    },
+    {
+      "id": 47,
+      "chapter": "El médico que tenía los datos",
+      "narration": "Murió en mil ochocientos sesenta y cinco, internado en un manicomio. La higiene llegó a los partos hacia mil ochocientos ochenta, sobre todo por el trabajo de otro médico, Joseph Lister.",
+      "imagePrompt": "Empty dark corridor of an old asylum with one barred window, a black coat hanging on the wall, one beam of yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 14.8,
+      "sfx": null
+    },
+    {
+      "id": 48,
+      "chapter": "El médico que tenía los datos",
+      "narration": "Compáralo con Barry Marshall. En mil novecientos ochenta y cuatro, este médico australiano cree que una bacteria daña el estómago. Muchos no se lo creen. Así que se la bebe.",
+      "imagePrompt": "A young 1980s doctor with short hair and white lab coat drinking a cloudy yellow liquid from a glass beaker, laboratory, blue light",
+      "reuseImageOf": null,
+      "onScreenText": "Australia, 1984",
+      "camera": "pan-right",
+      "estSeconds": 13.7,
+      "sfx": null
+    },
+    {
+      "id": 49,
+      "chapter": "El médico que tenía los datos",
+      "narration": "A los pocos días vomita. Diez días después, tiene el estómago inflamado y lleno de bacterias. En dos mil cinco recibe el Premio Nobel, junto a Robin Warren.",
+      "imagePrompt": "A pale sick young man in a white lab coat holding his stomach, sitting on a hospital bed, dark blue room, yellow lamp",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 12.4,
+      "sfx": null
+    },
+    {
+      "id": 50,
+      "chapter": "El médico que tenía los datos",
+      "narration": "¿Bastó con aquel trago? No. Llamó la atención, pero lo que cambió la medicina fueron diez años de ensayos con pacientes. El gesto abrió la puerta. [pausa] Las pruebas, bien explicadas, la cruzaron.",
+      "imagePrompt": "A big blue door half open with bright yellow light behind it, a doctor in a white coat walking through, seen from behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 15.6,
+      "sfx": null
+    },
+    {
+      "id": 51,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Y qué dice la psicología? Que ver y hacer pesa muchísimo. En mil novecientos sesenta y nueve, el equipo de Albert Bandura trabajó con personas que tenían pánico a las serpientes.",
+      "imagePrompt": "A frightened woman stepping back from a glass terrarium with a coiled snake inside, dark blue room, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 14.2,
+      "sfx": null
+    },
+    {
+      "id": 52,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Unas practicaban la calma mientras se imaginaban la serpiente. Al final, una de cada cuatro logró tenerla en el regazo. Otras vieron una película: una de cada tres.",
+      "imagePrompt": "A person sitting in a dark room watching a snake on a glowing yellow cinema screen, seen from behind",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 13.0,
+      "sfx": null
+    },
+    {
+      "id": 53,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y otras vieron a alguien tocarla de verdad, y luego la fueron tocando ellas, paso a paso, con ayuda. [pausa] Lo consiguió el noventa y dos por ciento.",
+      "imagePrompt": "Close-up of two hands gently holding a calm yellow snake, dark blue background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 11.9,
+      "sfx": null
+    },
+    {
+      "id": 54,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Punto para Greene. Pero que las palabras no sirvan es falso. En dos mil veinticuatro, más de dos mil personas que creían en alguna teoría de la conspiración hablaron con una inteligencia artificial.",
+      "imagePrompt": "A man alone at night talking to a glowing computer screen, face lit in yellow, dark blue room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 15.7,
+      "sfx": null
+    },
+    {
+      "id": 55,
+      "chapter": "Lo que dice la psicología",
+      "narration": "La máquina no se burlaba. Respondía con datos a las razones concretas de cada uno. Tras unos ocho minutos, su creencia bajó un veinte por ciento de media. Y dos meses después, seguía igual de baja.",
+      "imagePrompt": "A man alone at night talking to a glowing computer screen, face lit in yellow, dark blue room",
+      "reuseImageOf": 54,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 15.6,
+      "sfx": null
+    },
+    {
+      "id": 56,
+      "chapter": "Lo que dice la psicología",
+      "narration": "¿Entonces cuándo falla una discusión? Unos investigadores estudiaron un foro donde la gente pide que le cambien de opinión. Contestar un par de veces ayudaba.",
+      "imagePrompt": "Several people sitting in a circle on chairs talking calmly, seen from above, long black shadows, yellow floor",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 12.5,
+      "sfx": null
+    },
+    {
+      "id": 57,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Pero a partir de cinco idas y vueltas con la misma persona, la probabilidad de convencerla era [pausa] prácticamente cero. Desde ahí, ya no hablas para convencer. Hablas para ganar.",
+      "imagePrompt": "Two exhausted people pulling a rope in opposite directions, black silhouettes, blue ground, yellow background",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 14.4,
+      "sfx": null
+    },
+    {
+      "id": 58,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Entonces, ¿qué hacemos? Uno: si puedes enseñarlo, no lo discutas. Haz una prueba pequeña, un ejemplo, una semana de ensayo. Y deja que mire.",
+      "imagePrompt": "A young woman placing a small wooden model of a bridge on an office table before two curious colleagues, blue room, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.1,
+      "sfx": null
+    },
+    {
+      "id": 59,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Dos: si vas a actuar por tu cuenta, avisa antes. Acuérdate del ingeniero. Un buen acto por sorpresa puede parecer un desafío.",
+      "imagePrompt": "A young employee knocking on the open glass door of an office, a boss at the desk looking up, blue office, yellow light",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 9.9,
+      "sfx": null
+    },
+    {
+      "id": 60,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Tres: si hay que discutir, responde a lo que preocupa al otro, no a lo que te apetece decir. Y si a la quinta vuelta seguís igual, para.",
+      "imagePrompt": "Two people sitting on a bench, one listening carefully while the other one speaks, park at dusk, yellow street lamp, dark blue sky",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.8,
+      "sfx": null
+    },
+    {
+      "id": 61,
+      "chapter": "Lo que dice la psicología",
+      "narration": "Y cuatro: deja una salida digna. A Soderini le bastó con creer que la idea era suya. A los médicos de Viena, Semmelweis solo les dejó [pausa] el papel de culpables.",
+      "imagePrompt": "A hand holding open a small door for a man in a suit who walks out with his head high, yellow light outside, dark blue wall",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-in",
+      "estSeconds": 13.0,
+      "sfx": null
+    },
+    {
+      "id": 62,
+      "chapter": "Razón o resultado",
+      "narration": "Y queda la parte incómoda. Esta ley también sirve para engañar. El truco del polvo funciona igual si la nariz está bien [pausa] que si está mal.",
+      "imagePrompt": "A smiling magician in a black suit with white dust falling from his closed fist, yellow background, half of his face in shadow",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-left",
+      "estSeconds": 11.4,
+      "sfx": null
+    },
+    {
+      "id": 63,
+      "chapter": "Razón o resultado",
+      "narration": "Así que, cuando alguien te diga: mira, ya está arreglado, comprueba la nariz. Y cuando seas tú quien tiene razón, pregúntate qué quieres de verdad: que te la den, o que las cosas cambien.",
+      "imagePrompt": "A person seen from behind looking up at a colossal white marble head with curly hair in an empty hall, yellow light from above",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "zoom-out",
+      "estSeconds": 14.8,
+      "sfx": null
+    },
+    {
+      "id": 64,
+      "chapter": "Razón o resultado",
+      "narration": "Cuéntame en los comentarios: ¿qué discusión ganaste y te salió cara? Y suscríbete a Mental Growth para no perderte la décima ley.",
+      "imagePrompt": "Two empty chairs facing each other at a small table by a window, big yellow sunrise outside, dark blue room",
+      "reuseImageOf": null,
+      "onScreenText": null,
+      "camera": "pan-right",
+      "estSeconds": 10.2,
+      "sfx": null
+    }
+  ]
+}
